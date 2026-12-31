@@ -1,0 +1,12 @@
+[
+ {"name": "rg-small", "for": "grep", "in": "/dev/shm/nt/small", "old": "grep -rnI React .", "new": "rg -n React .", "same": "rg -uu -n React .", "less": "grep -rnI --exclude-dir=.git React .", "one": "rg -uu -j1 -n React .", "answer": "lines", "size": "small"},
+ {"name": "ugrep-small", "for": "grep", "in": "/dev/shm/nt/small", "old": "grep -rnI React .", "new": "ugrep -rnI React .", "same": "ugrep -rnI --hidden React .", "answer": "lines", "size": "small", "one": "ugrep -rnI --hidden -J1 React ."},
+ {"name": "ag-small", "for": "grep", "in": "/dev/shm/nt/small", "old": "grep -rnI React .", "new": "ag -s React .", "same": "ag -sU --hidden React .", "one": "ag -sU --hidden --workers=1 React .", "answer": "lines", "size": "small"},
+ {"name": "ack-small", "for": "grep", "in": "/dev/shm/nt/small", "old": "grep -rnI React .", "new": "ack React .", "answer": "lines", "same": "ack --ignore-ack-defaults React .", "size": "small"},
+ {"name": "fd-small", "for": "find", "in": "/dev/shm/nt/small", "old": "find . -name '*.js'", "new": "fd -g '*.js' .", "same": "fd -u -g '*.js' .", "one": "fd -u -j1 -g '*.js' .", "answer": "paths", "size": "small"},
+ {"name": "eza-small", "for": "ls", "in": "/dev/shm/nt/small", "old": "ls -R", "new": "eza -R .", "answer": "names", "size": "small"},
+ {"name": "lsd-small", "for": "ls", "in": "/dev/shm/nt/small", "old": "ls -R", "new": "lsd -R", "answer": "names", "size": "small"},
+ {"name": "uutils-ls-small", "for": "ls", "in": "/dev/shm/nt/small", "old": "ls -R", "new": "coreutils ls -R", "answer": "names", "size": "small"},
+ {"name": "dust-small", "for": "du", "in": "/dev/shm/nt/small", "old": "du -s .", "new": "dust -d0 -o kib .", "answer": "size", "one": "dust -T1 -d0 -o kib .", "size": "small"},
+ {"name": "uutils-du-small", "for": "du", "in": "/dev/shm/nt/small", "old": "du -a .", "new": "coreutils du -a .", "answer": "lines", "size": "small"}
+]

@@ -1,0 +1,7228 @@
+{
+ "projects": 100,
+ "runs": 3948,
+ "worked": {
+  "npm": {
+   "installed": 55,
+   "only part": 9,
+   "failed": 36,
+   "why": {
+    "written for another installer": 25,
+    "two packages want different versions of a third": 15,
+    "asks for code from outside npm, which this installer refuses unless told": 4,
+    "the project refers to something that is missing, double or not used": 1
+   },
+   "as_left": {
+    "tried": 49,
+    "worked": 41
+   },
+   "on_projects_kept_with_it": {
+    "projects": 49,
+    "installed": 42
+   }
+  },
+  "pnpm": {
+   "installed": 91,
+   "only part": 1,
+   "failed": 8,
+   "why": {
+    "written for another installer": 3,
+    "the project refers to something that is missing, double or not used": 3,
+    "asks for code from outside npm, which this installer refuses unless told": 1,
+    "needs an older Node.js than ours": 1,
+    "two packages want different versions of a third": 1
+   },
+   "as_left": {
+    "tried": 41,
+    "worked": 38
+   },
+   "on_projects_kept_with_it": {
+    "projects": 41,
+    "installed": 36
+   }
+  },
+  "Yarn": {
+   "installed": 69,
+   "only part": 9,
+   "failed": 22,
+   "why": {
+    "written for another installer": 21,
+    "asks for code from outside npm, which this installer refuses unless told": 4,
+    "a package was too new for its waiting time": 3,
+    "the project refers to something that is missing, double or not used": 2,
+    "took more than five minutes": 1
+   },
+   "as_left": {
+    "tried": 9,
+    "worked": 2
+   },
+   "on_projects_kept_with_it": {
+    "projects": 9,
+    "installed": 8
+   }
+  },
+  "Bun": {
+   "installed": 96,
+   "only part": 0,
+   "failed": 4,
+   "why": {
+    "the project refers to something that is missing, double or not used": 4
+   },
+   "as_left": {
+    "tried": 4,
+    "worked": 3
+   },
+   "on_projects_kept_with_it": {
+    "projects": 4,
+    "installed": 4
+   }
+  }
+ },
+ "cases": {
+  "first": {
+   "projects": 51,
+   "npm": {
+    "fastest_on": 0,
+    "strictly_fastest_on": 0,
+    "median_s": 11.211,
+    "all_s": 649.7,
+    "times_npm": 1.0,
+    "times_npm_95": [
+     1.0,
+     1.0
+    ],
+    "spread": 0.027,
+    "cpu_s": 12.5,
+    "mem_mb": 460.2,
+    "down_mb": 102.83,
+    "modules_mb": 302.7,
+    "with_cache_mb": 672.5
+   },
+   "pnpm": {
+    "fastest_on": 2,
+    "strictly_fastest_on": 1,
+    "median_s": 1.631,
+    "all_s": 90.3,
+    "times_npm": 6.8603,
+    "times_npm_95": [
+     6.1769,
+     7.5565
+    ],
+    "spread": 0.083,
+    "cpu_s": 4.39,
+    "mem_mb": 340.6,
+    "down_mb": 108.94,
+    "modules_mb": 264.6,
+    "with_cache_mb": 515.6
+   },
+   "Yarn": {
+    "fastest_on": 0,
+    "strictly_fastest_on": 0,
+    "median_s": 7.731,
+    "all_s": 463.5,
+    "times_npm": 1.3526,
+    "times_npm_95": [
+     1.2589,
+     1.4502
+    ],
+    "spread": 0.035,
+    "cpu_s": 14.32,
+    "mem_mb": 1506.3,
+    "down_mb": 95.91,
+    "modules_mb": 281.0,
+    "with_cache_mb": 601.8
+   },
+   "Bun": {
+    "fastest_on": 51,
+    "strictly_fastest_on": 50,
+    "median_s": 1.052,
+    "all_s": 66.6,
+    "times_npm": 9.8029,
+    "times_npm_95": [
+     8.8017,
+     10.9164
+    ],
+    "spread": 0.044,
+    "cpu_s": 1.48,
+    "mem_mb": 113.0,
+    "down_mb": 86.16,
+    "modules_mb": 265.2,
+    "with_cache_mb": 320.1
+   }
+  },
+  "ci": {
+   "projects": 51,
+   "npm": {
+    "fastest_on": 0,
+    "strictly_fastest_on": 0,
+    "median_s": 5.605,
+    "all_s": 338.5,
+    "times_npm": 1.0,
+    "times_npm_95": [
+     1.0,
+     1.0
+    ],
+    "spread": 0.026,
+    "cpu_s": 8.02,
+    "mem_mb": 419.3,
+    "down_mb": 58.78,
+    "modules_mb": 291.1,
+    "with_cache_mb": 354.9
+   },
+   "pnpm": {
+    "fastest_on": 0,
+    "strictly_fastest_on": 0,
+    "median_s": 1.232,
+    "all_s": 78.0,
+    "times_npm": 4.1104,
+    "times_npm_95": [
+     3.7636,
+     4.479
+    ],
+    "spread": 0.092,
+    "cpu_s": 3.3,
+    "mem_mb": 280.8,
+    "down_mb": 75.54
+   },
+   "Yarn": {
+    "fastest_on": 0,
+    "strictly_fastest_on": 0,
+    "median_s": 4.869,
+    "all_s": 291.5,
+    "times_npm": 1.0702,
+    "times_npm_95": [
+     0.9856,
+     1.161
+    ],
+    "spread": 0.038,
+    "cpu_s": 9.59,
+    "mem_mb": 1232.2,
+    "down_mb": 53.14,
+    "modules_mb": 281.0,
+    "with_cache_mb": 568.4
+   },
+   "Bun": {
+    "fastest_on": 51,
+    "strictly_fastest_on": 51,
+    "median_s": 0.519,
+    "all_s": 46.7,
+    "times_npm": 8.0468,
+    "times_npm_95": [
+     7.1553,
+     9.0626
+    ],
+    "spread": 0.03,
+    "cpu_s": 0.9,
+    "mem_mb": 36.9,
+    "down_mb": 52.45,
+    "modules_mb": 265.2,
+    "with_cache_mb": 272.8
+   }
+  },
+  "again": {
+   "projects": 51,
+   "npm": {
+    "fastest_on": 0,
+    "strictly_fastest_on": 0,
+    "median_s": 4.071,
+    "all_s": 252.5,
+    "times_npm": 1.0,
+    "times_npm_95": [
+     1.0,
+     1.0
+    ],
+    "spread": 0.044,
+    "cpu_s": 6.57,
+    "mem_mb": 533.7,
+    "down_mb": 0.0,
+    "modules_mb": 291.1,
+    "with_cache_mb": 355.0
+   },
+   "pnpm": {
+    "fastest_on": 0,
+    "strictly_fastest_on": 0,
+    "median_s": 0.159,
+    "all_s": 9.9,
+    "times_npm": 23.8541,
+    "times_npm_95": [
+     22.5112,
+     25.3626
+    ],
+    "spread": 0.037,
+    "cpu_s": 0.39,
+    "mem_mb": 75.0,
+    "down_mb": 0.0,
+    "modules_mb": 264.5,
+    "with_cache_mb": 378.7
+   },
+   "Yarn": {
+    "fastest_on": 0,
+    "strictly_fastest_on": 0,
+    "median_s": 2.518,
+    "all_s": 145.0,
+    "times_npm": 1.622,
+    "times_npm_95": [
+     1.509,
+     1.7569
+    ],
+    "spread": 0.027,
+    "cpu_s": 4.06,
+    "mem_mb": 521.2,
+    "down_mb": 0.0,
+    "modules_mb": 281.0,
+    "with_cache_mb": 568.4
+   },
+   "Bun": {
+    "fastest_on": 51,
+    "strictly_fastest_on": 51,
+    "median_s": 0.048,
+    "all_s": 3.3,
+    "times_npm": 85.1738,
+    "times_npm_95": [
+     79.8514,
+     91.169
+    ],
+    "spread": 0.089,
+    "cpu_s": 0.13,
+    "mem_mb": 17.0,
+    "down_mb": 0.0,
+    "modules_mb": 265.2,
+    "with_cache_mb": 272.8
+   }
+  },
+  "add": {
+   "projects": 50,
+   "npm": {
+    "fastest_on": 0,
+    "strictly_fastest_on": 0,
+    "median_s": 0.616,
+    "all_s": 34.5,
+    "times_npm": 1.0,
+    "times_npm_95": [
+     1.0,
+     1.0
+    ],
+    "spread": null,
+    "cpu_s": 0.76,
+    "mem_mb": 140.0,
+    "down_mb": 0.02
+   },
+   "pnpm": {
+    "fastest_on": 0,
+    "strictly_fastest_on": 0,
+    "median_s": 0.588,
+    "all_s": 30.7,
+    "times_npm": 1.3767,
+    "times_npm_95": [
+     1.1926,
+     1.6028
+    ],
+    "spread": null,
+    "cpu_s": 0.61,
+    "mem_mb": 162.4,
+    "down_mb": 9.24
+   },
+   "Yarn": {
+    "fastest_on": 0,
+    "strictly_fastest_on": 0,
+    "median_s": 1.355,
+    "all_s": 66.0,
+    "times_npm": 0.5409,
+    "times_npm_95": [
+     0.495,
+     0.591
+    ],
+    "spread": null,
+    "cpu_s": 1.43,
+    "mem_mb": 219.85,
+    "down_mb": 0.01
+   },
+   "Bun": {
+    "fastest_on": 50,
+    "strictly_fastest_on": 50,
+    "median_s": 0.055,
+    "all_s": 2.8,
+    "times_npm": 11.4861,
+    "times_npm_95": [
+     10.7164,
+     12.3418
+    ],
+    "spread": null,
+    "cpu_s": 0.01,
+    "mem_mb": 18.8,
+    "down_mb": 0.01
+   }
+  },
+  "later": {
+   "projects": 51,
+   "npm": {
+    "fastest_on": 0,
+    "strictly_fastest_on": 0,
+    "median_s": 0.611,
+    "all_s": 35.4,
+    "times_npm": 1.0,
+    "times_npm_95": [
+     1.0,
+     1.0
+    ],
+    "spread": 0.015,
+    "cpu_s": 0.75,
+    "mem_mb": 140.5,
+    "down_mb": 0.01
+   },
+   "pnpm": {
+    "fastest_on": 0,
+    "strictly_fastest_on": 0,
+    "median_s": 0.217,
+    "all_s": 12.3,
+    "times_npm": 3.0442,
+    "times_npm_95": [
+     2.8974,
+     3.1929
+    ],
+    "spread": 0.015,
+    "cpu_s": 0.3,
+    "mem_mb": 113.55,
+    "down_mb": 0.01
+   },
+   "Yarn": {
+    "fastest_on": 0,
+    "strictly_fastest_on": 0,
+    "median_s": 1.356,
+    "all_s": 67.3,
+    "times_npm": 0.5395,
+    "times_npm_95": [
+     0.4942,
+     0.5864
+    ],
+    "spread": 0.018,
+    "cpu_s": 1.44,
+    "mem_mb": 218.6,
+    "down_mb": 0.01
+   },
+   "Bun": {
+    "fastest_on": 51,
+    "strictly_fastest_on": 51,
+    "median_s": 0.053,
+    "all_s": 2.8,
+    "times_npm": 11.7815,
+    "times_npm_95": [
+     10.9687,
+     12.6514
+    ],
+    "spread": 0.012,
+    "cpu_s": 0.01,
+    "mem_mb": 18.9,
+    "down_mb": 0.01
+   }
+  }
+ },
+ "each": [
+  {
+   "project": "cyntler/hamburger-react",
+   "commit": "70e43e5187fd30562561ddbf527f1c0e5cea901d",
+   "stars": 1035,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 155,
+    "pnpm": 156,
+    "Yarn": 156,
+    "Bun": 155
+   },
+   "s": {
+    "first": {
+     "npm": 5.607,
+     "pnpm": 0.869,
+     "Yarn": 4.344,
+     "Bun": 0.633
+    },
+    "ci": {
+     "npm": 2.442,
+     "pnpm": 0.882,
+     "Yarn": 2.878,
+     "Bun": 0.483
+    },
+    "again": {
+     "npm": 1.629,
+     "pnpm": 0.062,
+     "Yarn": 1.269,
+     "Bun": 0.014
+    },
+    "add": {
+     "npm": 0.491,
+     "pnpm": 0.365,
+     "Yarn": 1.383,
+     "Bun": 0.051
+    },
+    "later": {
+     "npm": 0.469,
+     "pnpm": 0.132,
+     "Yarn": 1.31,
+     "Bun": 0.05
+    }
+   }
+  },
+  {
+   "project": "shahen94/react-native-video-processing",
+   "commit": "032c9fd63ecc10977b1c26ddfae7eab1b4e79861",
+   "stars": 1293,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 3,
+   "answer": {
+    "npm": "only part",
+    "pnpm": "installed",
+    "Yarn": "only part",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": [
+      "example: fast-png",
+      "example: @react-native-community/cli",
+      "example: @react-native-community/cli-platform-android",
+      "example: @react-native-community/cli-platform-ios",
+      "example: @react-native/metro-config"
+     ]
+    },
+    "Yarn": {
+     "reason": "written for another installer",
+     "says": [
+      "example: fast-png",
+      "example: @react-native-community/cli",
+      "example: @react-native-community/cli-platform-android",
+      "example: @react-native-community/cli-platform-ios",
+      "example: @react-native/metro-config"
+     ]
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 852,
+    "pnpm": 958,
+    "Yarn": 858,
+    "Bun": 957
+   },
+   "s": {
+    "first": {
+     "npm": 23.423,
+     "pnpm": 2.471,
+     "Yarn": 12.42,
+     "Bun": 1.791
+    },
+    "ci": {
+     "npm": 13.752,
+     "pnpm": 1.875,
+     "Yarn": 6.921,
+     "Bun": 1.164
+    },
+    "again": {
+     "npm": 10.583,
+     "pnpm": 0.315,
+     "Yarn": 3.534,
+     "Bun": 0.106
+    },
+    "add": {
+     "npm": 1.007,
+     "pnpm": 1.424,
+     "Yarn": 1.384,
+     "Bun": 0.064
+    },
+    "later": {
+     "npm": 1.015,
+     "pnpm": 0.526,
+     "Yarn": 1.424,
+     "Bun": 0.061
+    }
+   }
+  },
+  {
+   "project": "openai/mcp-extensions",
+   "commit": "8ffe0f651cf6118f666f6c3e76904b1d98a86ae9",
+   "stars": 1253,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 3,
+   "answer": {
+    "npm": "only part",
+    "pnpm": "installed",
+    "Yarn": "only part",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": [
+      "plugins/bits-and-bolts: @modelcontextprotocol/ext-apps",
+      "plugins/bits-and-bolts: @modelcontextprotocol/sdk",
+      "plugins/bits-and-bolts: @openai/mcp-extensions",
+      "plugins/bits-and-bolts: occt-import-js",
+      "plugins/bits-and-bolts: react"
+     ]
+    },
+    "Yarn": {
+     "reason": "written for another installer",
+     "says": [
+      "plugins/bits-and-bolts: @modelcontextprotocol/ext-apps",
+      "plugins/bits-and-bolts: @modelcontextprotocol/sdk",
+      "plugins/bits-and-bolts: @openai/mcp-extensions",
+      "plugins/bits-and-bolts: occt-import-js",
+      "plugins/bits-and-bolts: react"
+     ]
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 119,
+    "pnpm": 258,
+    "Yarn": 121,
+    "Bun": 256
+   },
+   "s": {
+    "first": {
+     "npm": 3.92,
+     "pnpm": 1.725,
+     "Yarn": 3.559,
+     "Bun": 1.163
+    },
+    "ci": {
+     "npm": 1.374,
+     "pnpm": 1.259,
+     "Yarn": 1.979,
+     "Bun": 0.517
+    },
+    "again": {
+     "npm": 0.896,
+     "pnpm": 0.111,
+     "Yarn": 0.78,
+     "Bun": 0.033
+    },
+    "add": {
+     "npm": 0.424,
+     "pnpm": 0.983,
+     "Yarn": 0.605,
+     "Bun": 0.053
+    },
+    "later": {
+     "npm": 0.436,
+     "pnpm": 0.179,
+     "Yarn": 0.595,
+     "Bun": 0.053
+    }
+   }
+  },
+  {
+   "project": "pinterest/querybook",
+   "commit": "15c242016d3659ff20516c2bb68e805ac6ec3cbe",
+   "stars": 2309,
+   "lockfile_of": [
+    "Yarn"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "two packages want different versions of a third",
+     "says": "ct@\">=18.0.0\" from @uiw/react-json-view@2.0.0-alpha.46\nnpm error node_modules/@uiw/react-json-view\nnpm error   @uiw/react-json-view@\"^2.0.0-alpha.30\" from the root project\nnpm error\nnpm error Fix the upstream dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /lane/home/.npm/_logs/2026-12-29T02_25_43_488Z-eresolve-report.txt\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T02_25_43_488Z-debug-0.log"
+    }
+   },
+   "as_left": {
+    "Yarn": "failed"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 2194,
+    "Yarn": 2164,
+    "Bun": 2156
+   },
+   "s": {
+    "first": {
+     "pnpm": 3.827,
+     "Yarn": 24.936,
+     "Bun": 2.684
+    },
+    "ci": {
+     "pnpm": 3.982,
+     "Yarn": 15.039,
+     "Bun": 1.609
+    },
+    "again": {
+     "pnpm": 0.607,
+     "Yarn": 7.829,
+     "Bun": 0.289
+    },
+    "add": {
+     "pnpm": 2.115,
+     "Yarn": 2.805,
+     "Bun": 0.114
+    },
+    "later": {
+     "pnpm": 1.012,
+     "Yarn": 2.813,
+     "Bun": 0.111
+    }
+   }
+  },
+  {
+   "project": "davidmerfield/Typeset",
+   "commit": "d374be9fa2fecec7ab129301412d17898cf435ec",
+   "stars": 2678,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 236,
+    "pnpm": 236,
+    "Yarn": 237,
+    "Bun": 233
+   },
+   "s": {
+    "first": {
+     "npm": 4.448,
+     "pnpm": 0.499,
+     "Yarn": 3.088,
+     "Bun": 0.332
+    },
+    "ci": {
+     "npm": 2.355,
+     "pnpm": 0.453,
+     "Yarn": 2.266,
+     "Bun": 0.183
+    },
+    "again": {
+     "npm": 1.65,
+     "pnpm": 0.078,
+     "Yarn": 1.016,
+     "Bun": 0.02
+    },
+    "add": {
+     "npm": 0.492,
+     "pnpm": 0.26,
+     "Yarn": 0.619,
+     "Bun": 0.052
+    },
+    "later": {
+     "npm": 0.485,
+     "pnpm": 0.137,
+     "Yarn": 0.617,
+     "Bun": 0.051
+    }
+   }
+  },
+  {
+   "project": "openseadragon/openseadragon",
+   "commit": "07f5034a6d6846bf6d1847e9850c9410aafee98d",
+   "stars": 3556,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 581,
+    "pnpm": 581,
+    "Yarn": 581,
+    "Bun": 578
+   },
+   "s": {
+    "first": {
+     "npm": 9.067,
+     "pnpm": 0.879,
+     "Yarn": 6.137,
+     "Bun": 0.56
+    },
+    "ci": {
+     "npm": 4.534,
+     "pnpm": 0.828,
+     "Yarn": 4.304,
+     "Bun": 0.366
+    },
+    "again": {
+     "npm": 2.96,
+     "pnpm": 0.139,
+     "Yarn": 2.012,
+     "Bun": 0.04
+    },
+    "add": {
+     "npm": 0.662,
+     "pnpm": 0.374,
+     "Yarn": 1.033,
+     "Bun": 0.056
+    },
+    "later": {
+     "npm": 0.646,
+     "pnpm": 0.18,
+     "Yarn": 1.042,
+     "Bun": 0.055
+    }
+   }
+  },
+  {
+   "project": "colbyfayock/next-wordpress-starter",
+   "commit": "e8926cfafea0b72864f26a5ce6ec260745c316b8",
+   "stars": 1276,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "pnpm": "failed"
+   },
+   "packages": {
+    "npm": 67,
+    "pnpm": 67,
+    "Yarn": 67,
+    "Bun": 67
+   },
+   "s": {
+    "first": {
+     "npm": 8.691,
+     "pnpm": 2.209,
+     "Yarn": 8.329,
+     "Bun": 1.563
+    },
+    "ci": {
+     "npm": 6.533,
+     "pnpm": 1.783,
+     "Yarn": 6.657,
+     "Bun": 1.264
+    },
+    "again": {
+     "npm": 5.442,
+     "pnpm": 0.129,
+     "Yarn": 2.996,
+     "Bun": 0.056
+    },
+    "add": {
+     "npm": 0.425,
+     "pnpm": 0.475,
+     "Yarn": 0.925,
+     "Bun": 0.052
+    },
+    "later": {
+     "npm": 0.425,
+     "pnpm": 0.162,
+     "Yarn": 0.913,
+     "Bun": 0.05
+    }
+   }
+  },
+  {
+   "project": "josdejong/jsoneditor",
+   "commit": "85dfeee8129f2a47ca67d8475327f9e3716797d5",
+   "stars": 12267,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 755,
+    "pnpm": 755,
+    "Yarn": 766,
+    "Bun": 753
+   },
+   "s": {
+    "first": {
+     "npm": 11.314,
+     "pnpm": 0.94,
+     "Yarn": 7.31,
+     "Bun": 0.586
+    },
+    "ci": {
+     "npm": 5.605,
+     "pnpm": 0.933,
+     "Yarn": 4.88,
+     "Bun": 0.378
+    },
+    "again": {
+     "npm": 4.071,
+     "pnpm": 0.179,
+     "Yarn": 2.518,
+     "Bun": 0.054
+    },
+    "add": {
+     "npm": 0.87,
+     "pnpm": 0.476,
+     "Yarn": 1.171,
+     "Bun": 0.059
+    },
+    "later": {
+     "npm": 0.843,
+     "pnpm": 0.231,
+     "Yarn": 1.177,
+     "Bun": 0.057
+    }
+   }
+  },
+  {
+   "project": "dotansimha/graphql-code-generator",
+   "commit": "9c88b5fea6a5582aadabf87dbc059a709cbf80a3",
+   "stars": 11272,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 44,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "only part",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "two packages want different versions of a third",
+     "says": "eslint@\"^8 || ^9\" from @theguild/eslint-config@0.13.4\nnpm error node_modules/@theguild/eslint-config\nnpm error   dev @theguild/eslint-config@\"0.13.4\" from the root project\nnpm error\nnpm error Fix the upstream dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /lane/home/.npm/_logs/2026-12-29T04_23_04_441Z-eresolve-report.txt\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T04_23_04_441Z-debug-0.log"
+    },
+    "Yarn": {
+     "reason": "written for another installer",
+     "says": [
+      "dev-test/apollo-tooling: @apollo/client",
+      "dev-test/apollo-tooling: @graphql-codegen/add",
+      "dev-test/apollo-tooling: @graphql-codegen/cli",
+      "dev-test/apollo-tooling: @graphql-codegen/near-operation-file-preset",
+      "dev-test/apollo-tooling: @graphql-codegen/plugin-helpers"
+     ]
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 1562,
+    "Yarn": 830,
+    "Bun": 1545
+   },
+   "s": {
+    "first": {
+     "pnpm": 7.283,
+     "Yarn": 13.087,
+     "Bun": 4.596
+    },
+    "ci": {
+     "pnpm": 3.979,
+     "Yarn": 7.488,
+     "Bun": 2.26
+    },
+    "again": {
+     "pnpm": 0.648,
+     "Yarn": 3.793,
+     "Bun": 0.241
+    },
+    "add": {
+     "pnpm": 4.658,
+     "Yarn": 1.515,
+     "Bun": 0.088
+    },
+    "later": {
+     "pnpm": 0.978,
+     "Yarn": 1.444,
+     "Bun": 0.094
+    }
+   }
+  },
+  {
+   "project": "47ng/nuqs",
+   "commit": "c7a2eb3fef4d721994aedd420606dcecfb2f6273",
+   "stars": 10937,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 19,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "failed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": "npm error code EUNSUPPORTEDPROTOCOL\nnpm error Unsupported URL Type \"catalog:\": catalog:knip\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T02_27_48_944Z-debug-0.log"
+    },
+    "Yarn": {
+     "reason": "written for another installer",
+     "says": "➤ YN0000: · Yarn 4.19.0\n➤ YN0000: ┌ Resolution step\n➤ YN0082: │ knip@catalog:knip: catalog \"knip\" not found or empty\n➤ YN0000: └ Completed\n➤ YN0000: · Failed with errors in 0s 20ms"
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 1400,
+    "Yarn": 0,
+    "Bun": 1389
+   },
+   "s": {
+    "first": {
+     "pnpm": 5.71,
+     "Bun": 3.655
+    },
+    "ci": {
+     "pnpm": 3.836,
+     "Bun": 2.508
+    },
+    "again": {
+     "pnpm": 0.784,
+     "Bun": 0.346
+    },
+    "add": {
+     "pnpm": 2.942,
+     "Bun": 0.081
+    },
+    "later": {
+     "pnpm": 0.913,
+     "Bun": 0.077
+    }
+   }
+  },
+  {
+   "project": "Natively-AI-assistant/natively-cluely-ai-assistant",
+   "commit": "075620291cc668d303bb3c5d1bd405e93cc75468",
+   "stars": 3617,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 1305,
+    "pnpm": 1312,
+    "Yarn": 1264,
+    "Bun": 1299
+   },
+   "s": {
+    "first": {
+     "npm": 44.998,
+     "pnpm": 10.623,
+     "Yarn": 40.58,
+     "Bun": 8.827
+    },
+    "ci": {
+     "npm": 27.591,
+     "pnpm": 9.772,
+     "Yarn": 26.392,
+     "Bun": 8.04
+    },
+    "again": {
+     "npm": 20.686,
+     "pnpm": 0.696,
+     "Yarn": 13.398,
+     "Bun": 0.219
+    },
+    "add": {
+     "npm": 1.149,
+     "pnpm": 1.288,
+     "Yarn": 3.84,
+     "Bun": 0.074
+    },
+    "later": {
+     "npm": 1.162,
+     "pnpm": 0.547,
+     "Yarn": 3.764,
+     "Bun": 0.067
+    }
+   }
+  },
+  {
+   "project": "microsoft/monaco-editor",
+   "commit": "0418f2436ebd5e7af507e42d78d060091d3d8b80",
+   "stars": 47100,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 523,
+    "pnpm": 511,
+    "Yarn": 522,
+    "Bun": 524
+   },
+   "s": {
+    "first": {
+     "npm": 14.502,
+     "pnpm": 1.94,
+     "Yarn": 10.04,
+     "Bun": 1.937
+    },
+    "ci": {
+     "npm": 6.21,
+     "pnpm": 1.664,
+     "Yarn": 5.478,
+     "Bun": 1.062
+    },
+    "again": {
+     "npm": 4.401,
+     "pnpm": 0.182,
+     "Yarn": 3.401,
+     "Bun": 0.041
+    },
+    "add": {
+     "npm": 0.752,
+     "pnpm": 0.713,
+     "Yarn": 1.265,
+     "Bun": 0.057
+    },
+    "later": {
+     "npm": 0.693,
+     "pnpm": 0.274,
+     "Yarn": 1.226,
+     "Bun": 0.055
+    }
+   }
+  },
+  {
+   "project": "gpbl/react-day-picker",
+   "commit": "02f601e4aa13f76000761d24f6c677ed0577470f",
+   "stars": 6996,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 12,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "failed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": "npm warn Unknown project config \"ignore-workspace-root-check\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm error code EUNSUPPORTEDPROTOCOL\nnpm error Unsupported URL Type \"workspace:\": workspace:*\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T02_28_46_099Z-debug-0.log"
+    },
+    "Yarn": {
+     "reason": "written for another installer",
+     "says": "t ny.getCandidates (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:143:1311)\n    at ny.getCandidates (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:143:1311)\n    at /tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:211:8429\n    at n1 (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:142:45058)\n    at Ze (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:211:8409)\n    at async Promise.allSettled (index 4)\n    at async pf (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:142:44386)\n➤ YN0000: └ Completed in 2s 895ms\n➤ YN0000: · Failed with errors in 2s 905ms"
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 1660,
+    "Yarn": 0,
+    "Bun": 1638
+   },
+   "s": {
+    "first": {
+     "pnpm": 3.531,
+     "Bun": 2.56
+    },
+    "ci": {
+     "pnpm": 2.242,
+     "Bun": 1.538
+    },
+    "again": {
+     "pnpm": 0.549,
+     "Bun": 0.227
+    },
+    "add": {
+     "pnpm": 1.819,
+     "Bun": 0.081
+    },
+    "later": {
+     "pnpm": 0.702,
+     "Bun": 0.077
+    }
+   }
+  },
+  {
+   "project": "JSONPath-Plus/JSONPath",
+   "commit": "fcc0fd758707ae988428d9803e727d1ae55b1c8b",
+   "stars": 1159,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "two packages want different versions of a third",
+     "says": "r peer @babel/core@\"^7.0.0\" from @rollup/plugin-babel@7.2.1\nnpm error node_modules/@rollup/plugin-babel\nnpm error   dev @rollup/plugin-babel@\"^7.2.1\" from the root project\nnpm error\nnpm error Fix the upstream dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /lane/home/.npm/_logs/2026-12-29T02_29_02_786Z-eresolve-report.txt\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T02_29_02_786Z-debug-0.log"
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 858,
+    "Yarn": 858,
+    "Bun": 856
+   },
+   "s": {
+    "first": {
+     "pnpm": 1.525,
+     "Yarn": 9.781,
+     "Bun": 0.872
+    },
+    "ci": {
+     "pnpm": 1.277,
+     "Yarn": 5.94,
+     "Bun": 0.471
+    },
+    "again": {
+     "pnpm": 0.214,
+     "Yarn": 3.097,
+     "Bun": 0.068
+    },
+    "add": {
+     "pnpm": 0.852,
+     "Yarn": 1.446,
+     "Bun": 0.061
+    },
+    "later": {
+     "pnpm": 0.314,
+     "Yarn": 1.438,
+     "Bun": 0.059
+    }
+   }
+  },
+  {
+   "project": "omni-media/omniclip",
+   "commit": "cbe581a4a788d9982ffd4a10025c678f9e8707d6",
+   "stars": 1477,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "failed"
+   },
+   "packages": {
+    "npm": 831,
+    "pnpm": 830,
+    "Yarn": 841,
+    "Bun": 827
+   },
+   "s": {
+    "first": {
+     "npm": 18.051,
+     "pnpm": 1.81,
+     "Yarn": 12.836,
+     "Bun": 1.249
+    },
+    "ci": {
+     "npm": 10.042,
+     "pnpm": 1.638,
+     "Yarn": 7.981,
+     "Bun": 0.953
+    },
+    "again": {
+     "npm": 7.82,
+     "pnpm": 0.312,
+     "Yarn": 4.891,
+     "Bun": 0.086
+    },
+    "add": {
+     "npm": 0.891,
+     "pnpm": 0.608,
+     "Yarn": 1.492,
+     "Bun": 0.061
+    },
+    "later": {
+     "npm": 0.917,
+     "pnpm": 0.298,
+     "Yarn": 1.826,
+     "Bun": 0.059
+    }
+   }
+  },
+  {
+   "project": "alan345/AI-Fullstack-SaaS-Boilerplate",
+   "commit": "1cd3b3ac226592595ac0e626a676ac81efcb8919",
+   "stars": 1436,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 6,
+   "answer": {
+    "npm": "only part",
+    "pnpm": "installed",
+    "Yarn": "only part",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": [
+      "client: @phosphor-icons/react",
+      "client: @tailwindcss/vite",
+      "client: @tanstack/react-query",
+      "client: @trpc/client",
+      "client: @trpc/server"
+     ]
+    },
+    "Yarn": {
+     "reason": "written for another installer",
+     "says": [
+      "client: @phosphor-icons/react",
+      "client: @tailwindcss/vite",
+      "client: @tanstack/react-query",
+      "client: @trpc/client",
+      "client: @trpc/server"
+     ]
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 148,
+    "pnpm": 474,
+    "Yarn": 148,
+    "Bun": 472
+   },
+   "s": {
+    "first": {
+     "npm": 3.471,
+     "pnpm": 2.509,
+     "Yarn": 2.756,
+     "Bun": 1.574
+    },
+    "ci": {
+     "npm": 1.823,
+     "pnpm": 1.567,
+     "Yarn": 1.681,
+     "Bun": 0.643
+    },
+    "again": {
+     "npm": 1.418,
+     "pnpm": 0.226,
+     "Yarn": 0.853,
+     "Bun": 0.114
+    },
+    "add": {
+     "npm": 0.466,
+     "pnpm": 1.108,
+     "Yarn": 0.571,
+     "Bun": 0.055
+    },
+    "later": {
+     "npm": 0.473,
+     "pnpm": 0.31,
+     "Yarn": 0.592,
+     "Bun": 0.053
+    }
+   }
+  },
+  {
+   "project": "graphile/worker",
+   "commit": "14b31469629e40d0071f1fa125a887cdb000af8c",
+   "stars": 2474,
+   "lockfile_of": [
+    "Yarn"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "two packages want different versions of a third",
+     "says": "pm error peer react@\"^16.8.4 || ^17.0.0\" from @docusaurus/core@2.4.3\nnpm error node_modules/@docusaurus/core\nnpm error   dev @docusaurus/core@\"2.4.3\" from the root project\nnpm error\nnpm error Fix the upstream dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /lane/home/.npm/_logs/2026-12-29T02_31_27_731Z-eresolve-report.txt\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T02_31_27_731Z-debug-0.log"
+    }
+   },
+   "as_left": {
+    "Yarn": "failed"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 1455,
+    "Yarn": 1477,
+    "Bun": 1450
+   },
+   "s": {
+    "first": {
+     "pnpm": 2.396,
+     "Yarn": 22.734,
+     "Bun": 1.835
+    },
+    "ci": {
+     "pnpm": 1.698,
+     "Yarn": 12.701,
+     "Bun": 0.783
+    },
+    "again": {
+     "pnpm": 0.428,
+     "Yarn": 5.114,
+     "Bun": 0.22
+    },
+    "add": {
+     "pnpm": 1.367,
+     "Yarn": 1.404,
+     "Bun": 0.092
+    },
+    "later": {
+     "pnpm": 0.502,
+     "Yarn": 1.452,
+     "Bun": 0.09
+    }
+   }
+  },
+  {
+   "project": "mihomo-party-org/clash-party",
+   "commit": "7926ddd8bc26e4a13f8657d607f83909bbf142f0",
+   "stars": 27764,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "only part",
+    "pnpm": "installed",
+    "Yarn": "failed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "the project refers to something that is missing, double or not used",
+     "says": "  --workspaces\nnpm error     Set to true to run the command in the context of **all** configured\nnpm error\nnpm error   --include-workspace-root\nnpm error     Include the workspace root when workspaces are enabled for a command.\nnpm error\nnpm error   --install-links\nnpm error     When set file: protocol dependencies will be packed and installed as\nnpm error\nnpm error\nnpm error aliases: clean-install, ic, install-clean, isntall-clean\nnpm error\nnpm error Run \"npm help ci\" for more info\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T02_32_19_306Z-debug-0.log"
+    },
+    "Yarn": {
+     "reason": "the project refers to something that is missing, double or not used",
+     "says": "➤ YN0000: · Yarn 4.19.0\n➤ YN0000: ┌ Resolution step\n➤ YN0001: │ Error: sysproxy-rs@file:src\\native\\sysproxy::locator=mihomo-party%40workspace%3A.: ENOENT: no such file or directory, lstat '/lane/w/src\\native\\sysproxy'\n➤ YN0000: └ Completed in 15s 21ms\n➤ YN0000: · Failed with errors in 15s 40ms"
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 1119,
+    "pnpm": 1152,
+    "Yarn": 0,
+    "Bun": 1115
+   },
+   "s": {
+    "first": {
+     "npm": 32.564,
+     "pnpm": 3.603,
+     "Bun": 2.731
+    },
+    "ci": {
+     "pnpm": 2.443,
+     "Bun": 1.384
+    },
+    "again": {
+     "pnpm": 0.488,
+     "Bun": 0.15
+    },
+    "add": {
+     "npm": 13.842,
+     "pnpm": 1.861,
+     "Bun": 0.068
+    },
+    "later": {
+     "npm": 1.306,
+     "pnpm": 0.651,
+     "Bun": 0.066
+    }
+   }
+  },
+  {
+   "project": "puemos/hls-downloader",
+   "commit": "1f05a855b22cc840dd558dbf1ea64a9c51bd3fa2",
+   "stars": 2794,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 5,
+   "answer": {
+    "npm": "only part",
+    "pnpm": "installed",
+    "Yarn": "only part",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": [
+      "src/background: @ffmpeg/ffmpeg",
+      "src/background: @hls-downloader/core",
+      "src/background: filenamify",
+      "src/background: redux",
+      "src/background: webext-redux"
+     ]
+    },
+    "Yarn": {
+     "reason": "written for another installer",
+     "says": [
+      "src/background: @ffmpeg/ffmpeg",
+      "src/background: @hls-downloader/core",
+      "src/background: filenamify",
+      "src/background: redux",
+      "src/background: webext-redux"
+     ]
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 377,
+    "pnpm": 617,
+    "Yarn": 351,
+    "Bun": 611
+   },
+   "s": {
+    "first": {
+     "npm": 6.936,
+     "pnpm": 2.167,
+     "Yarn": 3.55,
+     "Bun": 1.448
+    },
+    "ci": {
+     "npm": 3.443,
+     "pnpm": 1.592,
+     "Yarn": 2.535,
+     "Bun": 1.028
+    },
+    "again": {
+     "npm": 2.269,
+     "pnpm": 0.246,
+     "Yarn": 1.187,
+     "Bun": 0.077
+    },
+    "add": {
+     "npm": 0.596,
+     "pnpm": 1.377,
+     "Yarn": 0.706,
+     "Bun": 0.057
+    },
+    "later": {
+     "npm": 0.569,
+     "pnpm": 0.336,
+     "Yarn": 0.717,
+     "Bun": 0.055
+    }
+   }
+  },
+  {
+   "project": "drl990114/MarkFlowy",
+   "commit": "0b2932ec6c16dcc2a4ab4b8ca940ae8f6ed00d9c",
+   "stars": 2494,
+   "lockfile_of": [
+    "Yarn"
+   ],
+   "folders": 13,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "failed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": "npm error code EUNSUPPORTEDPROTOCOL\nnpm error Unsupported URL Type \"workspace:\": workspace:*\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T02_35_15_379Z-debug-0.log"
+    },
+    "Bun": {
+     "reason": "the project refers to something that is missing, double or not used",
+     "says": "bun install v1.5.0 (9749a871a)\n8 |     \"docs\"\n        ^\nerror: Workspace not found \"docs\"\n    at /lane/w/package.json:8:5"
+    }
+   },
+   "as_left": {
+    "Yarn": "failed"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 2720,
+    "Yarn": 2712,
+    "Bun": 0
+   },
+   "s": {
+    "first": {
+     "pnpm": 7.364,
+     "Yarn": 83.133
+    },
+    "ci": {
+     "pnpm": 5.912,
+     "Yarn": 58.765
+    },
+    "again": {
+     "pnpm": 1.164,
+     "Yarn": 20.101
+    },
+    "add": {
+     "pnpm": 3.428,
+     "Yarn": 3.157
+    },
+    "later": {
+     "pnpm": 1.323,
+     "Yarn": 3.749
+    }
+   }
+  },
+  {
+   "project": "remirror/remirror",
+   "commit": "61d27d389e90333adab7a42a3b6d282342793655",
+   "stars": 3031,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 105,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "failed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": "npm error code EUNSUPPORTEDPROTOCOL\nnpm error Unsupported URL Type \"workspace:\": workspace:*\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T02_32_46_714Z-debug-0.log"
+    },
+    "Yarn": {
+     "reason": "written for another installer",
+     "says": " ny.getCandidates (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:143:1311)\n    at ny.getCandidates (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:143:1311)\n    at /tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:211:8429\n    at n1 (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:142:45058)\n    at Ze (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:211:8409)\n    at async Promise.allSettled (index 32)\n    at async pf (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:142:44386)\n➤ YN0000: └ Completed in 9s 753ms\n➤ YN0000: · Failed with errors in 9s 770ms"
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 3039,
+    "Yarn": 0,
+    "Bun": 3019
+   },
+   "s": {
+    "first": {
+     "pnpm": 6.898,
+     "Bun": 4.149
+    },
+    "ci": {
+     "pnpm": 4.539,
+     "Bun": 2.213
+    },
+    "again": {
+     "pnpm": 1.049,
+     "Bun": 0.478
+    },
+    "add": {
+     "pnpm": 3.974,
+     "Bun": 0.105
+    },
+    "later": {
+     "pnpm": 1.425,
+     "Bun": 0.109
+    }
+   }
+  },
+  {
+   "project": "yetone/cumora",
+   "commit": "27f3d1250ea2965754954c0cbbe9a7598121c0ad",
+   "stars": 4429,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 914,
+    "pnpm": 912,
+    "Yarn": 890,
+    "Bun": 904
+   },
+   "s": {
+    "first": {
+     "npm": 23.519,
+     "pnpm": 3.411,
+     "Yarn": 17.849,
+     "Bun": 2.611
+    },
+    "ci": {
+     "npm": 12.958,
+     "pnpm": 2.841,
+     "Yarn": 11.425,
+     "Bun": 2.088
+    },
+    "again": {
+     "npm": 8.865,
+     "pnpm": 0.353,
+     "Yarn": 5.225,
+     "Bun": 0.09
+    },
+    "add": {
+     "npm": 1.03,
+     "pnpm": 1.023,
+     "Yarn": 1.819,
+     "Bun": 0.063
+    },
+    "later": {
+     "npm": 1.022,
+     "pnpm": 0.372,
+     "Yarn": 1.818,
+     "Bun": 0.061
+    }
+   }
+  },
+  {
+   "project": "tt-a1i/archify",
+   "commit": "4bf3d33a43a7f95e8c0af6c6194eafda4fcc8c87",
+   "stars": 115029,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 3,
+   "answer": {
+    "npm": "only part",
+    "pnpm": "installed",
+    "Yarn": "only part",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": [
+      "archify: simple-icons",
+      "archify/modules/code-analysis: @types/node",
+      "archify/modules/code-analysis: @xmldom/xmldom",
+      "archify/modules/code-analysis: ajv-draft-04",
+      "archify/modules/code-analysis: ajv-formats"
+     ]
+    },
+    "Yarn": {
+     "reason": "written for another installer",
+     "says": [
+      "archify: simple-icons",
+      "archify/modules/code-analysis: @types/node",
+      "archify/modules/code-analysis: @xmldom/xmldom",
+      "archify/modules/code-analysis: ajv-draft-04",
+      "archify/modules/code-analysis: ajv-formats"
+     ]
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 17,
+    "pnpm": 37,
+    "Yarn": 17,
+    "Bun": 36
+   },
+   "s": {
+    "first": {
+     "npm": 0.978,
+     "pnpm": 0.515,
+     "Yarn": 0.884,
+     "Bun": 0.381
+    },
+    "ci": {
+     "npm": 0.711,
+     "pnpm": 0.502,
+     "Yarn": 0.764,
+     "Bun": 0.272
+    },
+    "again": {
+     "npm": 0.553,
+     "pnpm": 0.078,
+     "Yarn": 0.385,
+     "Bun": 0.03
+    },
+    "add": {
+     "npm": 0.385,
+     "pnpm": 0.124,
+     "Yarn": 0.44,
+     "Bun": 0.05
+    },
+    "later": {
+     "npm": 0.381,
+     "pnpm": 0.123,
+     "Yarn": 0.433,
+     "Bun": 0.049
+    }
+   }
+  },
+  {
+   "project": "legeling/awesome-codex-pet",
+   "commit": "c7f8585c3037bb418fa2009c56119e24b8157043",
+   "stars": 1379,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 1,
+    "pnpm": 1,
+    "Yarn": 1,
+    "Bun": 1
+   },
+   "s": {
+    "first": {
+     "npm": 0.531,
+     "pnpm": 0.272,
+     "Yarn": 0.664,
+     "Bun": 0.137
+    },
+    "ci": {
+     "npm": 0.451,
+     "pnpm": 0.208,
+     "Yarn": 0.638,
+     "Bun": 0.124
+    },
+    "again": {
+     "npm": 0.35,
+     "pnpm": 0.022,
+     "Yarn": 0.319,
+     "Bun": 0.002
+    },
+    "add": {
+     "npm": 0.364,
+     "pnpm": 0.106,
+     "Yarn": 0.425,
+     "Bun": 0.049
+    },
+    "later": {
+     "npm": 0.372,
+     "pnpm": 0.103,
+     "Yarn": 0.424,
+     "Bun": 0.049
+    }
+   }
+  },
+  {
+   "project": "CarrotRub/Fit-Launcher",
+   "commit": "e9378c8075247cebd2ab861c180867158d06f7d7",
+   "stars": 1476,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 334,
+    "pnpm": 334,
+    "Yarn": 344,
+    "Bun": 334
+   },
+   "s": {
+    "first": {
+     "npm": 12.689,
+     "pnpm": 1.631,
+     "Yarn": 8.629,
+     "Bun": 1.057
+    },
+    "ci": {
+     "npm": 6.559,
+     "pnpm": 1.217,
+     "Yarn": 4.869,
+     "Bun": 0.436
+    },
+    "again": {
+     "npm": 5.42,
+     "pnpm": 0.195,
+     "Yarn": 2.634,
+     "Bun": 0.09
+    },
+    "add": {
+     "npm": 0.55,
+     "pnpm": 0.726,
+     "Yarn": 1.365,
+     "Bun": 0.055
+    },
+    "later": {
+     "npm": 0.554,
+     "pnpm": 0.217,
+     "Yarn": 1.354,
+     "Bun": 0.053
+    }
+   }
+  },
+  {
+   "project": "mantou132/Spotify-Lyrics",
+   "commit": "c2f3c80a26f60cd3fdd42e593c21d35d2f5da838",
+   "stars": 1063,
+   "lockfile_of": [
+    "Yarn"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "Yarn": "failed"
+   },
+   "packages": {
+    "npm": 779,
+    "pnpm": 776,
+    "Yarn": 791,
+    "Bun": 770
+   },
+   "s": {
+    "first": {
+     "npm": 15.675,
+     "pnpm": 1.835,
+     "Yarn": 10.079,
+     "Bun": 1.015
+    },
+    "ci": {
+     "npm": 7.947,
+     "pnpm": 1.716,
+     "Yarn": 5.942,
+     "Bun": 0.495
+    },
+    "again": {
+     "npm": 6.035,
+     "pnpm": 0.293,
+     "Yarn": 3.115,
+     "Bun": 0.099
+    },
+    "add": {
+     "npm": 0.789,
+     "pnpm": 0.782,
+     "Yarn": 1.355,
+     "Bun": 0.059
+    },
+    "later": {
+     "npm": 0.846,
+     "pnpm": 0.256,
+     "Yarn": 1.379,
+     "Bun": 0.058
+    }
+   }
+  },
+  {
+   "project": "stimulus-components/stimulus-components",
+   "commit": "56a6800d362d9b5b89e61515cbf8234c1334ca1d",
+   "stars": 1461,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 34,
+   "answer": {
+    "npm": "only part",
+    "pnpm": "installed",
+    "Yarn": "only part",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": [
+      "components/carousel: swiper",
+      "components/chartjs: chart.js",
+      "components/color-picker: @simonwep/pickr",
+      "components/dropdown: stimulus-use",
+      "components/lightbox: lightgallery"
+     ]
+    },
+    "Yarn": {
+     "reason": "written for another installer",
+     "says": [
+      "components/carousel: swiper",
+      "components/chartjs: chart.js",
+      "components/color-picker: @simonwep/pickr",
+      "components/dropdown: stimulus-use",
+      "components/lightbox: lightgallery"
+     ]
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 414,
+    "pnpm": 1153,
+    "Yarn": 402,
+    "Bun": 1147
+   },
+   "s": {
+    "first": {
+     "npm": 10.399,
+     "pnpm": 2.619,
+     "Yarn": 7.821,
+     "Bun": 1.674
+    },
+    "ci": {
+     "npm": 3.809,
+     "pnpm": 1.859,
+     "Yarn": 3.74,
+     "Bun": 0.952
+    },
+    "again": {
+     "npm": 2.607,
+     "pnpm": 0.441,
+     "Yarn": 1.722,
+     "Bun": 0.151
+    },
+    "add": {
+     "npm": 0.6,
+     "pnpm": 1.451,
+     "Yarn": 1.352,
+     "Bun": 0.07
+    },
+    "later": {
+     "npm": 0.599,
+     "pnpm": 0.491,
+     "Yarn": 1.346,
+     "Bun": 0.067
+    }
+   }
+  },
+  {
+   "project": "hoovercj/vscode-power-mode",
+   "commit": "32f69fb898f86adf4bf67fe7da62da3e96891aa1",
+   "stars": 1241,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 179,
+    "pnpm": 178,
+    "Yarn": 178,
+    "Bun": 178
+   },
+   "s": {
+    "first": {
+     "npm": 5.195,
+     "pnpm": 0.722,
+     "Yarn": 3.849,
+     "Bun": 0.528
+    },
+    "ci": {
+     "npm": 3.005,
+     "pnpm": 0.691,
+     "Yarn": 2.564,
+     "Bun": 0.345
+    },
+    "again": {
+     "npm": 2.294,
+     "pnpm": 0.082,
+     "Yarn": 1.285,
+     "Bun": 0.024
+    },
+    "add": {
+     "npm": 0.485,
+     "pnpm": 0.238,
+     "Yarn": 1.368,
+     "Bun": 0.052
+    },
+    "later": {
+     "npm": 0.482,
+     "pnpm": 0.139,
+     "Yarn": 1.395,
+     "Bun": 0.051
+    }
+   }
+  },
+  {
+   "project": "browserless/browserless",
+   "commit": "7f676c00b66c3d9da6bcd8a4e0e7fb75dfdd330b",
+   "stars": 14076,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 387,
+    "pnpm": 387,
+    "Yarn": 387,
+    "Bun": 386
+   },
+   "s": {
+    "first": {
+     "npm": 11.211,
+     "pnpm": 1.825,
+     "Yarn": 8.229,
+     "Bun": 1.276
+    },
+    "ci": {
+     "npm": 5.18,
+     "pnpm": 1.409,
+     "Yarn": 4.84,
+     "Bun": 0.778
+    },
+    "again": {
+     "npm": 4.017,
+     "pnpm": 0.138,
+     "Yarn": 2.371,
+     "Bun": 0.039
+    },
+    "add": {
+     "npm": 0.567,
+     "pnpm": 0.69,
+     "Yarn": 1.4,
+     "Bun": 0.054
+    },
+    "later": {
+     "npm": 0.557,
+     "pnpm": 0.186,
+     "Yarn": 1.343,
+     "Bun": 0.053
+    }
+   }
+  },
+  {
+   "project": "nucliweb/webperf-snippets",
+   "commit": "782f8fc378ee9b1a368349030a99aba1b51bdac1",
+   "stars": 1463,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 2,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 560,
+    "pnpm": 560,
+    "Yarn": 548,
+    "Bun": 559
+   },
+   "s": {
+    "first": {
+     "npm": 21.256,
+     "pnpm": 3.591,
+     "Yarn": 13.864,
+     "Bun": 2.555
+    },
+    "ci": {
+     "npm": 12.687,
+     "pnpm": 2.661,
+     "Yarn": 10.34,
+     "Bun": 1.986
+    },
+    "again": {
+     "npm": 10.085,
+     "pnpm": 0.298,
+     "Yarn": 5.021,
+     "Bun": 0.115
+    },
+    "add": {
+     "npm": 0.762,
+     "pnpm": 0.974,
+     "Yarn": 1.505,
+     "Bun": 0.056
+    },
+    "later": {
+     "npm": 0.761,
+     "pnpm": 0.314,
+     "Yarn": 1.611,
+     "Bun": 0.053
+    }
+   }
+  },
+  {
+   "project": "cloudflare/kumo",
+   "commit": "e300bc4ed6b9be3e0012326c1c3496310c7b9b45",
+   "stars": 4430,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 5,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "failed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": "npm error code EUNSUPPORTEDPROTOCOL\nnpm error Unsupported URL Type \"catalog:\": catalog:\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T02_37_00_391Z-debug-0.log"
+    },
+    "Yarn": {
+     "reason": "written for another installer",
+     "says": "➤ YN0000: · Yarn 4.19.0\n➤ YN0000: ┌ Resolution step\n➤ YN0082: │ @types/node@catalog:: default catalog not found or empty\n➤ YN0000: └ Completed\n➤ YN0000: · Failed with errors in 0s 15ms"
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 906,
+    "Yarn": 0,
+    "Bun": 897
+   },
+   "s": {
+    "first": {
+     "pnpm": 3.875,
+     "Bun": 2.704
+    },
+    "ci": {
+     "pnpm": 3.089,
+     "Bun": 2.058
+    },
+    "again": {
+     "pnpm": 0.464,
+     "Bun": 0.214
+    },
+    "add": {
+     "pnpm": 1.555,
+     "Bun": 0.065
+    },
+    "later": {
+     "pnpm": 0.476,
+     "Bun": 0.065
+    }
+   }
+  },
+  {
+   "project": "injaneity/pi-computer-use",
+   "commit": "67e9e2f77643f84605b738a3198048a88e92190e",
+   "stars": 2198,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 126,
+    "pnpm": 126,
+    "Yarn": 7,
+    "Bun": 126
+   },
+   "s": {
+    "first": {
+     "npm": 5.92,
+     "pnpm": 0.816,
+     "Yarn": 1.811,
+     "Bun": 0.824
+    },
+    "ci": {
+     "npm": 3.95,
+     "pnpm": 0.807,
+     "Yarn": 1.228,
+     "Bun": 0.438
+    },
+    "again": {
+     "npm": 3.315,
+     "pnpm": 0.123,
+     "Yarn": 0.563,
+     "Bun": 0.041
+    },
+    "add": {
+     "npm": 0.451,
+     "pnpm": 0.263,
+     "Yarn": 1.358,
+     "Bun": 0.055
+    },
+    "later": {
+     "npm": 0.447,
+     "pnpm": 0.152,
+     "Yarn": 1.358,
+     "Bun": 0.053
+    }
+   }
+  },
+  {
+   "project": "archiverjs/node-archiver",
+   "commit": "52d1d349dfa2bf17956ecab56f477736688a9c5e",
+   "stars": 2984,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 168,
+    "pnpm": 168,
+    "Yarn": 168,
+    "Bun": 168
+   },
+   "s": {
+    "first": {
+     "npm": 3.097,
+     "pnpm": 0.465,
+     "Yarn": 2.156,
+     "Bun": 0.266
+    },
+    "ci": {
+     "npm": 1.691,
+     "pnpm": 0.403,
+     "Yarn": 1.608,
+     "Bun": 0.183
+    },
+    "again": {
+     "npm": 1.137,
+     "pnpm": 0.052,
+     "Yarn": 0.821,
+     "Bun": 0.014
+    },
+    "add": {
+     "npm": 0.475,
+     "pnpm": 0.172,
+     "Yarn": 0.573,
+     "Bun": 0.052
+    },
+    "later": {
+     "npm": 0.468,
+     "pnpm": 0.125,
+     "Yarn": 0.576,
+     "Bun": 0.052
+    }
+   }
+  },
+  {
+   "project": "LouisBarranqueiro/reapop",
+   "commit": "bdcdfb5912fe5a40c1631041ac386c1d42f91508",
+   "stars": 1561,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 1457,
+    "pnpm": 1452,
+    "Yarn": 1468,
+    "Bun": 1440
+   },
+   "s": {
+    "first": {
+     "npm": 26.844,
+     "pnpm": 2.168,
+     "Yarn": 15.459,
+     "Bun": 1.341
+    },
+    "ci": {
+     "npm": 12.21,
+     "pnpm": 2.043,
+     "Yarn": 9.405,
+     "Bun": 0.665
+    },
+    "again": {
+     "npm": 8.895,
+     "pnpm": 0.392,
+     "Yarn": 4.647,
+     "Bun": 0.142
+    },
+    "add": {
+     "npm": 1.347,
+     "pnpm": 1.192,
+     "Yarn": 1.914,
+     "Bun": 0.076
+    },
+    "later": {
+     "npm": 1.319,
+     "pnpm": 0.513,
+     "Yarn": 1.905,
+     "Bun": 0.074
+    }
+   }
+  },
+  {
+   "project": "mockoon/mockoon",
+   "commit": "08717029aa0c5588304e5a61e276d1e96c29f270",
+   "stars": 8526,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 7,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 1522,
+    "pnpm": 1449,
+    "Yarn": 1506,
+    "Bun": 1476
+   },
+   "s": {
+    "first": {
+     "npm": 39.621,
+     "pnpm": 4.545,
+     "Yarn": 27.689,
+     "Bun": 3.27
+    },
+    "ci": {
+     "npm": 20.251,
+     "pnpm": 2.885,
+     "Yarn": 14.694,
+     "Bun": 1.781
+    },
+    "again": {
+     "npm": 15.15,
+     "pnpm": 0.56,
+     "Yarn": 7.8,
+     "Bun": 0.27
+    },
+    "add": {
+     "npm": 1.446,
+     "pnpm": 2.078,
+     "Yarn": 2.296,
+     "Bun": 0.071
+    },
+    "later": {
+     "npm": 1.463,
+     "pnpm": 0.63,
+     "Yarn": 2.183,
+     "Bun": 0.071
+    }
+   }
+  },
+  {
+   "project": "parallax/jsPDF",
+   "commit": "20d32998267745aa5336e299baa65d4f45916fb5",
+   "stars": 31313,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 790,
+    "pnpm": 793,
+    "Yarn": 810,
+    "Bun": 789
+   },
+   "s": {
+    "first": {
+     "npm": 13.369,
+     "pnpm": 1.365,
+     "Yarn": 8.171,
+     "Bun": 0.766
+    },
+    "ci": {
+     "npm": 5.965,
+     "pnpm": 1.276,
+     "Yarn": 4.809,
+     "Bun": 0.36
+    },
+    "again": {
+     "npm": 4.202,
+     "pnpm": 0.221,
+     "Yarn": 2.381,
+     "Bun": 0.059
+    },
+    "add": {
+     "npm": 0.793,
+     "pnpm": 0.815,
+     "Yarn": 1.131,
+     "Bun": 0.059
+    },
+    "later": {
+     "npm": 0.804,
+     "pnpm": 0.266,
+     "Yarn": 1.075,
+     "Bun": 0.057
+    }
+   }
+  },
+  {
+   "project": "mbrevda/react-image",
+   "commit": "c3cde6272ff617351ac77850da8218412e4f6ea5",
+   "stars": 1230,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 5,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "failed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "asks for code from outside npm, which this installer refuses unless told",
+     "says": "npm error code EALLOWGIT\nnpm error Fetching packages of type \"git\" have been disabled\nnpm error Refusing to fetch \"@mbrevda/agent-skills@github:mbrevda/agent-skills#v1.0.0\"\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T02_39_36_150Z-debug-0.log"
+    },
+    "Yarn": {
+     "reason": "asks for code from outside npm, which this installer refuses unless told",
+     "says": "➤ YN0000: · Yarn 4.19.0\n➤ YN0000: ┌ Resolution step\n➤ YN0080: │ @mbrevda/agent-skills@github:mbrevda/agent-skills#v1.0.0: Request to 'https://github.com/mbrevda/agent-skills.git' has been blocked because it doesn't match any of the patterns in 'approvedGitRepositories'\n➤ YN0000: └ Completed in 4s 118ms\n➤ YN0000: · Failed with errors in 4s 128ms"
+    }
+   },
+   "as_left": {
+    "npm": "failed"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 520,
+    "Yarn": 0,
+    "Bun": 514
+   },
+   "s": {
+    "first": {},
+    "ci": {},
+    "again": {},
+    "add": {},
+    "later": {}
+   }
+  },
+  {
+   "project": "software-mansion/TypeGPU",
+   "commit": "64d3f97ae1f149eca7a039a1a3e68e0422d023a8",
+   "stars": 3408,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 27,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "failed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": "npm error code EUNSUPPORTEDPROTOCOL\nnpm error Unsupported URL Type \"workspace:\": workspace:*\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T02_39_45_927Z-debug-0.log"
+    },
+    "Yarn": {
+     "reason": "written for another installer",
+     "says": "➤ YN0000: · Yarn 4.19.0\n➤ YN0000: ┌ Resolution step\n➤ YN0082: │ @types/bun@catalog:types: catalog \"types\" not found or empty\n➤ YN0000: └ Completed\n➤ YN0000: · Failed with errors in 0s 15ms"
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 1559,
+    "Yarn": 0,
+    "Bun": 1549
+   },
+   "s": {
+    "first": {},
+    "ci": {},
+    "again": {},
+    "add": {},
+    "later": {}
+   }
+  },
+  {
+   "project": "MagicMirrorOrg/MagicMirror",
+   "commit": "f138f5b690ceab6450f55c852ac81d268363f563",
+   "stars": 24338,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 609,
+    "pnpm": 611,
+    "Yarn": 600,
+    "Bun": 608
+   },
+   "s": {
+    "first": {
+     "npm": 13.387,
+     "pnpm": 1.895,
+     "Yarn": 7.527,
+     "Bun": 1.244
+    },
+    "ci": {
+     "npm": 5.69,
+     "pnpm": 1.236,
+     "Yarn": 4.221,
+     "Bun": 0.822
+    },
+    "again": {
+     "npm": 4.65,
+     "pnpm": 0.201,
+     "Yarn": 2.192,
+     "Bun": 0.052
+    },
+    "add": {
+     "npm": 0.637,
+     "pnpm": 0.953,
+     "Yarn": 0.972,
+     "Bun": 0.055
+    },
+    "later": {
+     "npm": 0.656,
+     "pnpm": 0.243,
+     "Yarn": 1.014,
+     "Bun": 0.058
+    }
+   }
+  },
+  {
+   "project": "nthnclrk/CleanFrame",
+   "commit": "8ebf35680027446aa69bbe2e4e19098b8f157105",
+   "stars": 1328,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 79,
+    "pnpm": 79,
+    "Yarn": 79,
+    "Bun": 79
+   },
+   "s": {
+    "first": {
+     "npm": 2.093,
+     "pnpm": 0.536,
+     "Yarn": 2.097,
+     "Bun": 0.408
+    },
+    "ci": {
+     "npm": 1.028,
+     "pnpm": 0.465,
+     "Yarn": 1.37,
+     "Bun": 0.153
+    },
+    "again": {
+     "npm": 0.738,
+     "pnpm": 0.035,
+     "Yarn": 0.561,
+     "Bun": 0.007
+    },
+    "add": {
+     "npm": 0.465,
+     "pnpm": 0.114,
+     "Yarn": 0.525,
+     "Bun": 0.051
+    },
+    "later": {
+     "npm": 0.439,
+     "pnpm": 0.114,
+     "Yarn": 0.534,
+     "Bun": 0.052
+    }
+   }
+  },
+  {
+   "project": "leon-ai/leon",
+   "commit": "1f31bb224857bdc63b2836fb3579a3c7f9fb0b47",
+   "stars": 17803,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "two packages want different versions of a third",
+     "says": " not resolve dependency:\nnpm error peer typescript@\"^5.9.3\" from @tobilu/qmd@2.9.0\nnpm error node_modules/@tobilu/qmd\nnpm error   @tobilu/qmd@\"2.9.0\" from the root project\nnpm error\nnpm error Fix the upstream dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /lane/home/.npm/_logs/2026-12-29T04_23_23_792Z-eresolve-report.txt\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T04_23_23_792Z-debug-0.log"
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 888,
+    "Yarn": 914,
+    "Bun": 1056
+   },
+   "s": {
+    "first": {
+     "pnpm": 8.329,
+     "Yarn": 23.916,
+     "Bun": 6.133
+    },
+    "ci": {
+     "pnpm": 7.93,
+     "Yarn": 16.845,
+     "Bun": 5.228
+    },
+    "again": {
+     "pnpm": 0.386,
+     "Yarn": 6.553,
+     "Bun": 0.131
+    },
+    "add": {
+     "pnpm": 1.314,
+     "Yarn": 1.605,
+     "Bun": 0.074
+    },
+    "later": {
+     "pnpm": 0.439,
+     "Yarn": 1.683,
+     "Bun": 0.072
+    }
+   }
+  },
+  {
+   "project": "auth0/angular2-jwt",
+   "commit": "64c09ef2845a4bf223114145200b508a35ebbbd6",
+   "stars": 2618,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "two packages want different versions of a third",
+     "says": ">=3.8\" from karma-jasmine-html-reporter@1.7.0\nnpm error node_modules/karma-jasmine-html-reporter\nnpm error   dev karma-jasmine-html-reporter@\"^1.5.0\" from the root project\nnpm error\nnpm error Fix the upstream dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /lane/home/.npm/_logs/2026-12-29T02_41_46_730Z-eresolve-report.txt\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T02_41_46_730Z-debug-0.log"
+    }
+   },
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 1141,
+    "Yarn": 1168,
+    "Bun": 1094
+   },
+   "s": {
+    "first": {
+     "pnpm": 2.264,
+     "Yarn": 15.599,
+     "Bun": 1.561
+    },
+    "ci": {
+     "pnpm": 2.03,
+     "Yarn": 9.038,
+     "Bun": 0.808
+    },
+    "again": {
+     "pnpm": 0.376,
+     "Yarn": 4.638,
+     "Bun": 0.138
+    },
+    "add": {
+     "pnpm": 1.278,
+     "Yarn": 1.675,
+     "Bun": 0.068
+    },
+    "later": {
+     "pnpm": 0.455,
+     "Yarn": 1.735,
+     "Bun": 0.063
+    }
+   }
+  },
+  {
+   "project": "excalidraw/excalidraw-libraries",
+   "commit": "297a349eaff859e678f78d4dbc8e68df5fce42e5",
+   "stars": 1285,
+   "lockfile_of": [
+    "Yarn"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "Yarn": "failed"
+   },
+   "packages": {
+    "npm": 58,
+    "pnpm": 58,
+    "Yarn": 58,
+    "Bun": 58
+   },
+   "s": {
+    "first": {
+     "npm": 1.677,
+     "pnpm": 0.298,
+     "Yarn": 1.471,
+     "Bun": 0.214
+    },
+    "ci": {
+     "npm": 0.946,
+     "pnpm": 0.381,
+     "Yarn": 1.25,
+     "Bun": 0.155
+    },
+    "again": {
+     "npm": 0.623,
+     "pnpm": 0.035,
+     "Yarn": 0.509,
+     "Bun": 0.007
+    },
+    "add": {
+     "npm": 0.423,
+     "pnpm": 0.117,
+     "Yarn": 0.515,
+     "Bun": 0.051
+    },
+    "later": {
+     "npm": 0.435,
+     "pnpm": 0.119,
+     "Yarn": 0.52,
+     "Bun": 0.052
+    }
+   }
+  },
+  {
+   "project": "nasa/openmct",
+   "commit": "1deac4633fa14ed0fbe69ec3962aecea847da36c",
+   "stars": 13261,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 2,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 913,
+    "pnpm": 914,
+    "Yarn": 927,
+    "Bun": 891
+   },
+   "s": {
+    "first": {
+     "npm": 17.264,
+     "pnpm": 1.74,
+     "Yarn": 12.012,
+     "Bun": 1.142
+    },
+    "ci": {
+     "npm": 7.711,
+     "pnpm": 1.349,
+     "Yarn": 7.054,
+     "Bun": 0.505
+    },
+    "again": {
+     "npm": 5.424,
+     "pnpm": 0.268,
+     "Yarn": 3.55,
+     "Bun": 0.086
+    },
+    "add": {
+     "npm": 0.894,
+     "pnpm": 0.98,
+     "Yarn": 1.517,
+     "Bun": 0.061
+    },
+    "later": {
+     "npm": 0.92,
+     "pnpm": 0.302,
+     "Yarn": 1.506,
+     "Bun": 0.059
+    }
+   }
+  },
+  {
+   "project": "KartikTalwar/gmail.js",
+   "commit": "95f05fc4e8a75b8acca826732dd5adf5f1bc0e2d",
+   "stars": 3843,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 379,
+    "pnpm": 379,
+    "Yarn": 379,
+    "Bun": 379
+   },
+   "s": {
+    "first": {
+     "npm": 6.224,
+     "pnpm": 0.763,
+     "Yarn": 5.91,
+     "Bun": 0.523
+    },
+    "ci": {
+     "npm": 2.881,
+     "pnpm": 0.745,
+     "Yarn": 4.392,
+     "Bun": 0.26
+    },
+    "again": {
+     "npm": 1.875,
+     "pnpm": 0.098,
+     "Yarn": 1.665,
+     "Bun": 0.025
+    },
+    "add": {
+     "npm": 0.574,
+     "pnpm": 0.33,
+     "Yarn": 1.374,
+     "Bun": 0.053
+    },
+    "later": {
+     "npm": 0.562,
+     "pnpm": 0.187,
+     "Yarn": 1.399,
+     "Bun": 0.052
+    }
+   }
+  },
+  {
+   "project": "Mentra-Community/MentraOS",
+   "commit": "892ac3c45e36407e33641a15211e0fd7e0993166",
+   "stars": 2517,
+   "lockfile_of": [
+    "Bun",
+    "npm",
+    "pnpm"
+   ],
+   "folders": 21,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "failed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": "npm error code EUNSUPPORTEDPROTOCOL\nnpm error Unsupported URL Type \"workspace:\": workspace:*\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T04_12_52_088Z-debug-0.log"
+    },
+    "pnpm": {
+     "reason": "written for another installer",
+     "says": "olve dependency tree: No matching version found for @mentra/cloud-protocol@3.6.0 while fetching it from https://registry.npmjs.org/\n\n      Failed to resolve @mentra/cloud-protocol@3.6.0\n  help: The latest release of @mentra/cloud-protocol is \"3.5.0\".\n\n        Other releases are:\n          * beta: 3.5.0-beta.2235\n          * candidate-3.1.0: 3.1.0\n          * candidate-3.1.1: 3.1.1\n          * candidate-3.2.1: 3.2.1\n          * candidate-3.3.0: 3.3.0\n          * dev: 3.6.0-dev.2292\n\n        If you need the full list of all 1823 published versions run \"pnpm view @mentra/cloud-protocol versions\"."
+    }
+   },
+   "as_left": {
+    "npm": "failed",
+    "pnpm": "failed",
+    "Bun": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 0,
+    "Yarn": 826,
+    "Bun": 835
+   },
+   "s": {
+    "first": {
+     "Yarn": 12.635,
+     "Bun": 1.488
+    },
+    "ci": {
+     "Yarn": 7.356,
+     "Bun": 0.916
+    },
+    "again": {
+     "Yarn": 4.223,
+     "Bun": 0.11
+    },
+    "add": {
+     "Yarn": 1.908,
+     "Bun": 0.063
+    },
+    "later": {
+     "Yarn": 1.89,
+     "Bun": 0.06
+    }
+   }
+  },
+  {
+   "project": "omdsh-dev/dsh-mnemon",
+   "commit": "e24f0e5bcbc2b4975019cd3185afda9f8e32e8b2",
+   "stars": 1372,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 21,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "failed",
+    "Bun": "installed"
+   },
+   "why": {
+    "Yarn": {
+     "reason": "a package was too new for its waiting time",
+     "says": "➤ YN0000: · Yarn 4.19.0\n➤ YN0000: ┌ Resolution step\n➤ YN0016: │ dsh-mnemon-source-memory-spaces@npm:0.5.47: All versions satisfying \"0.5.47\" are quarantined\n➤ YN0000: └ Completed in 4s 422ms\n➤ YN0000: · Failed with errors in 4s 433ms"
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 950,
+    "pnpm": 933,
+    "Yarn": 0,
+    "Bun": 933
+   },
+   "s": {
+    "first": {
+     "npm": 31.841,
+     "pnpm": 2.816,
+     "Bun": 2.177
+    },
+    "ci": {
+     "npm": 14.752,
+     "pnpm": 2.514,
+     "Bun": 1.716
+    },
+    "again": {
+     "npm": 11.388,
+     "pnpm": 0.413,
+     "Bun": 0.175
+    },
+    "add": {
+     "npm": 0.984,
+     "pnpm": 4.336,
+     "Bun": 0.102
+    },
+    "later": {
+     "npm": 1.0,
+     "pnpm": 3.433,
+     "Bun": 0.098
+    }
+   }
+  },
+  {
+   "project": "margelo/react-native-vision-camera",
+   "commit": "d54fc486c3a9dd6837f1b1429a381499ad400d89",
+   "stars": 9698,
+   "lockfile_of": [
+    "Bun"
+   ],
+   "folders": 9,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "two packages want different versions of a third",
+     "says": "om @release-it-plugins/workspaces@5.0.3\nnpm error node_modules/@release-it-plugins/workspaces\nnpm error   dev @release-it-plugins/workspaces@\"^5.0.3\" from the root project\nnpm error\nnpm error Fix the upstream dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /lane/home/.npm/_logs/2026-12-29T02_44_19_873Z-eresolve-report.txt\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T02_44_19_873Z-debug-0.log"
+    }
+   },
+   "as_left": {
+    "Bun": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 1296,
+    "Yarn": 1226,
+    "Bun": 1286
+   },
+   "s": {
+    "first": {
+     "pnpm": 6.776,
+     "Yarn": 29.599,
+     "Bun": 6.279
+    },
+    "ci": {
+     "pnpm": 6.621,
+     "Yarn": 21.182,
+     "Bun": 5.457
+    },
+    "again": {
+     "pnpm": 0.628,
+     "Yarn": 11.326,
+     "Bun": 0.322
+    },
+    "add": {
+     "pnpm": 2.116,
+     "Yarn": 5.251,
+     "Bun": 0.073
+    },
+    "later": {
+     "pnpm": 0.752,
+     "Yarn": 4.424,
+     "Bun": 0.07
+    }
+   }
+  },
+  {
+   "project": "WordPress/gutenberg",
+   "commit": "6eac5f6eca971010620bfb1c40077b9d9e8739d3",
+   "stars": 11809,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 183,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "failed",
+    "Bun": "installed"
+   },
+   "why": {
+    "Yarn": {
+     "reason": "took more than five minutes",
+     "says": "➤ YN0000: · Yarn 4.19.0\n➤ YN0000: ┌ Resolution step"
+    }
+   },
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 2015,
+    "pnpm": 2165,
+    "Yarn": 0,
+    "Bun": 2014
+   },
+   "s": {
+    "first": {
+     "npm": 54.308,
+     "pnpm": 8.956,
+     "Bun": 4.827
+    },
+    "ci": {
+     "npm": 31.158,
+     "pnpm": 5.142,
+     "Bun": 3.645
+    },
+    "again": {
+     "npm": 27.875,
+     "pnpm": 1.0,
+     "Bun": 0.474
+    },
+    "add": {
+     "npm": 12.802,
+     "pnpm": 6.891,
+     "Bun": 0.241
+    },
+    "later": {
+     "npm": 13.81,
+     "pnpm": 4.177,
+     "Bun": 0.239
+    }
+   }
+  },
+  {
+   "project": "karanb192/awesome-claude-code-mods",
+   "commit": "0daa5411398ff43856b068fa578764fa3daddee6",
+   "stars": 1179,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 330,
+    "pnpm": 330,
+    "Yarn": 330,
+    "Bun": 330
+   },
+   "s": {
+    "first": {
+     "npm": 4.601,
+     "pnpm": 0.664,
+     "Yarn": 3.858,
+     "Bun": 0.444
+    },
+    "ci": {
+     "npm": 1.946,
+     "pnpm": 0.443,
+     "Yarn": 2.491,
+     "Bun": 0.188
+    },
+    "again": {
+     "npm": 1.143,
+     "pnpm": 0.079,
+     "Yarn": 1.003,
+     "Bun": 0.016
+    },
+    "add": {
+     "npm": 0.547,
+     "pnpm": 0.227,
+     "Yarn": 0.787,
+     "Bun": 0.054
+    },
+    "later": {
+     "npm": 0.53,
+     "pnpm": 0.15,
+     "Yarn": 0.801,
+     "Bun": 0.053
+    }
+   }
+  },
+  {
+   "project": "cloudflare/mcp",
+   "commit": "616f5db42c1cb2eecf39d5d3abcbd20541346ca6",
+   "stars": 1327,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 2,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 297,
+    "pnpm": 293,
+    "Yarn": 295,
+    "Bun": 293
+   },
+   "s": {
+    "first": {
+     "npm": 15.238,
+     "pnpm": 2.619,
+     "Yarn": 11.483,
+     "Bun": 2.056
+    },
+    "ci": {
+     "npm": 9.288,
+     "pnpm": 2.364,
+     "Yarn": 7.548,
+     "Bun": 1.615
+    },
+    "again": {
+     "npm": 7.15,
+     "pnpm": 0.247,
+     "Yarn": 3.934,
+     "Bun": 0.078
+    },
+    "add": {
+     "npm": 0.624,
+     "pnpm": 0.688,
+     "Yarn": 1.395,
+     "Bun": 0.052
+    },
+    "later": {
+     "npm": 0.611,
+     "pnpm": 0.232,
+     "Yarn": 1.406,
+     "Bun": 0.052
+    }
+   }
+  },
+  {
+   "project": "lakshaybhushan/vecto3d",
+   "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7",
+   "stars": 1500,
+   "lockfile_of": [
+    "Bun"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "Bun": "worked"
+   },
+   "packages": {
+    "npm": 736,
+    "pnpm": 717,
+    "Yarn": 727,
+    "Bun": 735
+   },
+   "s": {
+    "first": {
+     "npm": 24.12,
+     "pnpm": 3.786,
+     "Yarn": 18.26,
+     "Bun": 2.933
+    },
+    "ci": {
+     "npm": 13.299,
+     "pnpm": 3.449,
+     "Yarn": 10.492,
+     "Bun": 2.201
+    },
+    "again": {
+     "npm": 10.842,
+     "pnpm": 0.29,
+     "Yarn": 5.527,
+     "Bun": 0.103
+    },
+    "add": {
+     "npm": 0.978,
+     "pnpm": 1.138,
+     "Yarn": 1.908,
+     "Bun": 0.063
+    },
+    "later": {
+     "npm": 0.966,
+     "pnpm": 0.384,
+     "Yarn": 1.933,
+     "Bun": 0.061
+    }
+   }
+  },
+  {
+   "project": "spite/ccapture.js",
+   "commit": "f4e25a7fca6216740f57c58907d8eda8c882a0ba",
+   "stars": 3785,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 4,
+    "pnpm": 4,
+    "Yarn": 4,
+    "Bun": 4
+   },
+   "s": {
+    "first": {
+     "npm": 1.443,
+     "pnpm": 0.498,
+     "Yarn": 2.086,
+     "Bun": 0.31
+    },
+    "ci": {
+     "npm": 0.739,
+     "pnpm": 0.391,
+     "Yarn": 1.37,
+     "Bun": 0.169
+    },
+    "again": {
+     "npm": 0.595,
+     "pnpm": 0.026,
+     "Yarn": 0.516,
+     "Bun": 0.004
+    },
+    "add": {
+     "npm": 0.408,
+     "pnpm": 0.11,
+     "Yarn": 0.473,
+     "Bun": 0.053
+    },
+    "later": {
+     "npm": 0.415,
+     "pnpm": 0.109,
+     "Yarn": 0.495,
+     "Bun": 0.05
+    }
+   }
+  },
+  {
+   "project": "brianpetro/obsidian-smart-connections",
+   "commit": "fdc23706b5b9b190d451cefd1899e786291f840f",
+   "stars": 5639,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "failed",
+    "Yarn": "failed",
+    "Bun": "failed"
+   },
+   "why": {
+    "npm": {
+     "reason": "asks for code from outside npm, which this installer refuses unless told",
+     "says": "npm error code EALLOWGIT\nnpm error Fetching packages of type \"git\" have been disabled\nnpm error Refusing to fetch \"jsbrains@github:brianpetro/jsbrains#15d39476d88b98319025a6900ddd284c6a8f79b7\"\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T02_46_06_717Z-debug-0.log"
+    },
+    "pnpm": {
+     "reason": "the project refers to something that is missing, double or not used",
+     "says": "Error:   × installing dependencies\n  ╰─▶ Failed to resolve dependency tree: Failed to resolve dependency: Could not install from \"/lane/obsidian-smart-env\" as it does not exist.\n\n      Failed to resolve obsidian-smart-env@file:../obsidian-smart-env"
+    },
+    "Yarn": {
+     "reason": "asks for code from outside npm, which this installer refuses unless told",
+     "says": "➤ YN0000: · Yarn 4.19.0\n➤ YN0000: ┌ Resolution step\n➤ YN0080: │ jsbrains@github:brianpetro/jsbrains#15d39476d88b98319025a6900ddd284c6a8f79b7: Request to 'https://github.com/brianpetro/jsbrains.git' has been blocked because it doesn't match any of the patterns in 'approvedGitRepositories'\n➤ YN0000: └ Completed in 0s 498ms\n➤ YN0000: · Failed with errors in 0s 510ms"
+    },
+    "Bun": {
+     "reason": "the project refers to something that is missing, double or not used",
+     "says": "./jsbrains/smart-entities failed to resolve\nerror: smart-file-system@file:../jsbrains/smart-fs failed to resolve\nerror: smart-http-request@file:../jsbrains/smart-http-request failed to resolve\nerror: smart-model@file:../jsbrains/smart-model failed to resolve\nerror: smart-notices@file:../jsbrains/smart-notices failed to resolve\nerror: smart-settings@file:../jsbrains/smart-settings failed to resolve\nerror: smart-sources@file:../jsbrains/smart-sources failed to resolve\nerror: smart-utils@file:../jsbrains/smart-utils failed to resolve\nerror: smart-view@file:../jsbrains/smart-view failed to resolve"
+    }
+   },
+   "as_left": {
+    "npm": "failed"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 0,
+    "Yarn": 0,
+    "Bun": 0
+   },
+   "s": {
+    "first": {},
+    "ci": {},
+    "again": {},
+    "add": {},
+    "later": {}
+   }
+  },
+  {
+   "project": "remorses/playwriter",
+   "commit": "977b20ecc1b86d8ac22226d1b3c52baf8e40d116",
+   "stars": 4223,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 7,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "failed",
+    "Yarn": "failed",
+    "Bun": "failed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": "npm error code EUNSUPPORTEDPROTOCOL\nnpm error Unsupported URL Type \"workspace:\": workspace:^\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T04_21_31_315Z-debug-0.log"
+    },
+    "pnpm": {
+     "reason": "the project refers to something that is missing, double or not used",
+     "says": "ckages are deprecated: drizzle-kit@1.0.0-beta.22, drizzle-orm@1.0.0-beta.22 and eslint@9.39.4 (see \"pnpm audit deprecations\")\n\nError: ERR_PNPM_WORKSPACE_PKG_NOT_FOUND\n\n  × installing dependencies\n  ╰─▶ Failed to resolve dependency tree: In /lane/w/playwriter: \"@playwriter/patchright-core@workspace:^\" is in the dependencies but no package named \"@playwriter/patchright-core\" is present in the workspace\n\n      Failed to resolve @playwriter/patchright-core@workspace:^\n  help: Packages found in the workspace: @xmorse/playwright-core, db, mcp-extension, playwright-internal, playwriter, root, website"
+    },
+    "Yarn": {
+     "reason": "written for another installer",
+     "says": "t ny.getCandidates (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:143:1311)\n    at ny.getCandidates (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:143:1311)\n    at /tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:211:8429\n    at n1 (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:142:45058)\n    at Ze (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:211:8409)\n    at async Promise.allSettled (index 1)\n    at async pf (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:142:44386)\n➤ YN0000: └ Completed in 1s 371ms\n➤ YN0000: · Failed with errors in 1s 381ms"
+    },
+    "Bun": {
+     "reason": "the project refers to something that is missing, double or not used",
+     "says": "bun install v1.5.0 (9749a871a)\n34 |     \"patchright-playwriter/playwright/packages/playwright-core\",\n         ^\nerror: Workspace not found \"patchright-playwriter/playwright/packages/playwright-core\"\n    at /lane/w/package.json:34:5"
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 0,
+    "Yarn": 0,
+    "Bun": 0
+   },
+   "s": {
+    "first": {},
+    "ci": {},
+    "again": {},
+    "add": {},
+    "later": {}
+   }
+  },
+  {
+   "project": "u14app/neo-chat",
+   "commit": "08a269bb61a6058925c30828735515b853223f28",
+   "stars": 1892,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "failed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {
+    "pnpm": {
+     "reason": "the project refers to something that is missing, double or not used",
+     "says": "e hard linked from the content-addressable store to the virtual store.\n  Content-addressable store is at: /lane/home/.local/share/pnpm/store/v11\n  Virtual store is at:             node_modules/.pnpm\nDownloading @img/sharp-libvips-linux-x64@1.3.4: 8.21 MB/8.21 MB, done\n\n✗ 2 packages are deprecated: eslint@9.39.5 and node-domexception@1.0.0 (see \"pnpm audit deprecations\")\n\nError: ERR_PNPM_UNUSED_PATCH\n\n  × installing dependencies\n  ╰─▶ The following patches were not used: opfs-tools@0.7.4\n  help: Either remove them from \"patchedDependencies\" or update them to match packages in your dependencies."
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 1071,
+    "pnpm": 0,
+    "Yarn": 1068,
+    "Bun": 1071
+   },
+   "s": {
+    "first": {
+     "npm": 33.151,
+     "Yarn": 24.62,
+     "Bun": 4.059
+    },
+    "ci": {
+     "npm": 17.22,
+     "Yarn": 14.611,
+     "Bun": 2.93
+    },
+    "again": {
+     "npm": 13.178,
+     "Yarn": 7.627,
+     "Bun": 0.154
+    },
+    "add": {
+     "npm": 0.979,
+     "Yarn": 2.256,
+     "Bun": 0.068
+    },
+    "later": {
+     "npm": 0.991,
+     "Yarn": 2.281,
+     "Bun": 0.065
+    }
+   }
+  },
+  {
+   "project": "NarHakobyan/awesome-nest-boilerplate",
+   "commit": "8686be8d34aadc46c3d953233b7be7faddbead92",
+   "stars": 2823,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "two packages want different versions of a third",
+     "says": "er stripe@\"^18.0.0\" from @golevelup/nestjs-stripe@0.9.3\nnpm error node_modules/@golevelup/nestjs-stripe\nnpm error   @golevelup/nestjs-stripe@\"^0.9.3\" from the root project\nnpm error\nnpm error Fix the upstream dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /lane/home/.npm/_logs/2026-12-29T02_47_07_410Z-eresolve-report.txt\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T02_47_07_410Z-debug-0.log"
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 1431,
+    "Yarn": 1445,
+    "Bun": 1428
+   },
+   "s": {
+    "first": {
+     "pnpm": 3.198,
+     "Yarn": 20.816,
+     "Bun": 2.452
+    },
+    "ci": {
+     "pnpm": 2.595,
+     "Yarn": 11.238,
+     "Bun": 1.52
+    },
+    "again": {
+     "pnpm": 0.464,
+     "Yarn": 6.078,
+     "Bun": 0.186
+    },
+    "add": {
+     "pnpm": 1.441,
+     "Yarn": 1.93,
+     "Bun": 0.073
+    },
+    "later": {
+     "pnpm": 0.561,
+     "Yarn": 1.982,
+     "Bun": 0.07
+    }
+   }
+  },
+  {
+   "project": "is-a-dev/register",
+   "commit": "e768bf5fcfcdf63356ab01f88a902255ed687a4a",
+   "stars": 12263,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 141,
+    "pnpm": 141,
+    "Yarn": 141,
+    "Bun": 141
+   },
+   "s": {
+    "first": {
+     "npm": 2.539,
+     "pnpm": 0.459,
+     "Yarn": 2.117,
+     "Bun": 0.274
+    },
+    "ci": {
+     "npm": 1.4,
+     "pnpm": 0.389,
+     "Yarn": 1.488,
+     "Bun": 0.151
+    },
+    "again": {
+     "npm": 0.904,
+     "pnpm": 0.049,
+     "Yarn": 0.698,
+     "Bun": 0.015
+    },
+    "add": {
+     "npm": 0.442,
+     "pnpm": 0.138,
+     "Yarn": 0.552,
+     "Bun": 0.053
+    },
+    "later": {
+     "npm": 0.445,
+     "pnpm": 0.125,
+     "Yarn": 0.556,
+     "Bun": 0.053
+    }
+   }
+  },
+  {
+   "project": "expo/eas-cli",
+   "commit": "0a4d1fd769c6b7ec9cbbc5b5f0823efc97f43e99",
+   "stars": 1412,
+   "lockfile_of": [
+    "Yarn"
+   ],
+   "folders": 16,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "two packages want different versions of a third",
+     "says": "as-cli@28.5.0\nnpm error   packages/eas-cli\nnpm error     eas-cli@28.5.0\nnpm error     node_modules/eas-cli\nnpm error       workspace packages/eas-cli from the root project\nnpm error\nnpm error Fix the upstream dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /lane/home/.npm/_logs/2026-12-29T02_50_00_469Z-eresolve-report.txt\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T02_50_00_469Z-debug-0.log"
+    }
+   },
+   "as_left": {
+    "Yarn": "failed"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 1644,
+    "Yarn": 1637,
+    "Bun": 1612
+   },
+   "s": {
+    "first": {
+     "pnpm": 3.582,
+     "Yarn": 20.291,
+     "Bun": 2.549
+    },
+    "ci": {
+     "pnpm": 2.399,
+     "Yarn": 10.426,
+     "Bun": 1.324
+    },
+    "again": {
+     "pnpm": 0.459,
+     "Yarn": 5.703,
+     "Bun": 0.164
+    },
+    "add": {
+     "pnpm": 2.171,
+     "Yarn": 2.093,
+     "Bun": 0.076
+    },
+    "later": {
+     "pnpm": 0.706,
+     "Yarn": 2.136,
+     "Bun": 0.072
+    }
+   }
+  },
+  {
+   "project": "heyman/heynote",
+   "commit": "578a4bcbc1f179539aa4efd5872cae2c7208d816",
+   "stars": 5409,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 689,
+    "pnpm": 689,
+    "Yarn": 685,
+    "Bun": 682
+   },
+   "s": {
+    "first": {
+     "npm": 14.181,
+     "pnpm": 1.654,
+     "Yarn": 9.151,
+     "Bun": 1.3
+    },
+    "ci": {
+     "npm": 6.636,
+     "pnpm": 1.232,
+     "Yarn": 5.584,
+     "Bun": 0.9
+    },
+    "again": {
+     "npm": 5.549,
+     "pnpm": 0.196,
+     "Yarn": 2.78,
+     "Bun": 0.054
+    },
+    "add": {
+     "npm": 0.812,
+     "pnpm": 0.709,
+     "Yarn": 1.356,
+     "Bun": 0.057
+    },
+    "later": {
+     "npm": 0.811,
+     "pnpm": 0.242,
+     "Yarn": 1.386,
+     "Bun": 0.057
+    }
+   }
+  },
+  {
+   "project": "laravel/go",
+   "commit": "a02091c1b7b35b71f1a888fc0e03556b067fd8ce",
+   "stars": 2659,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 139,
+    "pnpm": 139,
+    "Yarn": 139,
+    "Bun": 139
+   },
+   "s": {
+    "first": {
+     "npm": 6.688,
+     "pnpm": 1.16,
+     "Yarn": 5.194,
+     "Bun": 0.905
+    },
+    "ci": {
+     "npm": 3.647,
+     "pnpm": 1.19,
+     "Yarn": 3.476,
+     "Bun": 0.736
+    },
+    "again": {
+     "npm": 2.792,
+     "pnpm": 0.101,
+     "Yarn": 1.638,
+     "Bun": 0.037
+    },
+    "add": {
+     "npm": 0.471,
+     "pnpm": 0.256,
+     "Yarn": 1.311,
+     "Bun": 0.052
+    },
+    "later": {
+     "npm": 0.481,
+     "pnpm": 0.147,
+     "Yarn": 1.372,
+     "Bun": 0.05
+    }
+   }
+  },
+  {
+   "project": "geotiffjs/geotiff.js",
+   "commit": "ff1a19cf22946b75d8936ce81d9c9a5f22dc8d23",
+   "stars": 1066,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 652,
+    "pnpm": 655,
+    "Yarn": 657,
+    "Bun": 650
+   },
+   "s": {
+    "first": {
+     "npm": 9.33,
+     "pnpm": 0.748,
+     "Yarn": 5.971,
+     "Bun": 0.497
+    },
+    "ci": {
+     "npm": 4.37,
+     "pnpm": 0.734,
+     "Yarn": 4.114,
+     "Bun": 0.309
+    },
+    "again": {
+     "npm": 3.12,
+     "pnpm": 0.159,
+     "Yarn": 1.84,
+     "Bun": 0.041
+    },
+    "add": {
+     "npm": 0.756,
+     "pnpm": 0.383,
+     "Yarn": 1.359,
+     "Bun": 0.057
+    },
+    "later": {
+     "npm": 0.743,
+     "pnpm": 0.219,
+     "Yarn": 1.37,
+     "Bun": 0.056
+    }
+   }
+  },
+  {
+   "project": "vercel-labs/skills",
+   "commit": "cf40f6eb937e8ec9212250622e95d59b276f6802",
+   "stars": 45538,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 198,
+    "pnpm": 198,
+    "Yarn": 191,
+    "Bun": 198
+   },
+   "s": {
+    "first": {
+     "npm": 5.027,
+     "pnpm": 0.934,
+     "Yarn": 3.573,
+     "Bun": 0.556
+    },
+    "ci": {
+     "npm": 2.37,
+     "pnpm": 0.65,
+     "Yarn": 2.629,
+     "Bun": 0.416
+    },
+    "again": {
+     "npm": 1.547,
+     "pnpm": 0.078,
+     "Yarn": 1.164,
+     "Bun": 0.014
+    },
+    "add": {
+     "npm": 0.481,
+     "pnpm": 0.568,
+     "Yarn": 1.304,
+     "Bun": 0.051
+    },
+    "later": {
+     "npm": 0.473,
+     "pnpm": 0.149,
+     "Yarn": 1.336,
+     "Bun": 0.05
+    }
+   }
+  },
+  {
+   "project": "21st-dev/magic-mcp",
+   "commit": "d88f4c188518eecc006bec65bcc1d511bdff01b9",
+   "stars": 7305,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 26,
+    "pnpm": 26,
+    "Yarn": 26,
+    "Bun": 26
+   },
+   "s": {
+    "first": {
+     "npm": 1.348,
+     "pnpm": 0.34,
+     "Yarn": 1.814,
+     "Bun": 0.239
+    },
+    "ci": {
+     "npm": 0.727,
+     "pnpm": 0.289,
+     "Yarn": 1.369,
+     "Bun": 0.136
+    },
+    "again": {
+     "npm": 0.508,
+     "pnpm": 0.028,
+     "Yarn": 0.493,
+     "Bun": 0.004
+    },
+    "add": {
+     "npm": 0.384,
+     "pnpm": 0.107,
+     "Yarn": 1.316,
+     "Bun": 0.049
+    },
+    "later": {
+     "npm": 0.382,
+     "pnpm": 0.107,
+     "Yarn": 1.336,
+     "Bun": 0.049
+    }
+   }
+  },
+  {
+   "project": "ubuntu/Tiling-Assistant",
+   "commit": "62b43228a8780bd435ec7a94892434e4950dcd41",
+   "stars": 1316,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 167,
+    "pnpm": 167,
+    "Yarn": 167,
+    "Bun": 165
+   },
+   "s": {
+    "first": {
+     "npm": 4.108,
+     "pnpm": 0.481,
+     "Yarn": 2.299,
+     "Bun": 0.294
+    },
+    "ci": {
+     "npm": 2.864,
+     "pnpm": 0.473,
+     "Yarn": 1.734,
+     "Bun": 0.202
+    },
+    "again": {
+     "npm": 1.749,
+     "pnpm": 0.05,
+     "Yarn": 0.839,
+     "Bun": 0.017
+    },
+    "add": {
+     "npm": 0.564,
+     "pnpm": 0.157,
+     "Yarn": 0.612,
+     "Bun": 0.053
+    },
+    "later": {
+     "npm": 0.566,
+     "pnpm": 0.127,
+     "Yarn": 0.63,
+     "Bun": 0.052
+    }
+   }
+  },
+  {
+   "project": "openclaw/clawsweeper",
+   "commit": "c56c1964d8329380448b0998af5ffa65c1fa1ee4",
+   "stars": 2022,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 2,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "two packages want different versions of a third",
+     "says": "tsgolint\nnpm error   peerOptional oxlint-tsgolint@\">=7.0.2008\" from oxlint@1.100.0\nnpm error   node_modules/oxlint\nnpm error     dev oxlint@\"^1.90.0\" from the root project\nnpm error\nnpm error Fix the upstream dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /lane/home/.npm/_logs/2026-12-29T02_51_25_655Z-eresolve-report.txt\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T02_51_25_655Z-debug-0.log"
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 62,
+    "Yarn": 64,
+    "Bun": 62
+   },
+   "s": {
+    "first": {
+     "pnpm": 1.769,
+     "Yarn": 5.63,
+     "Bun": 1.253
+    },
+    "ci": {
+     "pnpm": 2.044,
+     "Yarn": 4.09,
+     "Bun": 1.063
+    },
+    "again": {
+     "pnpm": 0.051,
+     "Yarn": 1.654,
+     "Bun": 0.011
+    },
+    "add": {
+     "pnpm": 0.286,
+     "Yarn": 1.328,
+     "Bun": 0.051
+    },
+    "later": {
+     "pnpm": 0.137,
+     "Yarn": 1.316,
+     "Bun": 0.05
+    }
+   }
+  },
+  {
+   "project": "thelounge/thelounge",
+   "commit": "70db8bcb6faf98e9c2a09018e26c28ae3eaa0b09",
+   "stars": 6392,
+   "lockfile_of": [
+    "Yarn"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "failed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "asks for code from outside npm, which this installer refuses unless told",
+     "says": "npm error code EALLOWGIT\nnpm error Fetching packages of type \"git\" have been disabled\nnpm error Refusing to fetch \"irc-framework@github:kiwiirc/irc-framework#807fa50\"\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T02_52_01_539Z-debug-0.log"
+    },
+    "Yarn": {
+     "reason": "asks for code from outside npm, which this installer refuses unless told",
+     "says": "➤ YN0000: · Yarn 4.19.0\n➤ YN0000: ┌ Resolution step\n➤ YN0080: │ irc-framework@github:kiwiirc/irc-framework#807fa50: Request to 'https://github.com/kiwiirc/irc-framework.git' has been blocked because it doesn't match any of the patterns in 'approvedGitRepositories'\n➤ YN0000: └ Completed in 4s 485ms\n➤ YN0000: · Failed with errors in 4s 496ms"
+    }
+   },
+   "as_left": {
+    "Yarn": "failed"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 839,
+    "Yarn": 0,
+    "Bun": 837
+   },
+   "s": {
+    "first": {},
+    "ci": {},
+    "again": {},
+    "add": {},
+    "later": {}
+   }
+  },
+  {
+   "project": "louislam/dockge",
+   "commit": "0329dabb5003f206d4fd9f7403a6af26d7138497",
+   "stars": 25065,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 724,
+    "pnpm": 729,
+    "Yarn": 725,
+    "Bun": 720
+   },
+   "s": {
+    "first": {
+     "npm": 15.583,
+     "pnpm": 1.809,
+     "Yarn": 10.473,
+     "Bun": 1.208
+    },
+    "ci": {
+     "npm": 7.228,
+     "pnpm": 1.737,
+     "Yarn": 6.581,
+     "Bun": 0.618
+    },
+    "again": {
+     "npm": 5.444,
+     "pnpm": 0.293,
+     "Yarn": 3.289,
+     "Bun": 0.092
+    },
+    "add": {
+     "npm": 0.707,
+     "pnpm": 0.87,
+     "Yarn": 1.372,
+     "Bun": 0.058
+    },
+    "later": {
+     "npm": 0.714,
+     "pnpm": 0.284,
+     "Yarn": 1.356,
+     "Bun": 0.056
+    }
+   }
+  },
+  {
+   "project": "codepawl/crucible",
+   "commit": "a0ee88508b8066e1378a277de7c5a900168646bb",
+   "stars": 1250,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 139,
+    "pnpm": 139,
+    "Yarn": 139,
+    "Bun": 137
+   },
+   "s": {
+    "first": {
+     "npm": 9.392,
+     "pnpm": 2.037,
+     "Yarn": 7.731,
+     "Bun": 1.552
+    },
+    "ci": {
+     "npm": 5.99,
+     "pnpm": 1.648,
+     "Yarn": 5.366,
+     "Bun": 1.249
+    },
+    "again": {
+     "npm": 4.892,
+     "pnpm": 0.134,
+     "Yarn": 2.834,
+     "Bun": 0.058
+    },
+    "add": {
+     "npm": 0.469,
+     "pnpm": 0.441,
+     "Yarn": 0.773,
+     "Bun": 0.052
+    },
+    "later": {
+     "npm": 0.466,
+     "pnpm": 0.166,
+     "Yarn": 0.774,
+     "Bun": 0.052
+    }
+   }
+  },
+  {
+   "project": "fastify/fastify-vite",
+   "commit": "2898fb0ed233f8cfc93f85a108918bf0c320fb9a",
+   "stars": 1128,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 33,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "failed",
+    "Bun": "failed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": "npm error code EUNSUPPORTEDPROTOCOL\nnpm error Unsupported URL Type \"catalog:\": catalog:\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T03_38_51_953Z-debug-0.log"
+    },
+    "Yarn": {
+     "reason": "written for another installer",
+     "says": "➤ YN0000: · Yarn 4.19.0\n➤ YN0000: ┌ Resolution step\n➤ YN0082: │ vite@catalog:: default catalog not found or empty\n➤ YN0000: └ Completed\n➤ YN0000: · Failed with errors in 0s 15ms"
+    },
+    "Bun": {
+     "reason": "the project refers to something that is missing, double or not used",
+     "says": "bun install v1.5.0 (9749a871a)\n2 |   \"name\": \"@fastify-vite/e2e-react-vanilla-ts-src\",\n              ^\nerror: Workspace name \"@fastify-vite/e2e-react-vanilla-ts-src\" already exists\n    at /lane/w/e2e/react-vanilla-ts/package.json:2:11\n\n2 |   \"name\": \"@fastify-vite/e2e-react-vanilla-ts-src\",\n              ^\nnote: Package name is also declared here\n   at /lane/w/e2e/react-vanilla-spa-ts/package.json:2:11"
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 676,
+    "Yarn": 0,
+    "Bun": 0
+   },
+   "s": {
+    "first": {
+     "pnpm": 3.105
+    },
+    "ci": {
+     "pnpm": 1.781
+    },
+    "again": {
+     "pnpm": 0.242
+    },
+    "add": {
+     "pnpm": 2.033
+    },
+    "later": {
+     "pnpm": 0.447
+    }
+   }
+  },
+  {
+   "project": "Budibase/budibase",
+   "commit": "dc31f566daf81057a0afd24c6a51e687d63b937e",
+   "stars": 28502,
+   "lockfile_of": [
+    "Yarn"
+   ],
+   "folders": 14,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "only part",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "two packages want different versions of a third",
+     "says": "npm error peer typescript@\"^5.x\" from openapi-typescript@7.13.0\nnpm error node_modules/openapi-typescript\nnpm error   dev openapi-typescript@\"7.13.0\" from the root project\nnpm error\nnpm error Fix the upstream dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /lane/home/.npm/_logs/2026-12-29T02_53_35_359Z-eresolve-report.txt\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T02_53_35_359Z-debug-0.log"
+    },
+    "pnpm": {
+     "reason": "written for another installer",
+     "says": [
+      "packages/backend-core: @aws-sdk/client-s3",
+      "packages/backend-core: @aws-sdk/lib-storage",
+      "packages/backend-core: @aws-sdk/s3-request-presigner",
+      "packages/backend-core: @budibase/nano",
+      "packages/backend-core: @budibase/pouchdb-replication-stream"
+     ]
+    }
+   },
+   "as_left": {
+    "Yarn": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 1061,
+    "Yarn": 2748,
+    "Bun": 2677
+   },
+   "s": {
+    "first": {},
+    "ci": {},
+    "again": {},
+    "add": {},
+    "later": {}
+   }
+  },
+  {
+   "project": "SonarSource/SonarJS",
+   "commit": "c9284e1bdbcc1a76727217e6a3d6b03e9192998d",
+   "stars": 1316,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 842,
+    "pnpm": 843,
+    "Yarn": 863,
+    "Bun": 839
+   },
+   "s": {
+    "first": {
+     "npm": 18.451,
+     "pnpm": 1.827,
+     "Yarn": 11.566,
+     "Bun": 1.187
+    },
+    "ci": {
+     "npm": 9.253,
+     "pnpm": 1.522,
+     "Yarn": 7.029,
+     "Bun": 0.729
+    },
+    "again": {
+     "npm": 6.67,
+     "pnpm": 0.306,
+     "Yarn": 3.667,
+     "Bun": 0.092
+    },
+    "add": {
+     "npm": 0.924,
+     "pnpm": 0.818,
+     "Yarn": 1.3,
+     "Bun": 0.063
+    },
+    "later": {
+     "npm": 0.958,
+     "pnpm": 0.347,
+     "Yarn": 1.324,
+     "Bun": 0.06
+    }
+   }
+  },
+  {
+   "project": "conwnet/github1s",
+   "commit": "42f0a326bae75ba31d67bce9b9a3f2e9bddf375e",
+   "stars": 23321,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 623,
+    "pnpm": 623,
+    "Yarn": 625,
+    "Bun": 623
+   },
+   "s": {
+    "first": {
+     "npm": 12.974,
+     "pnpm": 1.878,
+     "Yarn": 9.166,
+     "Bun": 1.337
+    },
+    "ci": {
+     "npm": 6.973,
+     "pnpm": 2.026,
+     "Yarn": 6.06,
+     "Bun": 0.799
+    },
+    "again": {
+     "npm": 5.051,
+     "pnpm": 0.177,
+     "Yarn": 3.11,
+     "Bun": 0.053
+    },
+    "add": {
+     "npm": 0.659,
+     "pnpm": 0.774,
+     "Yarn": 1.369,
+     "Bun": 0.056
+    },
+    "later": {
+     "npm": 0.662,
+     "pnpm": 0.232,
+     "Yarn": 1.382,
+     "Bun": 0.054
+    }
+   }
+  },
+  {
+   "project": "apptension/saas-boilerplate",
+   "commit": "a0151a03c2e4b5c71550fc81ddfd0ff6968f1fa2",
+   "stars": 3038,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 26,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "failed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "two packages want different versions of a third",
+     "says": "react@\"^16.6.0 || ^17.0.0 || ^18.0.0\" from react-helmet-async@1.3.0\nnpm error node_modules/react-helmet-async\nnpm error   react-helmet-async@\"^1.3.0\" from the root project\nnpm error\nnpm error Fix the upstream dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /lane/home/.npm/_logs/2026-12-29T02_57_06_193Z-eresolve-report.txt\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T02_57_06_193Z-debug-0.log"
+    },
+    "Yarn": {
+     "reason": "written for another installer",
+     "says": "y.getCandidates (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:143:1311)\n    at ny.getCandidates (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:143:1311)\n    at /tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:211:8429\n    at n1 (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:142:45058)\n    at Ze (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:211:8409)\n    at async Promise.allSettled (index 29)\n    at async pf (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:142:44386)\n➤ YN0000: └ Completed in 12s 309ms\n➤ YN0000: · Failed with errors in 12s 320ms"
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 3438,
+    "Yarn": 0,
+    "Bun": 3398
+   },
+   "s": {
+    "first": {
+     "pnpm": 10.231,
+     "Bun": 6.103
+    },
+    "ci": {
+     "pnpm": 6.231,
+     "Bun": 3.218
+    },
+    "again": {
+     "pnpm": 1.39,
+     "Bun": 0.724
+    },
+    "add": {
+     "pnpm": 5.341,
+     "Bun": 0.125
+    },
+    "later": {
+     "pnpm": 1.847,
+     "Bun": 0.121
+    }
+   }
+  },
+  {
+   "project": "unjs/defu",
+   "commit": "82632b66f5914e9946edce300e10633a3d5c0cb7",
+   "stars": 1451,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "two packages want different versions of a third",
+     "says": "odules/typescript\nnpm error   peerOptional typescript@\"^5.9.2\" from unbuild@3.6.1\nnpm error   node_modules/unbuild\nnpm error     dev unbuild@\"^3.6.1\" from the root project\nnpm error\nnpm error Fix the upstream dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /lane/home/.npm/_logs/2026-12-29T02_57_50_389Z-eresolve-report.txt\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T02_57_50_389Z-debug-0.log"
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 388,
+    "Yarn": 329,
+    "Bun": 388
+   },
+   "s": {
+    "first": {
+     "pnpm": 1.654,
+     "Yarn": 6.885,
+     "Bun": 1.106
+    },
+    "ci": {
+     "pnpm": 1.313,
+     "Yarn": 3.532,
+     "Bun": 0.73
+    },
+    "again": {
+     "pnpm": 0.115,
+     "Yarn": 1.604,
+     "Bun": 0.027
+    },
+    "add": {
+     "pnpm": 0.946,
+     "Yarn": 1.393,
+     "Bun": 0.055
+    },
+    "later": {
+     "pnpm": 0.234,
+     "Yarn": 1.331,
+     "Bun": 0.053
+    }
+   }
+  },
+  {
+   "project": "connorgallopo/Tracearr",
+   "commit": "8293a70062b2a077326aa9298a70f445de725c91",
+   "stars": 2811,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 8,
+   "answer": {
+    "npm": "only part",
+    "pnpm": "installed",
+    "Yarn": "only part",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": [
+      "apps/e2e: @playwright/test",
+      "apps/e2e: @tracearr/shared",
+      "apps/e2e: @types/pg",
+      "apps/e2e: ioredis",
+      "apps/e2e: pg"
+     ]
+    },
+    "Yarn": {
+     "reason": "written for another installer",
+     "says": [
+      "apps/e2e: @playwright/test",
+      "apps/e2e: @tracearr/shared",
+      "apps/e2e: @types/pg",
+      "apps/e2e: ioredis",
+      "apps/e2e: pg"
+     ]
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 278,
+    "pnpm": 1172,
+    "Yarn": 270,
+    "Bun": 1169
+   },
+   "s": {
+    "first": {
+     "npm": 7.112,
+     "pnpm": 3.546,
+     "Yarn": 4.577,
+     "Bun": 2.715
+    },
+    "ci": {
+     "npm": 3.853,
+     "pnpm": 2.766,
+     "Yarn": 3.462,
+     "Bun": 1.976
+    },
+    "again": {
+     "npm": 2.668,
+     "pnpm": 0.489,
+     "Yarn": 1.571,
+     "Bun": 0.203
+    },
+    "add": {
+     "npm": 0.525,
+     "pnpm": 1.71,
+     "Yarn": 0.735,
+     "Bun": 0.069
+    },
+    "later": {
+     "npm": 0.52,
+     "pnpm": 0.583,
+     "Yarn": 0.724,
+     "Bun": 0.066
+    }
+   }
+  },
+  {
+   "project": "SBoudrias/Inquirer.js",
+   "commit": "b0a79d06d39ddf3ce69458132468d2c3bc93026c",
+   "stars": 21652,
+   "lockfile_of": [
+    "Yarn"
+   ],
+   "folders": 32,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": "npm error code EUNSUPPORTEDPROTOCOL\nnpm error Unsupported URL Type \"workspace:\": workspace:*\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T02_58_41_335Z-debug-0.log"
+    }
+   },
+   "as_left": {
+    "Yarn": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 627,
+    "Yarn": 617,
+    "Bun": 611
+   },
+   "s": {
+    "first": {
+     "pnpm": 1.893,
+     "Yarn": 16.771,
+     "Bun": 1.651
+    },
+    "ci": {
+     "pnpm": 1.89,
+     "Yarn": 13.72,
+     "Bun": 1.283
+    },
+    "again": {
+     "pnpm": 0.261,
+     "Yarn": 3.246,
+     "Bun": 0.075
+    },
+    "add": {
+     "pnpm": 0.812,
+     "Yarn": 1.435,
+     "Bun": 0.059
+    },
+    "later": {
+     "pnpm": 0.345,
+     "Yarn": 1.481,
+     "Bun": 0.057
+    }
+   }
+  },
+  {
+   "project": "cfour-hi/gitstars",
+   "commit": "9a526da9bb78df2bbe06f6e922d9adfd01ecc268",
+   "stars": 1799,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 448,
+    "pnpm": 448,
+    "Yarn": 448,
+    "Bun": 448
+   },
+   "s": {
+    "first": {
+     "npm": 7.654,
+     "pnpm": 0.821,
+     "Yarn": 4.811,
+     "Bun": 0.444
+    },
+    "ci": {
+     "npm": 3.373,
+     "pnpm": 0.769,
+     "Yarn": 2.929,
+     "Bun": 0.284
+    },
+    "again": {
+     "npm": 2.239,
+     "pnpm": 0.124,
+     "Yarn": 1.488,
+     "Bun": 0.034
+    },
+    "add": {
+     "npm": 0.604,
+     "pnpm": 0.464,
+     "Yarn": 0.781,
+     "Bun": 0.054
+    },
+    "later": {
+     "npm": 0.597,
+     "pnpm": 0.177,
+     "Yarn": 0.781,
+     "Bun": 0.053
+    }
+   }
+  },
+  {
+   "project": "KunAgent/Kun",
+   "commit": "0e7a5b7251b006d08be3af1cebf57c4afb35442c",
+   "stars": 6395,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 6,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "failed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "two packages want different versions of a third",
+     "says": " @tiptap/extension-mathematics@3.31.3\nnpm error   node_modules/@tiptap/extension-mathematics\nnpm error     dev @tiptap/extension-mathematics@\"3.31.3\" from the root project\nnpm error\nnpm error Fix the upstream dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /lane/home/.npm/_logs/2026-12-29T02_59_41_786Z-eresolve-report.txt\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T02_59_41_786Z-debug-0.log"
+    },
+    "pnpm": {
+     "reason": "written for another installer",
+     "says": ": 13.95 MB/13.95 MB, done\nDownloading @img/sharp-libvips-linux-x64@1.3.5: 8.32 MB/8.32 MB, done\nDownloading tesseract.js-core@7.0.0: 16.93 MB/16.93 MB, done\n\n✗ 1 package is deprecated: mp4-muxer@5.2.2 (see \"pnpm audit deprecations\")\n\nError: ERR_PNPM_FETCH_404\n\n  × installing dependencies\n  ╰─▶ Failed to resolve dependency tree: GET https://registry.npmjs.org/@kun%2Fextension-api: Not Found - 404\n\n      Failed to resolve @kun/extension-api@1.5.0\n  help: @kun/extension-api is not in the npm registry, or you have no permission to fetch it.\n\n        No authorization header was set for the request."
+    }
+   },
+   "as_left": {
+    "npm": "failed"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 0,
+    "Yarn": 1693,
+    "Bun": 1666
+   },
+   "s": {
+    "first": {},
+    "ci": {},
+    "again": {},
+    "add": {},
+    "later": {}
+   }
+  },
+  {
+   "project": "LaoFeng-mouse/flyingmouse-format",
+   "commit": "f7d9eab18e91848f9740261d348717bae3f40c21",
+   "stars": 7635,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 433,
+    "pnpm": 522,
+    "Yarn": 516,
+    "Bun": 430
+   },
+   "s": {
+    "first": {
+     "npm": 9.278,
+     "pnpm": 2.03,
+     "Yarn": 6.713,
+     "Bun": 1.579
+    },
+    "ci": {
+     "npm": 5.489,
+     "pnpm": 1.84,
+     "Yarn": 4.877,
+     "Bun": 1.433
+    },
+    "again": {
+     "npm": 3.75,
+     "pnpm": 0.147,
+     "Yarn": 2.594,
+     "Bun": 0.04
+    },
+    "add": {
+     "npm": 0.608,
+     "pnpm": 0.473,
+     "Yarn": 1.068,
+     "Bun": 0.054
+    },
+    "later": {
+     "npm": 0.604,
+     "pnpm": 0.186,
+     "Yarn": 1.075,
+     "Bun": 0.053
+    }
+   }
+  },
+  {
+   "project": "markedjs/marked",
+   "commit": "ae646e4233a8560150460e463cbc243e8f4faac6",
+   "stars": 37387,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "failed",
+    "Yarn": "failed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "asks for code from outside npm, which this installer refuses unless told",
+     "says": "npm error code EALLOWREMOTE\nnpm error Fetching packages of type \"remote\" have been disabled\nnpm error Refusing to fetch \"marked-repo@https://github.com/markedjs/marked/tarball/v18.2.0\"\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T04_22_04_503Z-debug-0.log"
+    },
+    "pnpm": {
+     "reason": "asks for code from outside npm, which this installer refuses unless told",
+     "says": "Progress: resolved 0, reused 0, downloaded 1, added 0\nDownloading recheck-linux-x64@4.6.2: 9.68 MB/9.68 MB, done\nDownloading recheck-jar@4.6.2: 21.85 MB/21.85 MB, done\nError: ERR_PNPM_EXOTIC_SUBDEP\n\n  × installing dependencies\n  ╰─▶ Failed to resolve dependency tree: Exotic dependency \"marked-repo\" (resolved via url) is not allowed in subdependencies when blockExoticSubdeps is enabled"
+    },
+    "Yarn": {
+     "reason": "asks for code from outside npm, which this installer refuses unless told",
+     "says": "➤ YN0000: · Yarn 4.19.0\n➤ YN0000: ┌ Resolution step\n➤ YN0080: │ marked-repo@https://github.com/markedjs/marked/tarball/v18.2.0: Request to 'https://github.com/markedjs/marked.git' has been blocked because it doesn't match any of the patterns in 'approvedGitRepositories'\n➤ YN0000: └ Completed in 2s 967ms\n➤ YN0000: · Failed with errors in 2s 982ms"
+    }
+   },
+   "as_left": {
+    "npm": "failed"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 0,
+    "Yarn": 0,
+    "Bun": 603
+   },
+   "s": {
+    "first": {},
+    "ci": {},
+    "again": {},
+    "add": {},
+    "later": {}
+   }
+  },
+  {
+   "project": "mlightcad/mlightcad",
+   "commit": "ce32cdfe7ce8272c07853337ea037f75cc03e86b",
+   "stars": 1391,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 29,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "failed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": "npm error code EUNSUPPORTEDPROTOCOL\nnpm error Unsupported URL Type \"workspace:\": workspace:*\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T03_01_48_922Z-debug-0.log"
+    },
+    "Yarn": {
+     "reason": "a package was too new for its waiting time",
+     "says": "➤ YN0000: · Yarn 4.19.0\n➤ YN0000: ┌ Resolution step\n➤ YN0016: │ @mlightcad/data-model@npm:1.17.9: All versions satisfying \"1.17.9\" are quarantined\n➤ YN0000: └ Completed in 7s 648ms\n➤ YN0000: · Failed with errors in 7s 657ms"
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 1355,
+    "Yarn": 0,
+    "Bun": 1356
+   },
+   "s": {
+    "first": {
+     "pnpm": 4.971,
+     "Bun": 3.377
+    },
+    "ci": {
+     "pnpm": 3.431,
+     "Bun": 2.401
+    },
+    "again": {
+     "pnpm": 0.531,
+     "Bun": 0.26
+    },
+    "add": {
+     "pnpm": 2.027,
+     "Bun": 0.077
+    },
+    "later": {
+     "pnpm": 0.692,
+     "Bun": 0.073
+    }
+   }
+  },
+  {
+   "project": "lacymorrow/crossover",
+   "commit": "d9db2a04d18c51dd4394b2c115e77b9a0b3ed76e",
+   "stars": 1300,
+   "lockfile_of": [
+    "Bun",
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked",
+    "Bun": "failed"
+   },
+   "packages": {
+    "npm": 926,
+    "pnpm": 929,
+    "Yarn": 937,
+    "Bun": 926
+   },
+   "s": {
+    "first": {
+     "npm": 17.111,
+     "pnpm": 2.265,
+     "Yarn": 13.585,
+     "Bun": 1.62
+    },
+    "ci": {
+     "npm": 8.806,
+     "pnpm": 1.95,
+     "Yarn": 8.588,
+     "Bun": 1.178
+    },
+    "again": {
+     "npm": 5.712,
+     "pnpm": 0.232,
+     "Yarn": 3.774,
+     "Bun": 0.076
+    },
+    "add": {
+     "npm": 0.887,
+     "pnpm": 0.676,
+     "Yarn": 1.743,
+     "Bun": 0.06
+    },
+    "later": {
+     "npm": 0.989,
+     "pnpm": 0.282,
+     "Yarn": 1.746,
+     "Bun": 0.06
+    }
+   }
+  },
+  {
+   "project": "taroify/taroify",
+   "commit": "85360c168783aeadc31f61ea9831a7f6ba91fae0",
+   "stars": 1106,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 11,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "failed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": "npm error code EUNSUPPORTEDPROTOCOL\nnpm error Unsupported URL Type \"workspace:\": workspace:^\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T03_03_14_122Z-debug-0.log"
+    },
+    "Yarn": {
+     "reason": "written for another installer",
+     "says": "t ny.getCandidates (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:143:1311)\n    at ny.getCandidates (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:143:1311)\n    at /tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:211:8429\n    at n1 (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:142:45058)\n    at Ze (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:211:8409)\n    at async Promise.allSettled (index 1)\n    at async pf (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:142:44386)\n➤ YN0000: └ Completed in 4s 755ms\n➤ YN0000: · Failed with errors in 4s 773ms"
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 2375,
+    "Yarn": 0,
+    "Bun": 2376
+   },
+   "s": {
+    "first": {
+     "pnpm": 5.569,
+     "Bun": 4.03
+    },
+    "ci": {
+     "pnpm": 4.41,
+     "Bun": 2.808
+    },
+    "again": {
+     "pnpm": 0.776,
+     "Bun": 0.34
+    },
+    "add": {
+     "pnpm": 2.31,
+     "Bun": 0.094
+    },
+    "later": {
+     "pnpm": 0.898,
+     "Bun": 0.091
+    }
+   }
+  },
+  {
+   "project": "TabularisDB/tabularis",
+   "commit": "3088b4626fa3ef0b8ed949236ab77ba3e3d959fc",
+   "stars": 5861,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 5,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "failed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": "npm error code EUNSUPPORTEDPROTOCOL\nnpm error Unsupported URL Type \"workspace:\": workspace:*\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T03_04_15_796Z-debug-0.log"
+    },
+    "Yarn": {
+     "reason": "written for another installer",
+     "says": "  at ny.getCandidates (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:143:1311)\n    at ny.getCandidates (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:143:1311)\n    at /tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:211:8429\n    at n1 (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:142:45058)\n    at Ze (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:211:8409)\n    at async Promise.allSettled (index 3)\n    at async pf (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:142:44386)\n➤ YN0000: └ Completed in 6s 9ms\n➤ YN0000: · Failed with errors in 6s 20ms"
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 867,
+    "Yarn": 0,
+    "Bun": 864
+   },
+   "s": {
+    "first": {
+     "pnpm": 5.507,
+     "Bun": 3.741
+    },
+    "ci": {
+     "pnpm": 4.808,
+     "Bun": 2.884
+    },
+    "again": {
+     "pnpm": 0.437,
+     "Bun": 0.123
+    },
+    "add": {
+     "pnpm": 1.243,
+     "Bun": 0.06
+    },
+    "later": {
+     "pnpm": 0.38,
+     "Bun": 0.059
+    }
+   }
+  },
+  {
+   "project": "Nutlope/inspo",
+   "commit": "022f80977c1e84d86284b17c928ab4b29f37f3ed",
+   "stars": 1196,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 8,
+   "answer": {
+    "npm": "only part",
+    "pnpm": "installed",
+    "Yarn": "only part",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": [
+      "apps/cli: kleur",
+      "apps/cli: @types/node",
+      "apps/cli: tsx",
+      "apps/mcp: @inspo/db",
+      "apps/mcp: @inspo/shared"
+     ]
+    },
+    "Yarn": {
+     "reason": "written for another installer",
+     "says": [
+      "apps/cli: kleur",
+      "apps/cli: @types/node",
+      "apps/cli: tsx",
+      "apps/mcp: @inspo/db",
+      "apps/mcp: @inspo/shared"
+     ]
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 3,
+    "pnpm": 607,
+    "Yarn": 3,
+    "Bun": 615
+   },
+   "s": {
+    "first": {
+     "npm": 1.381,
+     "pnpm": 3.548,
+     "Yarn": 1.944,
+     "Bun": 2.69
+    },
+    "ci": {
+     "npm": 1.023,
+     "pnpm": 3.175,
+     "Yarn": 1.676,
+     "Bun": 1.794
+    },
+    "again": {
+     "npm": 0.773,
+     "pnpm": 0.285,
+     "Yarn": 0.715,
+     "Bun": 0.104
+    },
+    "add": {
+     "npm": 0.375,
+     "pnpm": 1.171,
+     "Yarn": 0.515,
+     "Bun": 0.058
+    },
+    "later": {
+     "npm": 0.373,
+     "pnpm": 0.324,
+     "Yarn": 0.5,
+     "Bun": 0.057
+    }
+   }
+  },
+  {
+   "project": "levy-street/world-of-claudecraft",
+   "commit": "39fc13e39d1c7c80b600890769d1c9adb95be76e",
+   "stars": 2387,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 945,
+    "pnpm": 947,
+    "Yarn": 952,
+    "Bun": 937
+   },
+   "s": {
+    "first": {
+     "npm": 33.227,
+     "pnpm": 4.714,
+     "Yarn": 29.008,
+     "Bun": 3.593
+    },
+    "ci": {
+     "npm": 17.845,
+     "pnpm": 4.812,
+     "Yarn": 16.091,
+     "Bun": 2.832
+    },
+    "again": {
+     "npm": 13.661,
+     "pnpm": 0.499,
+     "Yarn": 7.224,
+     "Bun": 0.212
+    },
+    "add": {
+     "npm": 0.922,
+     "pnpm": 1.043,
+     "Yarn": 2.268,
+     "Bun": 0.07
+    },
+    "later": {
+     "npm": 0.941,
+     "pnpm": 0.46,
+     "Yarn": 2.221,
+     "Bun": 0.064
+    }
+   }
+  },
+  {
+   "project": "imba/imba",
+   "commit": "2ce10adfd3fe0ad4ddfcadbec505822c064ae57c",
+   "stars": 6517,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 6,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 595,
+    "pnpm": 591,
+    "Yarn": 617,
+    "Bun": 589
+   },
+   "s": {
+    "first": {
+     "npm": 11.57,
+     "pnpm": 1.388,
+     "Yarn": 8.507,
+     "Bun": 1.052
+    },
+    "ci": {
+     "npm": 5.088,
+     "pnpm": 0.988,
+     "Yarn": 5.391,
+     "Bun": 0.519
+    },
+    "again": {
+     "npm": 3.664,
+     "pnpm": 0.179,
+     "Yarn": 2.841,
+     "Bun": 0.048
+    },
+    "add": {
+     "npm": 0.741,
+     "pnpm": 0.702,
+     "Yarn": 2.231,
+     "Bun": 0.059
+    },
+    "later": {
+     "npm": 0.743,
+     "pnpm": 0.239,
+     "Yarn": 1.793,
+     "Bun": 0.057
+    }
+   }
+  },
+  {
+   "project": "javranking/javranking-extension",
+   "commit": "d1ec5a2c01c96b560198e5ca1e4fd81dad32ed63",
+   "stars": 1290,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 174,
+    "pnpm": 174,
+    "Yarn": 167,
+    "Bun": 174
+   },
+   "s": {
+    "first": {
+     "npm": 5.411,
+     "pnpm": 0.932,
+     "Yarn": 3.751,
+     "Bun": 0.605
+    },
+    "ci": {
+     "npm": 2.274,
+     "pnpm": 0.648,
+     "Yarn": 2.232,
+     "Bun": 0.363
+    },
+    "again": {
+     "npm": 1.516,
+     "pnpm": 0.058,
+     "Yarn": 0.937,
+     "Bun": 0.015
+    },
+    "add": {
+     "npm": 0.523,
+     "pnpm": 0.653,
+     "Yarn": 1.373,
+     "Bun": 0.052
+    },
+    "later": {
+     "npm": 0.503,
+     "pnpm": 0.14,
+     "Yarn": 1.357,
+     "Bun": 0.052
+    }
+   }
+  },
+  {
+   "project": "vercel-labs/json-render",
+   "commit": "6907fa9944d22878bb3b62eb36b4dc1963d45f0b",
+   "stars": 20238,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 65,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "failed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": "npm error code EUNSUPPORTEDPROTOCOL\nnpm error Unsupported URL Type \"workspace:\": workspace:*\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T03_07_31_249Z-debug-0.log"
+    },
+    "pnpm": {
+     "reason": "needs an older Node.js than ours",
+     "says": "ma. The permissions are kept for future installs.\n[WARN] 1 override matched no dependency: @streamdown/code@1.0.2>shiki\nDownloading @scriptc/runtime-darwin-arm64@0.6.0: 68.03 MB/68.03 MB, done\nDownloading @scriptc/runtime-win32-x64-msvc@0.6.0: 88.69 MB/88.69 MB, done\n\n✗ 42 packages are deprecated: @esbuild-kit/core-utils@3.3.2, @esbuild-kit/esm-loader@2.6.5, @humanwhocodes/config-array@0.13.0 and 39 more (see \"pnpm audit deprecations\")\n\nError: ERR_PNPM_UNSUPPORTED_ENGINE\n\n  × installing dependencies\n  ╰─▶ Unsupported engine for phase@0.5.4: wanted: {\"node\":\"24.x\"} (current: {\"node\":\"26.15.1\"})"
+    }
+   },
+   "as_left": {
+    "pnpm": "failed"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 0,
+    "Yarn": 2568,
+    "Bun": 2552
+   },
+   "s": {
+    "first": {
+     "Bun": 12.489
+    },
+    "ci": {
+     "Bun": 10.37
+    },
+    "again": {
+     "Bun": 0.899
+    },
+    "add": {
+     "Bun": 0.11
+    },
+    "later": {
+     "Bun": 0.123
+    }
+   }
+  },
+  {
+   "project": "appium/appium-inspector",
+   "commit": "d974c8baf41831df46c1f34d87869d659d89fd48",
+   "stars": 1934,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 715,
+    "pnpm": 717,
+    "Yarn": 676,
+    "Bun": 707
+   },
+   "s": {
+    "first": {
+     "npm": 20.393,
+     "pnpm": 2.166,
+     "Yarn": 11.526,
+     "Bun": 1.607
+    },
+    "ci": {
+     "npm": 11.984,
+     "pnpm": 1.787,
+     "Yarn": 8.251,
+     "Bun": 1.301
+    },
+    "again": {
+     "npm": 9.272,
+     "pnpm": 0.389,
+     "Yarn": 4.398,
+     "Bun": 0.149
+    },
+    "add": {
+     "npm": 0.746,
+     "pnpm": 0.829,
+     "Bun": 0.057
+    },
+    "later": {
+     "npm": 0.749,
+     "pnpm": 0.368,
+     "Yarn": 1.374,
+     "Bun": 0.056
+    }
+   }
+  },
+  {
+   "project": "nestjs/nest",
+   "commit": "cc01faea7adbe6a549707b5d77a9016e97b8fc64",
+   "stars": 77520,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 11,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "failed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "two packages want different versions of a third",
+     "says": " dependency:\nnpm error peer graphql@\"^16.11.0\" from @apollo/server@5.5.5\nnpm error node_modules/@apollo/server\nnpm error   dev @apollo/server@\"5.5.5\" from the root project\nnpm error\nnpm error Fix the upstream dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /lane/home/.npm/_logs/2026-12-29T03_10_12_615Z-eresolve-report.txt\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T03_10_12_615Z-debug-0.log"
+    },
+    "Yarn": {
+     "reason": "the project refers to something that is missing, double or not used",
+     "says": "                                                                                                                                                                                                                                                                                                                                           \n\nError: Duplicate workspace name @nestjs/core: /lane/w/packages/core conflicts with /lane/w\n    at t.addWorkspace (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:211:2045)\n    at /tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:211:1842\n\nNode.js v26.15.1"
+    }
+   },
+   "as_left": {
+    "npm": "failed"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 1374,
+    "Yarn": 0,
+    "Bun": 1352
+   },
+   "s": {
+    "first": {
+     "pnpm": 3.095,
+     "Bun": 1.817
+    },
+    "ci": {
+     "pnpm": 2.278,
+     "Bun": 1.172
+    },
+    "again": {
+     "pnpm": 0.433,
+     "Bun": 0.165
+    },
+    "add": {
+     "pnpm": 1.452,
+     "Bun": 0.073
+    },
+    "later": {
+     "pnpm": 0.562,
+     "Bun": 0.071
+    }
+   }
+  },
+  {
+   "project": "wyb10a10/cocos_creator_framework",
+   "commit": "55abc703277f7a47592c1a4896c1f9a3ed131cdc",
+   "stars": 1049,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 8,
+    "pnpm": 8,
+    "Yarn": 10,
+    "Bun": 8
+   },
+   "s": {
+    "first": {
+     "npm": 1.304,
+     "pnpm": 0.342,
+     "Yarn": 1.8,
+     "Bun": 0.273
+    },
+    "ci": {
+     "npm": 0.666,
+     "pnpm": 0.314,
+     "Yarn": 1.273,
+     "Bun": 0.163
+    },
+    "again": {
+     "npm": 0.498,
+     "pnpm": 0.025,
+     "Yarn": 0.532,
+     "Bun": 0.003
+    },
+    "add": {
+     "npm": 0.383,
+     "pnpm": 0.104,
+     "Yarn": 1.317,
+     "Bun": 0.049
+    },
+    "later": {
+     "npm": 0.394,
+     "pnpm": 0.104,
+     "Yarn": 1.332,
+     "Bun": 0.048
+    }
+   }
+  },
+  {
+   "project": "tutti-os/tutti",
+   "commit": "8d117dc617baeee3d8bacff160667d321059cade",
+   "stars": 4010,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 45,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": "npm error code EUNSUPPORTEDPROTOCOL\nnpm error Unsupported URL Type \"workspace:\": workspace:*\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T03_11_17_715Z-debug-0.log"
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 1812,
+    "Yarn": 1740,
+    "Bun": 1799
+   },
+   "s": {
+    "first": {
+     "pnpm": 5.699,
+     "Yarn": 30.013,
+     "Bun": 4.462
+    },
+    "ci": {
+     "pnpm": 4.838,
+     "Yarn": 17.295,
+     "Bun": 3.06
+    },
+    "again": {
+     "pnpm": 0.721,
+     "Yarn": 9.437,
+     "Bun": 0.314
+    },
+    "add": {
+     "pnpm": 2.858,
+     "Yarn": 3.059,
+     "Bun": 0.079
+    },
+    "later": {
+     "pnpm": 0.892,
+     "Yarn": 2.964,
+     "Bun": 0.079
+    }
+   }
+  },
+  {
+   "project": "prosekit/prosekit",
+   "commit": "6f479b160150e86d842b637372444b8679bd36ff",
+   "stars": 1248,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 22,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "failed",
+    "Yarn": "failed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": "npm error code EUNSUPPORTEDPROTOCOL\nnpm error Unsupported URL Type \"catalog:\": catalog:\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T03_13_02_392Z-debug-0.log"
+    },
+    "pnpm": {
+     "reason": "two packages want different versions of a third",
+     "says": "↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓\nPackages awaiting approval:\n  @solidjs/web  skills\n  solid-js  skills\n  tsdown  skills\n\nRun \"pnpm approve\" to review the packages awaiting approval.\n\n✗ 1 package is deprecated: glob@13.0.7 (see \"pnpm audit deprecations\")\n\n[ERR_PNPM_PEER_DEP_ISSUES] Unmet peer dependencies\n\nwebsite\n  ✕ unmet peer @astrojs/markdown-satteri\n    Installed: 0.4.10\n    Wanted:\n      ^0.5.0:\n        @astrojs/mdx@8.2.1\nhint: To disable failing on peer dependency issues, add the following to pnpm-workspace.yaml in your project root:\n\n  strictPeerDependencies: false"
+    },
+    "Yarn": {
+     "reason": "written for another installer",
+     "says": "➤ YN0000: · Yarn 4.19.0\n➤ YN0000: ┌ Resolution step\n➤ YN0082: │ @types/node@catalog:: default catalog not found or empty\n➤ YN0000: └ Completed\n➤ YN0000: · Failed with errors in 0s 15ms"
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 0,
+    "Yarn": 0,
+    "Bun": 1119
+   },
+   "s": {
+    "first": {
+     "Bun": 3.478
+    },
+    "ci": {
+     "Bun": 2.514
+    },
+    "again": {
+     "Bun": 0.159
+    },
+    "add": {
+     "Bun": 0.07
+    },
+    "later": {
+     "Bun": 0.068
+    }
+   }
+  },
+  {
+   "project": "taiga-family/taiga-ui",
+   "commit": "aa24bc0a14273129ca814cce6ed660f3b6ff2d9e",
+   "stars": 4110,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 20,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "failed",
+    "Bun": "installed"
+   },
+   "why": {
+    "Yarn": {
+     "reason": "a package was too new for its waiting time",
+     "says": "➤ YN0000: · Yarn 4.19.0\n➤ YN0000: ┌ Resolution step\n➤ YN0016: │ @taiga-ui/configs@npm:0.578.0: All versions satisfying \"0.578.0\" are quarantined\n➤ YN0000: └ Completed in 6s 753ms\n➤ YN0000: · Failed with errors in 6s 763ms"
+    }
+   },
+   "as_left": {
+    "npm": "worked"
+   },
+   "packages": {
+    "npm": 2292,
+    "pnpm": 2329,
+    "Yarn": 0,
+    "Bun": 2240
+   },
+   "s": {
+    "first": {
+     "npm": 51.487,
+     "pnpm": 6.685,
+     "Bun": 3.344
+    },
+    "ci": {
+     "npm": 25.338,
+     "pnpm": 3.832,
+     "Bun": 1.946
+    },
+    "again": {
+     "npm": 19.304,
+     "pnpm": 0.829,
+     "Bun": 0.373
+    },
+    "add": {
+     "npm": 2.309,
+     "pnpm": 3.988,
+     "Bun": 0.1
+    },
+    "later": {
+     "npm": 2.383,
+     "pnpm": 1.431,
+     "Bun": 0.102
+    }
+   }
+  },
+  {
+   "project": "OpenAgentPlatform/Dive",
+   "commit": "100967e63f419d03c0038e095a40f62e82f3c65f",
+   "stars": 1825,
+   "lockfile_of": [
+    "npm"
+   ],
+   "folders": 2,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "npm": "failed"
+   },
+   "packages": {
+    "npm": 1408,
+    "pnpm": 1419,
+    "Yarn": 1281,
+    "Bun": 1402
+   },
+   "s": {
+    "first": {
+     "npm": 31.06,
+     "pnpm": 3.575,
+     "Yarn": 19.072,
+     "Bun": 3.061
+    },
+    "ci": {
+     "npm": 15.752,
+     "pnpm": 3.008,
+     "Yarn": 11.229,
+     "Bun": 2.072
+    },
+    "again": {
+     "npm": 11.345,
+     "pnpm": 0.448,
+     "Yarn": 5.82,
+     "Bun": 0.19
+    },
+    "add": {
+     "npm": 1.422,
+     "pnpm": 1.597,
+     "Yarn": 2.148,
+     "Bun": 0.069
+    },
+    "later": {
+     "npm": 1.452,
+     "pnpm": 0.562,
+     "Yarn": 2.104,
+     "Bun": 0.069
+    }
+   }
+  },
+  {
+   "project": "posva/vue-promised",
+   "commit": "59d51039b7e1f17a38e9ba50636bbea9592bb458",
+   "stars": 1925,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 418,
+    "pnpm": 418,
+    "Yarn": 417,
+    "Bun": 415
+   },
+   "s": {
+    "first": {
+     "npm": 9.218,
+     "pnpm": 1.085,
+     "Yarn": 6.842,
+     "Bun": 0.907
+    },
+    "ci": {
+     "npm": 3.973,
+     "pnpm": 1.138,
+     "Yarn": 4.489,
+     "Bun": 0.542
+    },
+    "again": {
+     "npm": 2.739,
+     "pnpm": 0.124,
+     "Yarn": 1.933,
+     "Bun": 0.029
+    },
+    "add": {
+     "npm": 0.577,
+     "pnpm": 0.556,
+     "Yarn": 1.381,
+     "Bun": 0.054
+    },
+    "later": {
+     "npm": 0.577,
+     "pnpm": 0.178,
+     "Yarn": 1.41,
+     "Bun": 0.053
+    }
+   }
+  },
+  {
+   "project": "1111mp/nvm-desktop",
+   "commit": "732bc053bfb9fa2758ba645cfefe5ca620b8ee12",
+   "stars": 1429,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 1,
+   "answer": {
+    "npm": "installed",
+    "pnpm": "installed",
+    "Yarn": "installed",
+    "Bun": "installed"
+   },
+   "why": {},
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 881,
+    "pnpm": 881,
+    "Yarn": 872,
+    "Bun": 880
+   },
+   "s": {
+    "first": {
+     "npm": 22.184,
+     "pnpm": 2.45,
+     "Yarn": 13.009,
+     "Bun": 1.881
+    },
+    "ci": {
+     "npm": 10.096,
+     "pnpm": 1.893,
+     "Yarn": 7.306,
+     "Bun": 1.342
+    },
+    "again": {
+     "npm": 8.443,
+     "pnpm": 0.334,
+     "Yarn": 3.982,
+     "Bun": 0.099
+    },
+    "add": {
+     "npm": 0.87,
+     "pnpm": 0.928,
+     "Yarn": 1.353,
+     "Bun": 0.06
+    },
+    "later": {
+     "npm": 0.882,
+     "pnpm": 0.38,
+     "Yarn": 1.39,
+     "Bun": 0.06
+    }
+   }
+  },
+  {
+   "project": "civitai/civitai",
+   "commit": "be8cd6c7be64390b773e3a4387230fe57d3d45e0",
+   "stars": 7346,
+   "lockfile_of": [
+    "pnpm"
+   ],
+   "folders": 34,
+   "answer": {
+    "npm": "failed",
+    "pnpm": "installed",
+    "Yarn": "failed",
+    "Bun": "installed"
+   },
+   "why": {
+    "npm": {
+     "reason": "written for another installer",
+     "says": "npm warn Unknown project config \"public-hoist-pattern\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm error code EUNSUPPORTEDPROTOCOL\nnpm error Unsupported URL Type \"workspace:\": workspace:*\nnpm error A complete log of this run can be found in: /lane/home/.npm/_logs/2026-12-29T04_20_22_357Z-debug-0.log"
+    },
+    "Yarn": {
+     "reason": "written for another installer",
+     "says": "ny.getCandidates (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:143:1311)\n    at ny.getCandidates (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:143:1311)\n    at /tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:211:8429\n    at n1 (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:142:45058)\n    at Ze (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:211:8409)\n    at async Promise.allSettled (index 5)\n    at async pf (/tools/yarn/node_modules/@yarnpkg/cli-dist/bin/yarn.js:142:44386)\n➤ YN0000: └ Completed in 19s 914ms\n➤ YN0000: · Failed with errors in 19s 923ms"
+    }
+   },
+   "as_left": {
+    "pnpm": "worked"
+   },
+   "packages": {
+    "npm": 0,
+    "pnpm": 2159,
+    "Yarn": 0,
+    "Bun": 2152
+   },
+   "s": {
+    "first": {
+     "pnpm": 8.739,
+     "Bun": 7.509
+    },
+    "ci": {
+     "pnpm": 6.864,
+     "Bun": 4.554
+    },
+    "again": {
+     "pnpm": 1.544,
+     "Bun": 0.709
+    },
+    "add": {
+     "pnpm": 3.952,
+     "Bun": 0.089
+    },
+    "later": {
+     "pnpm": 1.554,
+     "Bun": 0.086
+    }
+   }
+  }
+ ],
+ "pairs": {
+  "first": {
+   "npm and pnpm": {
+    "projects": 54,
+    "npm": 0,
+    "pnpm": 54,
+    "times pnpm to npm": 6.92
+   },
+   "npm and Yarn": {
+    "projects": 52,
+    "npm": 6,
+    "Yarn": 48,
+    "times Yarn to npm": 1.35
+   },
+   "npm and Bun": {
+    "projects": 55,
+    "npm": 0,
+    "Bun": 55,
+    "times Bun to npm": 9.95
+   },
+   "pnpm and Yarn": {
+    "projects": 64,
+    "pnpm": 64,
+    "Yarn": 0,
+    "times Yarn to pnpm": 0.19
+   },
+   "pnpm and Bun": {
+    "projects": 86,
+    "pnpm": 2,
+    "Bun": 86,
+    "times Bun to pnpm": 1.43
+   },
+   "Yarn and Bun": {
+    "projects": 65,
+    "Yarn": 0,
+    "Bun": 65,
+    "times Bun to Yarn": 7.29
+   }
+  },
+  "ci": {
+   "npm and pnpm": {
+    "projects": 54,
+    "npm": 0,
+    "pnpm": 54,
+    "times pnpm to npm": 4.2
+   },
+   "npm and Yarn": {
+    "projects": 52,
+    "npm": 19,
+    "Yarn": 39,
+    "times Yarn to npm": 1.07
+   },
+   "npm and Bun": {
+    "projects": 55,
+    "npm": 0,
+    "Bun": 55,
+    "times Bun to npm": 8.09
+   },
+   "pnpm and Yarn": {
+    "projects": 64,
+    "pnpm": 64,
+    "Yarn": 0,
+    "times Yarn to pnpm": 0.26
+   },
+   "pnpm and Bun": {
+    "projects": 86,
+    "pnpm": 0,
+    "Bun": 86,
+    "times Bun to pnpm": 1.88
+   },
+   "Yarn and Bun": {
+    "projects": 65,
+    "Yarn": 0,
+    "Bun": 65,
+    "times Bun to Yarn": 7.41
+   }
+  },
+  "again": {
+   "npm and pnpm": {
+    "projects": 54,
+    "npm": 0,
+    "pnpm": 54,
+    "times pnpm to npm": 23.98
+   },
+   "npm and Yarn": {
+    "projects": 52,
+    "npm": 2,
+    "Yarn": 51,
+    "times Yarn to npm": 1.62
+   },
+   "npm and Bun": {
+    "projects": 55,
+    "npm": 0,
+    "Bun": 55,
+    "times Bun to npm": 83.44
+   },
+   "pnpm and Yarn": {
+    "projects": 64,
+    "pnpm": 64,
+    "Yarn": 0,
+    "times Yarn to pnpm": 0.07
+   },
+   "pnpm and Bun": {
+    "projects": 86,
+    "pnpm": 0,
+    "Bun": 86,
+    "times Bun to pnpm": 3.14
+   },
+   "Yarn and Bun": {
+    "projects": 65,
+    "Yarn": 0,
+    "Bun": 65,
+    "times Bun to Yarn": 49.88
+   }
+  },
+  "add": {
+   "npm and pnpm": {
+    "projects": 54,
+    "npm": 24,
+    "pnpm": 34,
+    "times pnpm to npm": 1.31
+   },
+   "npm and Yarn": {
+    "projects": 51,
+    "npm": 51,
+    "Yarn": 0,
+    "times Yarn to npm": 0.54
+   },
+   "npm and Bun": {
+    "projects": 55,
+    "npm": 0,
+    "Bun": 55,
+    "times Bun to npm": 12.0
+   },
+   "pnpm and Yarn": {
+    "projects": 63,
+    "pnpm": 62,
+    "Yarn": 4,
+    "times Yarn to pnpm": 0.44
+   },
+   "pnpm and Bun": {
+    "projects": 86,
+    "pnpm": 0,
+    "Bun": 86,
+    "times Bun to pnpm": 12.5
+   },
+   "Yarn and Bun": {
+    "projects": 64,
+    "Yarn": 0,
+    "Bun": 64,
+    "times Bun to Yarn": 22.5
+   }
+  },
+  "later": {
+   "npm and pnpm": {
+    "projects": 54,
+    "npm": 1,
+    "pnpm": 53,
+    "times pnpm to npm": 2.89
+   },
+   "npm and Yarn": {
+    "projects": 52,
+    "npm": 52,
+    "Yarn": 0,
+    "times Yarn to npm": 0.54
+   },
+   "npm and Bun": {
+    "projects": 55,
+    "npm": 0,
+    "Bun": 55,
+    "times Bun to npm": 12.3
+   },
+   "pnpm and Yarn": {
+    "projects": 64,
+    "pnpm": 64,
+    "Yarn": 0,
+    "times Yarn to pnpm": 0.19
+   },
+   "pnpm and Bun": {
+    "projects": 86,
+    "pnpm": 0,
+    "Bun": 86,
+    "times Bun to pnpm": 5.25
+   },
+   "Yarn and Bun": {
+    "projects": 65,
+    "Yarn": 0,
+    "Bun": 65,
+    "times Bun to Yarn": 23.15
+   }
+  }
+ },
+ "more_than_one_folder": {
+  "of_all": 43,
+  "of_the_four_way": 6,
+  "four_way": 51
+ },
+ "no_speed_compared": [
+  "Budibase/budibase",
+  "KunAgent/Kun",
+  "brianpetro/obsidian-smart-connections",
+  "markedjs/marked",
+  "mbrevda/react-image",
+  "software-mansion/TypeGPU",
+  "thelounge/thelounge"
+ ],
+ "installed_once_never_when_counted": [
+  [
+   "vercel-labs/json-render",
+   "Yarn"
+  ]
+ ],
+ "pin_removed": {
+  "projects": 46,
+  "kept_with_pnpm": 35
+ },
+ "far_fewer_packages": [
+  [
+   "injaneity/pi-computer-use",
+   {
+    "npm": 126,
+    "pnpm": 126,
+    "Yarn": 7,
+    "Bun": 126
+   }
+  ]
+ ],
+ "switch": {
+  "kept_with": {
+   "npm": {
+    "projects": 47,
+    "npm": 41,
+    "pnpm": 44,
+    "Yarn": 41,
+    "Bun": 46,
+    "one_folder": {
+     "projects": 36,
+     "npm": 33,
+     "pnpm": 34,
+     "Yarn": 34,
+     "Bun": 35
+    }
+   },
+   "pnpm": {
+    "projects": 40,
+    "npm": 10,
+    "pnpm": 36,
+    "Yarn": 16,
+    "Bun": 38,
+    "one_folder": {
+     "projects": 14,
+     "npm": 9,
+     "pnpm": 13,
+     "Yarn": 13,
+     "Bun": 14
+    }
+   },
+   "Yarn": {
+    "projects": 9,
+    "npm": 2,
+    "pnpm": 8,
+    "Yarn": 8,
+    "Bun": 8,
+    "one_folder": {
+     "projects": 5,
+     "npm": 2,
+     "pnpm": 5,
+     "Yarn": 4,
+     "Bun": 5
+    }
+   },
+   "Bun": {
+    "projects": 2,
+    "npm": 1,
+    "pnpm": 2,
+    "Yarn": 2,
+    "Bun": 2,
+    "one_folder": {
+     "projects": 1,
+     "npm": 1,
+     "pnpm": 1,
+     "Yarn": 1,
+     "Bun": 1
+    }
+   }
+  },
+  "kept_with_more_than_one": 2,
+  "all_with_one_folder": {
+   "projects": 57,
+   "npm": 46,
+   "pnpm": 54,
+   "Yarn": 53,
+   "Bun": 56
+  }
+ },
+ "free_of_others_features": {
+  "projects": 71,
+  "npm": 55,
+  "pnpm": 68,
+  "Yarn": 62,
+  "Bun": 70
+ },
+ "kept_with_yarn_1": 4,
+ "npm_told_to_go_on": {
+  "switch": "--legacy-peer-deps",
+  "projects": 15,
+  "installed": 11,
+  "of_one_folder": 7,
+  "which": [
+   "JSONPath-Plus/JSONPath",
+   "NarHakobyan/awesome-nest-boilerplate",
+   "auth0/angular2-jwt",
+   "expo/eas-cli",
+   "graphile/worker",
+   "leon-ai/leon",
+   "margelo/react-native-vision-camera",
+   "nestjs/nest",
+   "openclaw/clawsweeper",
+   "pinterest/querybook",
+   "unjs/defu"
+  ],
+  "first_install_only": []
+ },
+ "bun_and_pnpm_by_folders": {
+  "one": {
+   "first": {
+    "projects": 53,
+    "times": 1.44,
+    "pnpm_faster_on": 1
+   },
+   "ci": {
+    "projects": 53,
+    "times": 2.0,
+    "pnpm_faster_on": 0
+   },
+   "again": {
+    "projects": 53,
+    "times": 3.53,
+    "pnpm_faster_on": 0
+   }
+  },
+  "many": {
+   "first": {
+    "projects": 33,
+    "times": 1.43,
+    "pnpm_faster_on": 0
+   },
+   "ci": {
+    "projects": 33,
+    "times": 1.69,
+    "pnpm_faster_on": 0
+   },
+   "again": {
+    "projects": 33,
+    "times": 2.59,
+    "pnpm_faster_on": 0
+   }
+  }
+ },
+ "worked_as_left_not_without_its_lockfile": [
+  [
+   "auth0/angular2-jwt",
+   "npm"
+  ],
+  [
+   "remorses/playwriter",
+   "pnpm"
+  ],
+  [
+   "u14app/neo-chat",
+   "pnpm"
+  ],
+  [
+   "prosekit/prosekit",
+   "pnpm"
+  ]
+ ],
+ "taken_by_others": {
+  "runs": 2,
+  "longest_s": 0.0562,
+  "which": [
+   [
+    "geotiffjs/geotiff.js",
+    "Bun",
+    "again",
+    1
+   ],
+   [
+    "appium/appium-inspector",
+    "Bun",
+    "later",
+    1
+   ]
+  ],
+  "winner_changes": 0
+ },
+ "went_to_the_real_registry": {
+  "thrown_out": 150,
+  "run_again": 147,
+  "not_replaced": 3,
+  "by": {
+   "pnpm": 148,
+   "Yarn": 1,
+   "npm": 1
+  },
+  "in_the_race_medians_of_fewer_than_three": {
+   "2": 1
+  }
+ },
+ "yarn_with_its_note": {
+  "projects": 50,
+  "without_s": 3.198,
+  "with_s": 2.876,
+  "times_as_fast_with": 1.087,
+  "used": true,
+  "by_project": [
+   0.93,
+   1.33
+  ],
+  "slower_with_it_on": 9,
+  "tried": 51,
+  "gave_no_time": [
+   "imba/imba"
+  ]
+ },
+ "checks": {
+  "slow_network": {
+   "first": {
+    "slow": {
+     "projects": 51,
+     "npm": {
+      "median_s": 21.931,
+      "fastest_on": 0,
+      "times_npm": 1.0
+     },
+     "pnpm": {
+      "median_s": 8.159,
+      "fastest_on": 37,
+      "times_npm": 2.6325
+     },
+     "Yarn": {
+      "median_s": 15.08,
+      "fastest_on": 1,
+      "times_npm": 1.5141
+     },
+     "Bun": {
+      "median_s": 8.348,
+      "fastest_on": 43,
+      "times_npm": 2.6816
+     }
+    },
+    "ours": {
+     "projects": 51,
+     "npm": {
+      "median_s": 11.211,
+      "fastest_on": 0,
+      "times_npm": 1.0
+     },
+     "pnpm": {
+      "median_s": 1.631,
+      "fastest_on": 2,
+      "times_npm": 6.8603
+     },
+     "Yarn": {
+      "median_s": 7.731,
+      "fastest_on": 0,
+      "times_npm": 1.3526
+     },
+     "Bun": {
+      "median_s": 1.052,
+      "fastest_on": 51,
+      "times_npm": 9.8029
+     }
+    }
+   },
+   "ci": {
+    "slow": {
+     "projects": 51,
+     "npm": {
+      "median_s": 7.104,
+      "fastest_on": 1,
+      "times_npm": 1.0
+     },
+     "pnpm": {
+      "median_s": 5.502,
+      "fastest_on": 6,
+      "times_npm": 1.3138
+     },
+     "Yarn": {
+      "median_s": 9.23,
+      "fastest_on": 1,
+      "times_npm": 0.8394
+     },
+     "Bun": {
+      "median_s": 4.852,
+      "fastest_on": 49,
+      "times_npm": 1.5405
+     }
+    },
+    "ours": {
+     "projects": 51,
+     "npm": {
+      "median_s": 5.605,
+      "fastest_on": 0,
+      "times_npm": 1.0
+     },
+     "pnpm": {
+      "median_s": 1.232,
+      "fastest_on": 0,
+      "times_npm": 4.1104
+     },
+     "Yarn": {
+      "median_s": 4.869,
+      "fastest_on": 0,
+      "times_npm": 1.0702
+     },
+     "Bun": {
+      "median_s": 0.519,
+      "fastest_on": 51,
+      "times_npm": 8.0468
+     }
+    }
+   },
+   "again": {
+    "slow": {
+     "projects": 51,
+     "npm": {
+      "median_s": 4.492,
+      "fastest_on": 0,
+      "times_npm": 1.0
+     },
+     "pnpm": {
+      "median_s": 0.172,
+      "fastest_on": 0,
+      "times_npm": 24.0227
+     },
+     "Yarn": {
+      "median_s": 2.893,
+      "fastest_on": 0,
+      "times_npm": 1.5189
+     },
+     "Bun": {
+      "median_s": 0.053,
+      "fastest_on": 51,
+      "times_npm": 83.809
+     }
+    },
+    "ours": {
+     "projects": 51,
+     "npm": {
+      "median_s": 4.071,
+      "fastest_on": 0,
+      "times_npm": 1.0
+     },
+     "pnpm": {
+      "median_s": 0.159,
+      "fastest_on": 0,
+      "times_npm": 23.8541
+     },
+     "Yarn": {
+      "median_s": 2.737,
+      "fastest_on": 0,
+      "times_npm": 1.4921
+     },
+     "Bun": {
+      "median_s": 0.048,
+      "fastest_on": 51,
+      "times_npm": 85.1738
+     }
+    }
+   },
+   "add": {
+    "slow": {
+     "projects": 50,
+     "npm": {
+      "median_s": 0.908,
+      "fastest_on": 0,
+      "times_npm": 1.0
+     },
+     "pnpm": {
+      "median_s": 1.457,
+      "fastest_on": 0,
+      "times_npm": 0.7078
+     },
+     "Yarn": {
+      "median_s": 1.414,
+      "fastest_on": 0,
+      "times_npm": 0.6763
+     },
+     "Bun": {
+      "median_s": 0.182,
+      "fastest_on": 50,
+      "times_npm": 5.1281
+     }
+    },
+    "ours": {
+     "projects": 50,
+     "npm": {
+      "median_s": 0.616,
+      "fastest_on": 0,
+      "times_npm": 1.0
+     },
+     "pnpm": {
+      "median_s": 0.588,
+      "fastest_on": 0,
+      "times_npm": 1.3767
+     },
+     "Yarn": {
+      "median_s": 1.355,
+      "fastest_on": 0,
+      "times_npm": 0.5409
+     },
+     "Bun": {
+      "median_s": 0.055,
+      "fastest_on": 50,
+      "times_npm": 11.4861
+     }
+    }
+   },
+   "later": {
+    "slow": {
+     "projects": 51,
+     "npm": {
+      "median_s": 0.939,
+      "fastest_on": 0,
+      "times_npm": 1.0
+     },
+     "pnpm": {
+      "median_s": 0.383,
+      "fastest_on": 0,
+      "times_npm": 2.3476
+     },
+     "Yarn": {
+      "median_s": 1.392,
+      "fastest_on": 0,
+      "times_npm": 0.6906
+     },
+     "Bun": {
+      "median_s": 0.182,
+      "fastest_on": 51,
+      "times_npm": 5.2958
+     }
+    },
+    "ours": {
+     "projects": 51,
+     "npm": {
+      "median_s": 0.611,
+      "fastest_on": 0,
+      "times_npm": 1.0
+     },
+     "pnpm": {
+      "median_s": 0.217,
+      "fastest_on": 0,
+      "times_npm": 3.0442
+     },
+     "Yarn": {
+      "median_s": 1.356,
+      "fastest_on": 0,
+      "times_npm": 0.5395
+     },
+     "Bun": {
+      "median_s": 0.053,
+      "fastest_on": 51,
+      "times_npm": 11.7815
+     }
+    }
+   }
+  },
+  "slow_network_warm_against_main": {
+   "before": {
+    "projects": 10,
+    "npm": 1.03,
+    "pnpm": 0.95,
+    "Yarn": 0.97,
+    "Bun": 1.02
+   },
+   "after": {
+    "projects": 41,
+    "npm": 1.22,
+    "pnpm": 1.21,
+    "Yarn": 1.18,
+    "Bun": 1.14
+   }
+  },
+  "slow_network_thrown_out": {
+   "runs": 15,
+   "by": {
+    "Yarn first": 11,
+    "pnpm ci": 4
+   },
+   "medians_of_fewer_than_three": {
+    "1": 1,
+    "2": 13
+   }
+  },
+  "slow_network_close": {
+   "first": {
+    "projects": 51,
+    "Bun_lower": [
+     "1111mp/nvm-desktop",
+     "KartikTalwar/gmail.js",
+     "LaoFeng-mouse/flyingmouse-format",
+     "Natively-AI-assistant/natively-cluely-ai-assistant",
+     "appium/appium-inspector",
+     "archiverjs/node-archiver",
+     "browserless/browserless",
+     "cfour-hi/gitstars",
+     "cloudflare/mcp",
+     "codepawl/crucible",
+     "colbyfayock/next-wordpress-starter",
+     "conwnet/github1s",
+     "cyntler/hamburger-react",
+     "excalidraw/excalidraw-libraries",
+     "injaneity/pi-computer-use",
+     "is-a-dev/register",
+     "javranking/javranking-extension",
+     "josdejong/jsoneditor",
+     "karanb192/awesome-claude-code-mods",
+     "legeling/awesome-codex-pet",
+     "levy-street/world-of-claudecraft",
+     "mockoon/mockoon",
+     "nasa/openmct",
+     "nthnclrk/CleanFrame",
+     "nucliweb/webperf-snippets",
+     "omni-media/omniclip",
+     "openseadragon/openseadragon",
+     "posva/vue-promised",
+     "spite/ccapture.js",
+     "vercel-labs/skills",
+     "wyb10a10/cocos_creator_framework"
+    ],
+    "pnpm_lower": [
+     "21st-dev/magic-mcp",
+     "CarrotRub/Fit-Launcher",
+     "LouisBarranqueiro/reapop",
+     "MagicMirrorOrg/MagicMirror",
+     "OpenAgentPlatform/Dive",
+     "SonarSource/SonarJS",
+     "davidmerfield/Typeset",
+     "geotiffjs/geotiff.js",
+     "heyman/heynote",
+     "hoovercj/vscode-power-mode",
+     "imba/imba",
+     "lacymorrow/crossover",
+     "lakshaybhushan/vecto3d",
+     "laravel/go",
+     "louislam/dockge",
+     "mantou132/Spotify-Lyrics",
+     "microsoft/monaco-editor",
+     "parallax/jsPDF",
+     "ubuntu/Tiling-Assistant",
+     "yetone/cumora"
+    ]
+   },
+   "ci": {
+    "projects": 51,
+    "Bun_lower": [
+     "1111mp/nvm-desktop",
+     "21st-dev/magic-mcp",
+     "CarrotRub/Fit-Launcher",
+     "LaoFeng-mouse/flyingmouse-format",
+     "LouisBarranqueiro/reapop",
+     "MagicMirrorOrg/MagicMirror",
+     "Natively-AI-assistant/natively-cluely-ai-assistant",
+     "OpenAgentPlatform/Dive",
+     "SonarSource/SonarJS",
+     "appium/appium-inspector",
+     "archiverjs/node-archiver",
+     "browserless/browserless",
+     "cfour-hi/gitstars",
+     "cloudflare/mcp",
+     "codepawl/crucible",
+     "colbyfayock/next-wordpress-starter",
+     "conwnet/github1s",
+     "cyntler/hamburger-react",
+     "davidmerfield/Typeset",
+     "excalidraw/excalidraw-libraries",
+     "geotiffjs/geotiff.js",
+     "heyman/heynote",
+     "hoovercj/vscode-power-mode",
+     "imba/imba",
+     "injaneity/pi-computer-use",
+     "is-a-dev/register",
+     "javranking/javranking-extension",
+     "josdejong/jsoneditor",
+     "karanb192/awesome-claude-code-mods",
+     "lacymorrow/crossover",
+     "lakshaybhushan/vecto3d",
+     "laravel/go",
+     "legeling/awesome-codex-pet",
+     "levy-street/world-of-claudecraft",
+     "louislam/dockge",
+     "mantou132/Spotify-Lyrics",
+     "microsoft/monaco-editor",
+     "mockoon/mockoon",
+     "nasa/openmct",
+     "nthnclrk/CleanFrame",
+     "nucliweb/webperf-snippets",
+     "omni-media/omniclip",
+     "openseadragon/openseadragon",
+     "parallax/jsPDF",
+     "posva/vue-promised",
+     "spite/ccapture.js",
+     "ubuntu/Tiling-Assistant",
+     "vercel-labs/skills",
+     "wyb10a10/cocos_creator_framework",
+     "yetone/cumora"
+    ],
+    "pnpm_lower": [
+     "KartikTalwar/gmail.js"
+    ]
+   }
+  },
+  "own_lockfile": {
+   "projects": 10,
+   "npm": {
+    "median_s": 6.382,
+    "fastest_on": 0,
+    "times_npm": 1.0
+   },
+   "pnpm": {
+    "median_s": 1.301,
+    "fastest_on": 0,
+    "times_npm": 4.2664
+   },
+   "Yarn": {
+    "median_s": 7.053,
+    "fastest_on": 0,
+    "times_npm": 0.8565
+   },
+   "Bun": {
+    "median_s": 0.701,
+    "fastest_on": 10,
+    "times_npm": 7.3338
+   },
+   "npm_kept": {
+    "projects": 8,
+    "mb_with_and_without": {
+     "npm": [
+      76.6,
+      99.0
+     ],
+     "pnpm": [
+      88.7,
+      88.5
+     ],
+     "Yarn": [
+      93.7,
+      93.7
+     ],
+     "Bun": [
+      59.5,
+      85.0
+     ]
+    }
+   }
+  },
+  "real_drive": {
+   "first": {
+    "drive": {
+     "projects": 12,
+     "npm": {
+      "median_s": 10.855,
+      "fastest_on": 0,
+      "times_npm": 1.0
+     },
+     "pnpm": {
+      "median_s": 2.051,
+      "fastest_on": 0,
+      "times_npm": 5.3074
+     },
+     "Yarn": {
+      "median_s": 7.975,
+      "fastest_on": 0,
+      "times_npm": 1.3009
+     },
+     "Bun": {
+      "median_s": 1.5,
+      "fastest_on": 12,
+      "times_npm": 8.4509
+     }
+    },
+    "ours": {
+     "projects": 12,
+     "npm": {
+      "median_s": 8.879,
+      "fastest_on": 0,
+      "times_npm": 1.0
+     },
+     "pnpm": {
+      "median_s": 1.875,
+      "fastest_on": 1,
+      "times_npm": 5.5456
+     },
+     "Yarn": {
+      "median_s": 6.724,
+      "fastest_on": 0,
+      "times_npm": 1.3878
+     },
+     "Bun": {
+      "median_s": 1.349,
+      "fastest_on": 12,
+      "times_npm": 7.8283
+     }
+    }
+   },
+   "ci": {
+    "drive": {
+     "projects": 12,
+     "npm": {
+      "median_s": 5.888,
+      "fastest_on": 0,
+      "times_npm": 1.0
+     },
+     "pnpm": {
+      "median_s": 1.565,
+      "fastest_on": 0,
+      "times_npm": 3.3776
+     },
+     "Yarn": {
+      "median_s": 5.806,
+      "fastest_on": 0,
+      "times_npm": 0.9628
+     },
+     "Bun": {
+      "median_s": 0.843,
+      "fastest_on": 12,
+      "times_npm": 6.991
+     }
+    },
+    "ours": {
+     "projects": 12,
+     "npm": {
+      "median_s": 5.07,
+      "fastest_on": 0,
+      "times_npm": 1.0
+     },
+     "pnpm": {
+      "median_s": 1.579,
+      "fastest_on": 0,
+      "times_npm": 3.3839
+     },
+     "Yarn": {
+      "median_s": 4.592,
+      "fastest_on": 0,
+      "times_npm": 1.101
+     },
+     "Bun": {
+      "median_s": 0.798,
+      "fastest_on": 12,
+      "times_npm": 6.2972
+     }
+    }
+   },
+   "again": {
+    "drive": {
+     "projects": 12,
+     "npm": {
+      "median_s": 4.008,
+      "fastest_on": 0,
+      "times_npm": 1.0
+     },
+     "pnpm": {
+      "median_s": 0.267,
+      "fastest_on": 0,
+      "times_npm": 14.9921
+     },
+     "Yarn": {
+      "median_s": 2.668,
+      "fastest_on": 0,
+      "times_npm": 1.5287
+     },
+     "Bun": {
+      "median_s": 0.099,
+      "fastest_on": 12,
+      "times_npm": 40.7693
+     }
+    },
+    "ours": {
+     "projects": 12,
+     "npm": {
+      "median_s": 3.516,
+      "fastest_on": 0,
+      "times_npm": 1.0
+     },
+     "pnpm": {
+      "median_s": 0.181,
+      "fastest_on": 0,
+      "times_npm": 19.6002
+     },
+     "Yarn": {
+      "median_s": 2.462,
+      "fastest_on": 0,
+      "times_npm": 1.4855
+     },
+     "Bun": {
+      "median_s": 0.055,
+      "fastest_on": 12,
+      "times_npm": 64.36
+     }
+    }
+   }
+  },
+  "is_it_all_back": {
+   "npm": {
+    "projects": 10,
+    "files": 258697,
+    "missing": 0,
+    "other_content": 0,
+    "changed_later": 0,
+    "still_running": 0
+   },
+   "pnpm": {
+    "projects": 10,
+    "files": 259850,
+    "missing": 0,
+    "other_content": 17,
+    "changed_later": 0,
+    "still_running": 0
+   },
+   "Yarn": {
+    "projects": 10,
+    "files": 251692,
+    "missing": 0,
+    "other_content": 0,
+    "changed_later": 0,
+    "still_running": 0
+   },
+   "Bun": {
+    "projects": 10,
+    "files": 254222,
+    "missing": 0,
+    "other_content": 0,
+    "changed_later": 0,
+    "still_running": 0
+   }
+  },
+  "pnpm_without_its_check": {
+   "projects": 10,
+   "ci_time_without": 0.85,
+   "ci_mb_with": 68.6,
+   "ci_mb_without": 63.5,
+   "bun_still_faster_on": 10
+  }
+ }
+}

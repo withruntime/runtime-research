@@ -1,0 +1,5 @@
+[
+ {"name": "rg", "in": "/dev/shm/nt/linux", "old": "grep -rnI TODO .", "new": "rg -n TODO .", "same": "rg -uu -n TODO .", "less": "grep -rnI --exclude-dir=.git TODO .", "one": "rg -uu -j1 -n TODO .", "answer": "lines", "scales": true},
+ {"name": "pigz", "in": "/dev/shm/nt", "old": "gzip -6 -c one-file", "new": "pigz -6 -c one-file", "one": "pigz -p1 -6 -c one-file", "answer": "unpack:gzip -dc", "scales": true},
+ {"name": "sd", "in": "/dev/shm/nt", "old": "sed 's/TODO/DONE/g' < one-file", "new": "sd TODO DONE < one-file", "answer": "text"}
+]

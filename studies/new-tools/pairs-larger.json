@@ -1,0 +1,10 @@
+[
+ {"name": "pixz-larger", "for": "xz", "in": "/dev/shm/nt", "old": "xz -6 -c larger-file", "new": "pixz -6 < larger-file", "answer": "unpack:xz -dc", "size": "larger", "ways": ["A"]},
+ {"name": "sd-in-place", "for": "sed", "in": "/dev/shm/nt", "old": "sed -i 's/TODO/DONE/g' edited", "new": "sd TODO DONE edited", "answer": "text", "size": "in place", "fresh": ["one-file", "edited"], "ways": ["A"]},
+ {"name": "uutils-sort-main", "for": "sort", "in": "/dev/shm/nt", "old": "sort one-file", "new": "/opt/uutils/ld.so --library-path /opt/uutils /opt/uutils/coreutils sort one-file", "answer": "text", "size": "main build", "ways": ["A"]},
+ {"name": "uutils-wc-main", "for": "wc", "in": "/dev/shm/nt", "old": "wc one-file", "new": "/opt/uutils/ld.so --library-path /opt/uutils /opt/uutils/coreutils wc one-file", "answer": "text", "size": "main build", "ways": ["A"]},
+ {"name": "uutils-sha256sum-main", "for": "sha256sum", "in": "/dev/shm/nt", "old": "sha256sum one-file", "new": "/opt/uutils/ld.so --library-path /opt/uutils /opt/uutils/coreutils sha256sum one-file", "answer": "text", "size": "main build", "ways": ["A"]},
+ {"name": "uutils-ls-main", "for": "ls", "in": "/dev/shm/nt/linux", "old": "ls -R", "new": "/opt/uutils/ld.so --library-path /opt/uutils /opt/uutils/coreutils ls -R", "answer": "names", "size": "main build", "ways": ["A"]},
+ {"name": "uutils-du-main", "for": "du", "in": "/dev/shm/nt/linux", "old": "du -a .", "new": "/opt/uutils/ld.so --library-path /opt/uutils /opt/uutils/coreutils du -a .", "answer": "lines", "size": "main build", "ways": ["A"]},
+ {"name": "rg-told", "for": "grep", "in": "/dev/shm/nt/small", "old": "grep -rnI --exclude-dir=node_modules --exclude-dir='.?*' React .", "new": "rg -n React .", "answer": "lines", "size": "told what to skip", "ways": ["A"]}
+]

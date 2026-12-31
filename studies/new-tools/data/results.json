@@ -1,0 +1,6125 @@
+{
+ "pairs": {
+  "ack": {
+   "cpus": 8,
+   "for": "grep",
+   "size": "large",
+   "apart": false,
+   "old": "grep -rnI TODO .",
+   "new": "ack TODO .",
+   "same_files": "ack --ignore-ack-defaults TODO .",
+   "ways": {
+    "self": {
+     "old_ms": 825.72,
+     "new_ms": 826.94,
+     "times": 0.9985186430286433,
+     "range": [
+      0.9962759412285471,
+      1.0011642289739158
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 825.28,
+     "new_ms": 2285.82,
+     "times": 0.3610419648825628,
+     "range": [
+      0.35947546669542485,
+      0.362872229180892
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 827.81,
+     "new_ms": 2588.79,
+     "times": 0.3197676754254494,
+     "range": [
+      0.31846999199498693,
+      0.32064919241971335
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "C": {
+     "old_ms": 825.6,
+     "new_ms": 2605.77,
+     "times": 0.31683420802529155,
+     "range": [
+      0.3145876810798277,
+      0.31818547824726784
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 828.16,
+     "new_ms": 2270.1,
+     "times": 0.36481356629552975,
+     "range": [
+      0.363557365633282,
+      0.3658626498161197
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 0.8770391507779075,
+    "files_by_each_path": [
+     0.8765235313820832,
+     0.8775550734894465
+    ],
+    "processors": 1.0098523842177753,
+    "processors_by_each_path": [
+     1.010446434984902,
+     1.0092586826985668
+    ],
+    "program": 0.3610419648825628
+   },
+   "ahead_as_typed": false,
+   "still_ahead": false,
+   "kept_its_lead": false,
+   "itself": 0.9985186430286433,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": false,
+    "B": true,
+    "C": false,
+    "D": true,
+    "self": true
+   },
+   "found": {
+    "A old": 6410,
+    "A new": 6406,
+    "B old": 6410,
+    "B new": 6410,
+    "C old": 6410,
+    "C new": 6406,
+    "D old": 6410,
+    "D new": 6410,
+    "self old": 6410,
+    "self new": 6410
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 1,
+    "B old": 1,
+    "B new": 1,
+    "C old": 1,
+    "C new": 1,
+    "D old": 1,
+    "D new": 1,
+    "self old": 1,
+    "self new": 1
+   }
+  },
+  "ag": {
+   "cpus": 8,
+   "for": "grep",
+   "size": "large",
+   "apart": false,
+   "old": "grep -rnI TODO .",
+   "new": "ag -s TODO .",
+   "same_files": "ag -sU --hidden TODO .",
+   "ways": {
+    "on-4": {
+     "old_ms": 821.61,
+     "new_ms": 340.26,
+     "times": 2.41465608069088,
+     "range": [
+      2.410949921295882,
+      2.4231635818853143
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 824.54,
+     "new_ms": 338.38,
+     "times": 2.4367713335796086,
+     "range": [
+      2.4310631412984005,
+      2.4432223424586352
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "C": {
+     "old_ms": 824.5,
+     "new_ms": 984.1,
+     "times": 0.8378233232208426,
+     "range": [
+      0.8340440862754079,
+      0.8414093462207395
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 823.7,
+     "new_ms": 344.55,
+     "times": 2.3906467219847167,
+     "range": [
+      2.3819459951685076,
+      2.3967913879598663
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D-own-switch": {
+     "old_ms": 825.73,
+     "new_ms": 836.56,
+     "times": 0.987060056875981,
+     "range": [
+      0.982956022853326,
+      0.9895189368651414
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "on-2": {
+     "old_ms": 825.28,
+     "new_ms": 508.7,
+     "times": 1.6223108133610114,
+     "range": [
+      1.6146442251522173,
+      1.627117876100616
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 824.12,
+     "new_ms": 823.49,
+     "times": 1.0007674639021775,
+     "range": [
+      0.9982259126046421,
+      1.0032022447322222
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 823.96,
+     "new_ms": 842.55,
+     "times": 0.9779254766751133,
+     "range": [
+      0.9757058184256568,
+      0.9799820376020794
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 0.9167979970643053,
+    "files_by_each_path": [
+     0.9810714239127497,
+     0.8567353476354769
+    ],
+    "processors": 2.66646560917072,
+    "processors_by_each_path": [
+     2.4917761032921257,
+     2.8534019711869063
+    ],
+    "program": 0.9779254766751133
+   },
+   "ahead_as_typed": true,
+   "still_ahead": false,
+   "kept_its_lead": false,
+   "itself": 1.0007674639021775,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": false,
+    "B": true,
+    "C": false,
+    "D": true,
+    "self": true,
+    "D-own-switch": true,
+    "on-2": true,
+    "on-4": true
+   },
+   "found": {
+    "A old": 6410,
+    "A new": 6393,
+    "B old": 6410,
+    "B new": 6410,
+    "C old": 6410,
+    "C new": 6393,
+    "D old": 6410,
+    "D new": 6410,
+    "self old": 6410,
+    "self new": 6410,
+    "D-own-switch old": 6410,
+    "D-own-switch new": 6410,
+    "on-2 old": 6410,
+    "on-2 new": 6410,
+    "on-4 old": 6410,
+    "on-4 new": 6410
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 8,
+    "B old": 1,
+    "B new": 8,
+    "C old": 1,
+    "C new": 8,
+    "D old": 1,
+    "D new": 8,
+    "self old": 1,
+    "self new": 1,
+    "D-own-switch old": 1,
+    "D-own-switch new": 2,
+    "on-2 old": 1,
+    "on-2 new": 8,
+    "on-4 old": 1,
+    "on-4 new": 8
+   }
+  },
+  "lbzip2": {
+   "cpus": 8,
+   "for": "bzip2",
+   "size": "large",
+   "apart": false,
+   "old": "bzip2 -9 -c one-file",
+   "new": "lbzip2 -9 -c one-file",
+   "same_files": "lbzip2 -9 -c one-file",
+   "ways": {
+    "C": {
+     "old_ms": 1194.75,
+     "new_ms": 838.11,
+     "times": 1.425525898341931,
+     "range": [
+      1.413101706634538,
+      1.4332586819552688
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "on-4": {
+     "old_ms": 1190.18,
+     "new_ms": 217.86,
+     "times": 5.463118177895693,
+     "range": [
+      5.428146980908011,
+      5.511746916275642
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 1190.07,
+     "new_ms": 125.21,
+     "times": 9.504218760606797,
+     "range": [
+      9.44142517588518,
+      9.647680777800284
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 1189.64,
+     "new_ms": 123.85,
+     "times": 9.605386289225402,
+     "range": [
+      9.55656659395225,
+      9.768780860207109
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 1198.31,
+     "new_ms": 1194.14,
+     "times": 1.0034891101910655,
+     "range": [
+      0.9912621804903494,
+      1.0123209954655699
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D-own-switch": {
+     "old_ms": 1193.74,
+     "new_ms": 768.41,
+     "times": 1.5535089157667614,
+     "range": [
+      1.5379388008698354,
+      1.567562749059923
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 1194.22,
+     "new_ms": 837.41,
+     "times": 1.4260860427305877,
+     "range": [
+      1.4138809739748104,
+      1.4362432892160177
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "on-2": {
+     "old_ms": 1200.73,
+     "new_ms": 423.69,
+     "times": 2.833975508065439,
+     "range": [
+      2.7984366695983027,
+      2.8441535413524237
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 1.0,
+    "files_by_each_path": [
+     1,
+     1
+    ],
+    "processors": 6.73548860406316,
+    "processors_by_each_path": [
+     6.73548860406316,
+     6.73548860406316
+    ],
+    "program": 1.4260860427305877
+   },
+   "ahead_as_typed": true,
+   "still_ahead": true,
+   "kept_its_lead": false,
+   "itself": 1.0034891101910655,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "self": true,
+    "D-own-switch": true,
+    "on-2": true,
+    "on-4": true
+   },
+   "found": {
+    "A old": 4383665,
+    "A new": 4391722,
+    "B old": 4383665,
+    "B new": 4391722,
+    "C old": 4383665,
+    "C new": 4391722,
+    "D old": 4383665,
+    "D new": 4391722,
+    "self old": 4383665,
+    "self new": 4383665,
+    "D-own-switch old": 4383665,
+    "D-own-switch new": 4391722,
+    "on-2 old": 4383665,
+    "on-2 new": 4391722,
+    "on-4 old": 4383665,
+    "on-4 new": 4391722
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 19,
+    "B old": 1,
+    "B new": 19,
+    "C old": 1,
+    "C new": 19,
+    "D old": 1,
+    "D new": 19,
+    "self old": 1,
+    "self new": 1,
+    "D-own-switch old": 1,
+    "D-own-switch new": 4,
+    "on-2 old": 1,
+    "on-2 new": 19,
+    "on-4 old": 1,
+    "on-4 new": 19
+   }
+  },
+  "fd": {
+   "cpus": 8,
+   "for": "find",
+   "size": "large",
+   "apart": false,
+   "old": "find . -name '*.h'",
+   "new": "fd -g '*.h' .",
+   "same_files": "fd -u -g '*.h' .",
+   "ways": {
+    "C": {
+     "old_ms": 63.51,
+     "new_ms": 79.84,
+     "times": 0.7955084889058673,
+     "range": [
+      0.7752389532336589,
+      0.8062229818035587
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D-own-switch": {
+     "old_ms": 63.56,
+     "new_ms": 52.49,
+     "times": 1.2109795479009686,
+     "range": [
+      1.1703504488462175,
+      1.232706997811984
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "on-2": {
+     "old_ms": 63.18,
+     "new_ms": 32.04,
+     "times": 1.9716938441132874,
+     "range": [
+      1.9417382406747077,
+      2.002604330090995
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 63.45,
+     "new_ms": 19.24,
+     "times": 3.2972172421856736,
+     "range": [
+      3.249113793989211,
+      3.3828467543578227
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 63.12,
+     "new_ms": 63.62,
+     "times": 0.9921169489527255,
+     "range": [
+      0.9813371648107947,
+      1.0115649800413375
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 63.31,
+     "new_ms": 52.42,
+     "times": 1.20775144993895,
+     "range": [
+      1.1832156833373904,
+      1.2365232898486112
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "on-4": {
+     "old_ms": 63.25,
+     "new_ms": 20.29,
+     "times": 3.1177572396796056,
+     "range": [
+      2.9753670008076396,
+      3.273356044182926
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 63.41,
+     "new_ms": 13.1,
+     "times": 4.840795450208023,
+     "range": [
+      4.749063950876143,
+      5.082407854498631
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 0.6698060109808068,
+    "files_by_each_path": [
+     0.6811312884629287,
+     0.6586690406756118
+    ],
+    "processors": 4.075875915463106,
+    "processors_by_each_path": [
+     4.008105683046556,
+     4.144792026946973
+    ],
+    "program": 1.20775144993895
+   },
+   "ahead_as_typed": true,
+   "still_ahead": true,
+   "kept_its_lead": false,
+   "itself": 0.9921169489527255,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "self": true,
+    "D-own-switch": true,
+    "on-2": true,
+    "on-4": true
+   },
+   "found": {
+    "A old": 27301,
+    "A new": 27301,
+    "B old": 27301,
+    "B new": 27301,
+    "C old": 27301,
+    "C new": 27301,
+    "D old": 27301,
+    "D new": 27301,
+    "self old": 27301,
+    "self new": 27301,
+    "D-own-switch old": 27301,
+    "D-own-switch new": 27301,
+    "on-2 old": 27301,
+    "on-2 new": 27301,
+    "on-4 old": 27301,
+    "on-4 new": 27301
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 10,
+    "B old": 1,
+    "B new": 10,
+    "C old": 1,
+    "C new": 3,
+    "D old": 1,
+    "D new": 3,
+    "self old": 1,
+    "self new": 1,
+    "D-own-switch old": 1,
+    "D-own-switch new": 3,
+    "on-2 old": 1,
+    "on-2 new": 4,
+    "on-4 old": 1,
+    "on-4 new": 6
+   }
+  },
+  "eza": {
+   "cpus": 8,
+   "for": "ls",
+   "size": "large",
+   "apart": false,
+   "old": "ls -R",
+   "new": "eza -R .",
+   "same_files": "eza -R .",
+   "ways": {
+    "self": {
+     "old_ms": 55.61,
+     "new_ms": 54.81,
+     "times": 1.014669257505679,
+     "range": [
+      0.986906327107685,
+      1.0257599412250895
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 55.59,
+     "new_ms": 225.29,
+     "times": 0.24676803298881214,
+     "range": [
+      0.2430545383526195,
+      0.24812497502186975
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 55.69,
+     "new_ms": 224.94,
+     "times": 0.24756824041966746,
+     "range": [
+      0.24373166829615148,
+      0.24837604555970816
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 55.6,
+     "new_ms": 225.27,
+     "times": 0.24681098525961584,
+     "range": [
+      0.2444232843692152,
+      0.2478636654349062
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "C": {
+     "old_ms": 54.73,
+     "new_ms": 225.21,
+     "times": 0.24300034412708277,
+     "range": [
+      0.2410179108983865,
+      0.24694704962876124
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 1.0,
+    "files_by_each_path": [
+     1,
+     1
+    ],
+    "processors": 1.0030681582477177,
+    "processors_by_each_path": [
+     1.0030681582477177,
+     1.0030681582477177
+    ],
+    "program": 0.24681098525961584
+   },
+   "ahead_as_typed": false,
+   "still_ahead": false,
+   "kept_its_lead": false,
+   "itself": 1.014669257505679,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "self": true
+   },
+   "found": {
+    "A old": 109600,
+    "A new": 109600,
+    "B old": 109600,
+    "B new": 109600,
+    "C old": 109600,
+    "C new": 109600,
+    "D old": 109600,
+    "D new": 109600,
+    "self old": 109600,
+    "self new": 109600
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 1,
+    "B old": 1,
+    "B new": 1,
+    "C old": 1,
+    "C new": 1,
+    "D old": 1,
+    "D new": 1,
+    "self old": 1,
+    "self new": 1
+   }
+  },
+  "lsd": {
+   "cpus": 8,
+   "for": "ls",
+   "size": "large",
+   "apart": false,
+   "old": "ls -R",
+   "new": "lsd -R",
+   "same_files": "lsd -R",
+   "ways": {
+    "A": {
+     "old_ms": 55.98,
+     "new_ms": 431.38,
+     "times": 0.12976358677699362,
+     "range": [
+      0.12837028908513468,
+      0.13240718273672625
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 55.87,
+     "new_ms": 432.26,
+     "times": 0.12924643645772968,
+     "range": [
+      0.12813026480563075,
+      0.132210520469582
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 56.21,
+     "new_ms": 431.7,
+     "times": 0.1302113977827092,
+     "range": [
+      0.12852155557359748,
+      0.1326743392189204
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "C": {
+     "old_ms": 55.79,
+     "new_ms": 432.72,
+     "times": 0.1289279288960375,
+     "range": [
+      0.12828888935028504,
+      0.13189277153272352
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 56.11,
+     "new_ms": 55.67,
+     "times": 1.0079126287710727,
+     "range": [
+      0.9692225913621262,
+      1.027209354621093
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 1.0,
+    "files_by_each_path": [
+     1,
+     1
+    ],
+    "processors": 1.0040012733305268,
+    "processors_by_each_path": [
+     1.0040012733305268,
+     1.0040012733305268
+    ],
+    "program": 0.12924643645772968
+   },
+   "ahead_as_typed": false,
+   "still_ahead": false,
+   "kept_its_lead": false,
+   "itself": 1.0079126287710727,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "self": true
+   },
+   "found": {
+    "A old": 109600,
+    "A new": 109600,
+    "B old": 109600,
+    "B new": 109600,
+    "C old": 109600,
+    "C new": 109600,
+    "D old": 109600,
+    "D new": 109600,
+    "self old": 109600,
+    "self new": 109600
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 1,
+    "B old": 1,
+    "B new": 1,
+    "C old": 1,
+    "C new": 1,
+    "D old": 1,
+    "D new": 1,
+    "self old": 1,
+    "self new": 1
+   }
+  },
+  "uutils-ls": {
+   "cpus": 8,
+   "for": "ls",
+   "size": "large",
+   "apart": false,
+   "old": "ls -R",
+   "new": "coreutils ls -R",
+   "same_files": "coreutils ls -R",
+   "ways": {
+    "D": {
+     "old_ms": 53.79,
+     "new_ms": 108.99,
+     "times": 0.4934835563588655,
+     "range": [
+      0.4908004713239711,
+      0.497461091455702
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 53.88,
+     "new_ms": 109.57,
+     "times": 0.4916992945084832,
+     "range": [
+      0.4885949814294773,
+      0.4956261299925124
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 54.01,
+     "new_ms": 109.8,
+     "times": 0.49185583206211153,
+     "range": [
+      0.48847330839850395,
+      0.49584922184312796
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 54.03,
+     "new_ms": 53.71,
+     "times": 1.005976707597494,
+     "range": [
+      0.9948011750641744,
+      1.0131669743934053
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "C": {
+     "old_ms": 53.92,
+     "new_ms": 109.1,
+     "times": 0.4942163153070577,
+     "range": [
+      0.49124839714233376,
+      0.49752542357304025
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 1.0,
+    "files_by_each_path": [
+     1,
+     1
+    ],
+    "processors": 0.9967015632521496,
+    "processors_by_each_path": [
+     0.9967015632521496,
+     0.9967015632521496
+    ],
+    "program": 0.4934835563588655
+   },
+   "ahead_as_typed": false,
+   "still_ahead": false,
+   "kept_its_lead": false,
+   "itself": 1.005976707597494,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "self": true
+   },
+   "found": {
+    "A old": 109600,
+    "A new": 109600,
+    "B old": 109600,
+    "B new": 109600,
+    "C old": 109600,
+    "C new": 109600,
+    "D old": 109600,
+    "D new": 109600,
+    "self old": 109600,
+    "self new": 109600
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 1,
+    "B old": 1,
+    "B new": 1,
+    "C old": 1,
+    "C new": 1,
+    "D old": 1,
+    "D new": 1,
+    "self old": 1,
+    "self new": 1
+   }
+  },
+  "pbzip2": {
+   "cpus": 8,
+   "for": "bzip2",
+   "size": "large",
+   "apart": false,
+   "old": "bzip2 -9 -c one-file",
+   "new": "pbzip2 -9 -c one-file",
+   "same_files": "pbzip2 -9 -c one-file",
+   "ways": {
+    "B": {
+     "old_ms": 1190.47,
+     "new_ms": 202.48,
+     "times": 5.879496145279265,
+     "range": [
+      5.823456319038813,
+      5.923169470628008
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D-own-switch": {
+     "old_ms": 1196.53,
+     "new_ms": 1216.93,
+     "times": 0.9832397919354441,
+     "range": [
+      0.9700512450119451,
+      0.9930975277846402
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 1193.05,
+     "new_ms": 1194.07,
+     "times": 0.9991466140509705,
+     "range": [
+      0.9876885781134258,
+      1.0129770123182935
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 1195.69,
+     "new_ms": 1383.92,
+     "times": 0.8639879183549598,
+     "range": [
+      0.8556978870509642,
+      0.8710579010052479
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "C": {
+     "old_ms": 1196.35,
+     "new_ms": 1388.19,
+     "times": 0.8618050515510332,
+     "range": [
+      0.854245994049681,
+      0.8676155096756875
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "on-2": {
+     "old_ms": 1196.52,
+     "new_ms": 700.44,
+     "times": 1.7082460369525134,
+     "range": [
+      1.692944167648208,
+      1.7206058483878346
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 1193.55,
+     "new_ms": 203.96,
+     "times": 5.851863110413807,
+     "range": [
+      5.804325467812456,
+      5.973181334168495
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "on-4": {
+     "old_ms": 1190.65,
+     "new_ms": 356.28,
+     "times": 3.3419207526727805,
+     "range": [
+      3.3216134851793724,
+      3.3584096997039334
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 1.0,
+    "files_by_each_path": [
+     1,
+     1
+    ],
+    "processors": 6.773084421777336,
+    "processors_by_each_path": [
+     6.773084421777336,
+     6.773084421777336
+    ],
+    "program": 0.8639879183549598
+   },
+   "ahead_as_typed": true,
+   "still_ahead": false,
+   "kept_its_lead": false,
+   "itself": 0.9991466140509705,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "self": true,
+    "D-own-switch": true,
+    "on-2": true,
+    "on-4": true
+   },
+   "found": {
+    "A old": 4383665,
+    "A new": 4391962,
+    "B old": 4383665,
+    "B new": 4391962,
+    "C old": 4383665,
+    "C new": 4391962,
+    "D old": 4383665,
+    "D new": 4391962,
+    "self old": 4383665,
+    "self new": 4383665,
+    "D-own-switch old": 4383665,
+    "D-own-switch new": 4391962,
+    "on-2 old": 4383665,
+    "on-2 new": 4391962,
+    "on-4 old": 4383665,
+    "on-4 new": 4391962
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 20,
+    "B old": 1,
+    "B new": 20,
+    "C old": 1,
+    "C new": 20,
+    "D old": 1,
+    "D new": 20,
+    "self old": 1,
+    "self new": 1,
+    "D-own-switch old": 1,
+    "D-own-switch new": 3,
+    "on-2 old": 1,
+    "on-2 new": 20,
+    "on-4 old": 1,
+    "on-4 new": 20
+   }
+  },
+  "pigz": {
+   "cpus": 8,
+   "for": "gzip",
+   "size": "large",
+   "apart": false,
+   "old": "gzip -6 -c one-file",
+   "new": "pigz -6 -c one-file",
+   "same_files": "pigz -6 -c one-file",
+   "ways": {
+    "C": {
+     "old_ms": 441.91,
+     "new_ms": 395.64,
+     "times": 1.1169625378659107,
+     "range": [
+      1.1160473331513994,
+      1.1179267995233033
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 441.6,
+     "new_ms": 442.03,
+     "times": 0.9990306142647882,
+     "range": [
+      0.9977398280957798,
+      1.00020038106365
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D-own-switch": {
+     "old_ms": 442.06,
+     "new_ms": 387.08,
+     "times": 1.1420599572177041,
+     "range": [
+      1.1404890258487306,
+      1.1436765279474708
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "on-4": {
+     "old_ms": 438.66,
+     "new_ms": 104.17,
+     "times": 4.210949199400991,
+     "range": [
+      4.188127401164952,
+      4.229075526604868
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "on-2": {
+     "old_ms": 441.78,
+     "new_ms": 202.39,
+     "times": 2.1828032165223514,
+     "range": [
+      2.1772467665640414,
+      2.19163205218443
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 438.61,
+     "new_ms": 57.49,
+     "times": 7.629214753485297,
+     "range": [
+      7.573468929287343,
+      7.745939839005789
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 442.13,
+     "new_ms": 395.68,
+     "times": 1.1173959633843682,
+     "range": [
+      1.1163954595867345,
+      1.117829935446039
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 439.02,
+     "new_ms": 57.42,
+     "times": 7.645461273890896,
+     "range": [
+      7.5975514929499575,
+      7.723947640855574
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 1.0,
+    "files_by_each_path": [
+     1,
+     1
+    ],
+    "processors": 6.827673451027993,
+    "processors_by_each_path": [
+     6.827673451027993,
+     6.827673451027993
+    ],
+    "program": 1.1173959633843682
+   },
+   "ahead_as_typed": true,
+   "still_ahead": true,
+   "kept_its_lead": false,
+   "itself": 0.9990306142647882,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "self": true,
+    "D-own-switch": true,
+    "on-2": true,
+    "on-4": true
+   },
+   "found": {
+    "A old": 5773346,
+    "A new": 5775557,
+    "B old": 5773346,
+    "B new": 5775557,
+    "C old": 5773346,
+    "C new": 5775557,
+    "D old": 5773346,
+    "D new": 5775557,
+    "self old": 5773346,
+    "self new": 5773346,
+    "D-own-switch old": 5773346,
+    "D-own-switch new": 5775557,
+    "on-2 old": 5773346,
+    "on-2 new": 5775557,
+    "on-4 old": 5773346,
+    "on-4 new": 5775557
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 18,
+    "B old": 1,
+    "B new": 18,
+    "C old": 1,
+    "C new": 18,
+    "D old": 1,
+    "D new": 18,
+    "self old": 1,
+    "self new": 1,
+    "D-own-switch old": 1,
+    "D-own-switch new": 1,
+    "on-2 old": 1,
+    "on-2 new": 18,
+    "on-4 old": 1,
+    "on-4 new": 18
+   }
+  },
+  "b3sum": {
+   "cpus": 8,
+   "for": "sha256sum",
+   "size": "large",
+   "apart": true,
+   "old": "sha256sum one-file",
+   "new": "b3sum one-file",
+   "same_files": "b3sum one-file",
+   "ways": {
+    "C": {
+     "old_ms": 14.07,
+     "new_ms": 5.03,
+     "times": 2.797812033814023,
+     "range": [
+      2.714739884393064,
+      2.822993796277767
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 14.33,
+     "new_ms": 2.55,
+     "times": 5.613787700744224,
+     "range": [
+      5.39050822122571,
+      5.82248281439547
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "on-4": {
+     "old_ms": 14.39,
+     "new_ms": 2.96,
+     "times": 4.866756848156916,
+     "range": [
+      4.762656147271532,
+      5.135644987423643
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 13.99,
+     "new_ms": 5.02,
+     "times": 2.785564957690393,
+     "range": [
+      2.7113372093023256,
+      2.829827915869981
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 14.04,
+     "new_ms": 14.21,
+     "times": 0.9880370148833609,
+     "range": [
+      0.9802465676660128,
+      0.998153671353501
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 14.24,
+     "new_ms": 2.52,
+     "times": 5.642036450079239,
+     "range": [
+      5.530485436893204,
+      5.7769667477696665
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "on-2": {
+     "old_ms": 14.25,
+     "new_ms": 3.62,
+     "times": 3.9395824692382138,
+     "range": [
+      3.78485049833887,
+      4.046728971962617
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D-own-switch": {
+     "old_ms": 13.99,
+     "new_ms": 5.04,
+     "times": 2.773020120923778,
+     "range": [
+      2.720287881735071,
+      2.8439659489233846
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 1.0,
+    "files_by_each_path": [
+     1,
+     1
+    ],
+    "processors": 2.0254549923535956,
+    "processors_by_each_path": [
+     2.0254549923535956,
+     2.0254549923535956
+    ],
+    "program": 2.785564957690393
+   },
+   "ahead_as_typed": true,
+   "still_ahead": true,
+   "kept_its_lead": true,
+   "itself": 0.9880370148833609,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": false,
+    "B": false,
+    "C": false,
+    "D": false,
+    "self": true,
+    "D-own-switch": false,
+    "on-2": false,
+    "on-4": false
+   },
+   "found": {
+    "A old": 75,
+    "A new": 75,
+    "B old": 75,
+    "B new": 75,
+    "C old": 75,
+    "C new": 75,
+    "D old": 75,
+    "D new": 75,
+    "self old": 75,
+    "self new": 75,
+    "D-own-switch old": 75,
+    "D-own-switch new": 75,
+    "on-2 old": 75,
+    "on-2 new": 75,
+    "on-4 old": 75,
+    "on-4 new": 75
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 9,
+    "B old": 1,
+    "B new": 9,
+    "C old": 1,
+    "C new": 2,
+    "D old": 1,
+    "D new": 2,
+    "self old": 1,
+    "self new": 1,
+    "D-own-switch old": 1,
+    "D-own-switch new": 2,
+    "on-2 old": 1,
+    "on-2 new": 3,
+    "on-4 old": 1,
+    "on-4 new": 5
+   }
+  },
+  "pixz": {
+   "cpus": 8,
+   "for": "xz",
+   "size": "large",
+   "apart": false,
+   "old": "xz -6 -c one-file",
+   "new": "pixz -6 < one-file",
+   "same_files": "pixz -6 < one-file",
+   "ways": {
+    "D": {
+     "old_ms": 4840.01,
+     "new_ms": 4906.94,
+     "times": 0.9863604391291151,
+     "range": [
+      0.9813770577943423,
+      0.9915074842986222
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "on-2": {
+     "old_ms": 4822.8,
+     "new_ms": 3071.35,
+     "times": 1.5702532173106716,
+     "range": [
+      1.564588162263072,
+      1.5742506410229256
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "C": {
+     "old_ms": 4823.72,
+     "new_ms": 4911.43,
+     "times": 0.982141050133861,
+     "range": [
+      0.9795526360111798,
+      0.9847162670105718
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 4829.31,
+     "new_ms": 4831.63,
+     "times": 0.9995201414842707,
+     "range": [
+      0.9963074947708491,
+      1.0024088176394272
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D-own-switch": {
+     "old_ms": 4825.95,
+     "new_ms": 4538.3,
+     "times": 1.0633825984332475,
+     "range": [
+      1.0594092372751551,
+      1.067010621773423
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 4803.58,
+     "new_ms": 3065.19,
+     "times": 1.567136648024553,
+     "range": [
+      1.5594049166188584,
+      1.5747596702322313
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "on-4": {
+     "old_ms": 4799.01,
+     "new_ms": 3069.87,
+     "times": 1.5632622580616264,
+     "range": [
+      1.5589232104810868,
+      1.5706081866470614
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 4810.64,
+     "new_ms": 3072.7,
+     "times": 1.5656084652640774,
+     "range": [
+      1.5613568659746047,
+      1.57256183354892
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 1.0,
+    "files_by_each_path": [
+     1,
+     1
+    ],
+    "processors": 1.5888072816547887,
+    "processors_by_each_path": [
+     1.5888072816547887,
+     1.5888072816547887
+    ],
+    "program": 0.9863604391291151
+   },
+   "ahead_as_typed": true,
+   "still_ahead": false,
+   "kept_its_lead": false,
+   "itself": 0.9995201414842707,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "self": true,
+    "D-own-switch": true,
+    "on-2": true,
+    "on-4": true
+   },
+   "found": {
+    "A old": 4005248,
+    "A new": 4037216,
+    "B old": 4005248,
+    "B new": 4037216,
+    "C old": 4005248,
+    "C new": 4037216,
+    "D old": 4005248,
+    "D new": 4037216,
+    "self old": 4005248,
+    "self new": 4005248,
+    "D-own-switch old": 4005248,
+    "D-own-switch new": 4037216,
+    "on-2 old": 4005248,
+    "on-2 new": 4037216,
+    "on-4 old": 4005248,
+    "on-4 new": 4037216
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 18,
+    "B old": 1,
+    "B new": 18,
+    "C old": 1,
+    "C new": 18,
+    "D old": 1,
+    "D new": 18,
+    "self old": 1,
+    "self new": 1,
+    "D-own-switch old": 1,
+    "D-own-switch new": 3,
+    "on-2 old": 1,
+    "on-2 new": 18,
+    "on-4 old": 1,
+    "on-4 new": 18
+   }
+  },
+  "rg": {
+   "cpus": 8,
+   "for": "grep",
+   "size": "large",
+   "apart": false,
+   "old": "grep -rnI TODO .",
+   "new": "rg -n TODO .",
+   "same_files": "rg -uu -n TODO .",
+   "ways": {
+    "C": {
+     "old_ms": 823.96,
+     "new_ms": 465.88,
+     "times": 1.7686229812224712,
+     "range": [
+      1.7636640174803453,
+      1.7729648783191783
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 824.28,
+     "new_ms": 824.57,
+     "times": 0.9996561833931122,
+     "range": [
+      0.9964257323074356,
+      1.0039591288339464
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "less-one": {
+     "old_ms": 823.9,
+     "new_ms": 465.25,
+     "times": 1.7708518044463935,
+     "range": [
+      1.7675615466995174,
+      1.775804222557994
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 824.55,
+     "new_ms": 403.52,
+     "times": 2.0433803193862077,
+     "range": [
+      2.039462824489917,
+      2.047077547802676
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 826.04,
+     "new_ms": 69.84,
+     "times": 11.827676314979346,
+     "range": [
+      11.650600282485875,
+      11.879215916494246
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "on-2": {
+     "old_ms": 824.91,
+     "new_ms": 211.74,
+     "times": 3.895883611427276,
+     "range": [
+      3.876547642514526,
+      3.9260166585007354
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "on-4": {
+     "old_ms": 827.36,
+     "new_ms": 113.85,
+     "times": 7.267210371678151,
+     "range": [
+      7.220311027332706,
+      7.305450742079412
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D-own-switch": {
+     "old_ms": 823.73,
+     "new_ms": 403.46,
+     "times": 2.041669661601303,
+     "range": [
+      2.0375495490142193,
+      2.049167127788131
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "less": {
+     "old_ms": 825.95,
+     "new_ms": 76.21,
+     "times": 10.838198340058394,
+     "range": [
+      10.708779582246109,
+      10.934636538334107
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 824.72,
+     "new_ms": 75.93,
+     "times": 10.861550111945213,
+     "range": [
+      10.801416668856941,
+      10.928519607972456
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 0.8915366856407584,
+    "files_by_each_path": [
+     0.9183164826881027,
+     0.8655378367125175
+    ],
+    "processors": 5.962156690624828,
+    "processors_by_each_path": [
+     5.7882892395343,
+     6.141246736733974
+    ],
+    "program": 2.0433803193862077
+   },
+   "ahead_as_typed": true,
+   "still_ahead": true,
+   "kept_its_lead": false,
+   "itself": 0.9996561833931122,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": false,
+    "B": true,
+    "C": false,
+    "D": true,
+    "self": true,
+    "less": true,
+    "less-one": true,
+    "D-own-switch": true,
+    "on-2": true,
+    "on-4": true
+   },
+   "found": {
+    "A old": 6410,
+    "A new": 6406,
+    "B old": 6410,
+    "B new": 6410,
+    "C old": 6410,
+    "C new": 6406,
+    "D old": 6410,
+    "D new": 6410,
+    "self old": 6410,
+    "self new": 6410,
+    "less old": 6406,
+    "less new": 6406,
+    "less-one old": 6406,
+    "less-one new": 6406,
+    "D-own-switch old": 6410,
+    "D-own-switch new": 6410,
+    "on-2 old": 6410,
+    "on-2 new": 6410,
+    "on-4 old": 6410,
+    "on-4 new": 6410
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 9,
+    "B old": 1,
+    "B new": 9,
+    "C old": 1,
+    "C new": 1,
+    "D old": 1,
+    "D new": 1,
+    "self old": 1,
+    "self new": 1,
+    "less old": 1,
+    "less new": 9,
+    "less-one old": 1,
+    "less-one new": 1,
+    "D-own-switch old": 1,
+    "D-own-switch new": 1,
+    "on-2 old": 1,
+    "on-2 new": 3,
+    "on-4 old": 1,
+    "on-4 new": 5
+   }
+  },
+  "dust": {
+   "cpus": 8,
+   "for": "du",
+   "size": "large",
+   "apart": false,
+   "old": "du -s .",
+   "new": "dust -d0 -o kib .",
+   "same_files": "dust -d0 -o kib .",
+   "ways": {
+    "on-4": {
+     "old_ms": 101.51,
+     "new_ms": 40.67,
+     "times": 2.495709790037862,
+     "range": [
+      2.4617615297814774,
+      2.5228475347411106
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 102.09,
+     "new_ms": 25.59,
+     "times": 3.9889425049328935,
+     "range": [
+      3.9322272867737946,
+      4.031021575966607
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 101.74,
+     "new_ms": 25.7,
+     "times": 3.959350859099843,
+     "range": [
+      3.9049840648158813,
+      4.001893640523908
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D-own-switch": {
+     "old_ms": 101.92,
+     "new_ms": 131.78,
+     "times": 0.7733812403724303,
+     "range": [
+      0.7702867903325006,
+      0.7752989985259031
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "on-2": {
+     "old_ms": 102.06,
+     "new_ms": 71.79,
+     "times": 1.4216629983562257,
+     "range": [
+      1.410644180259884,
+      1.4301365646163315
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 102.07,
+     "new_ms": 131.61,
+     "times": 0.7755409841047928,
+     "range": [
+      0.7721684322436116,
+      0.7792087054592008
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 102.09,
+     "new_ms": 102.04,
+     "times": 1.000563518314345,
+     "range": [
+      0.994390402550973,
+      1.0053124707666403
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "C": {
+     "old_ms": 101.94,
+     "new_ms": 131.94,
+     "times": 0.7725743129556926,
+     "range": [
+      0.7702371032497538,
+      0.7772579845079558
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 1.0,
+    "files_by_each_path": [
+     1,
+     1
+    ],
+    "processors": 5.105276110804283,
+    "processors_by_each_path": [
+     5.105276110804283,
+     5.105276110804283
+    ],
+    "program": 0.7755409841047928
+   },
+   "ahead_as_typed": true,
+   "still_ahead": false,
+   "kept_its_lead": false,
+   "itself": 1.000563518314345,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "self": true,
+    "D-own-switch": true,
+    "on-2": true,
+    "on-4": true
+   },
+   "found": {
+    "A old": 10,
+    "A new": 205,
+    "B old": 10,
+    "B new": 205,
+    "C old": 10,
+    "C new": 205,
+    "D old": 10,
+    "D new": 205,
+    "self old": 10,
+    "self new": 10,
+    "D-own-switch old": 10,
+    "D-own-switch new": 205,
+    "on-2 old": 10,
+    "on-2 new": 205,
+    "on-4 old": 10,
+    "on-4 new": 205
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 11,
+    "B old": 1,
+    "B new": 11,
+    "C old": 1,
+    "C new": 4,
+    "D old": 1,
+    "D new": 4,
+    "self old": 1,
+    "self new": 1,
+    "D-own-switch old": 1,
+    "D-own-switch new": 4,
+    "on-2 old": 1,
+    "on-2 new": 5,
+    "on-4 old": 1,
+    "on-4 new": 7
+   }
+  },
+  "uutils-du": {
+   "cpus": 8,
+   "for": "du",
+   "size": "large",
+   "apart": false,
+   "old": "du -a .",
+   "new": "coreutils du -a .",
+   "same_files": "coreutils du -a .",
+   "ways": {
+    "D": {
+     "old_ms": 145.05,
+     "new_ms": 241.62,
+     "times": 0.6003261326176075,
+     "range": [
+      0.59723491679224,
+      0.6032548691003679
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "C": {
+     "old_ms": 145.16,
+     "new_ms": 241.74,
+     "times": 0.6005034428124955,
+     "range": [
+      0.5958139391510743,
+      0.6040522856780266
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 145.03,
+     "new_ms": 155.97,
+     "times": 0.9298266985529361,
+     "range": [
+      0.926105667394034,
+      0.934179604730901
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 145.05,
+     "new_ms": 156.79,
+     "times": 0.9251576157842201,
+     "range": [
+      0.9227507221793555,
+      0.9295332337804667
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 144.87,
+     "new_ms": 144.93,
+     "times": 0.9995825700575088,
+     "range": [
+      0.9968601634095177,
+      1.001221886261028
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 1.0,
+    "files_by_each_path": [
+     1,
+     1
+    ],
+    "processors": 1.5410916925276048,
+    "processors_by_each_path": [
+     1.5410916925276048,
+     1.5410916925276048
+    ],
+    "program": 0.6003261326176075
+   },
+   "ahead_as_typed": false,
+   "still_ahead": false,
+   "kept_its_lead": false,
+   "itself": 0.9995825700575088,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "self": true
+   },
+   "found": {
+    "A old": 103773,
+    "A new": 103773,
+    "B old": 103773,
+    "B new": 103773,
+    "C old": 103773,
+    "C new": 103773,
+    "D old": 103773,
+    "D new": 103773,
+    "self old": 103773,
+    "self new": 103773
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 2,
+    "B old": 1,
+    "B new": 2,
+    "C old": 1,
+    "C new": 2,
+    "D old": 1,
+    "D new": 2,
+    "self old": 1,
+    "self new": 1
+   }
+  },
+  "eza-small": {
+   "cpus": 8,
+   "for": "ls",
+   "size": "small",
+   "apart": false,
+   "old": "ls -R",
+   "new": "eza -R .",
+   "same_files": "eza -R .",
+   "ways": {
+    "B": {
+     "old_ms": 4.18,
+     "new_ms": 13.61,
+     "times": 0.3073787049619863,
+     "range": [
+      0.298914627039627,
+      0.31988749907482794
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "C": {
+     "old_ms": 4.05,
+     "new_ms": 13.3,
+     "times": 0.3048381639787978,
+     "range": [
+      0.29523702285778636,
+      0.31314612232622835
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 4.02,
+     "new_ms": 4.0,
+     "times": 1.0038735474197176,
+     "range": [
+      0.956921587608906,
+      1.05972804676579
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 4.14,
+     "new_ms": 13.63,
+     "times": 0.30344043427230044,
+     "range": [
+      0.2981540045598294,
+      0.3156210928881371
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 4.05,
+     "new_ms": 13.32,
+     "times": 0.30447189576840766,
+     "range": [
+      0.295078902101563,
+      0.31526164982657223
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 1.0,
+    "files_by_each_path": [
+     1,
+     1
+    ],
+    "processors": 0.9966122932512241,
+    "processors_by_each_path": [
+     0.9966122932512241,
+     0.9966122932512241
+    ],
+    "program": 0.30447189576840766
+   },
+   "ahead_as_typed": false,
+   "still_ahead": false,
+   "kept_its_lead": false,
+   "itself": 1.0038735474197176,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "self": true
+   },
+   "found": {
+    "A old": 6596,
+    "A new": 6596,
+    "B old": 6596,
+    "B new": 6596,
+    "C old": 6596,
+    "C new": 6596,
+    "D old": 6596,
+    "D new": 6596,
+    "self old": 6596,
+    "self new": 6596
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 1,
+    "B old": 1,
+    "B new": 1,
+    "C old": 1,
+    "C new": 1,
+    "D old": 1,
+    "D new": 1,
+    "self old": 1,
+    "self new": 1
+   }
+  },
+  "uutils-ls-small": {
+   "cpus": 8,
+   "for": "ls",
+   "size": "small",
+   "apart": false,
+   "old": "ls -R",
+   "new": "coreutils ls -R",
+   "same_files": "coreutils ls -R",
+   "ways": {
+    "B": {
+     "old_ms": 4.18,
+     "new_ms": 8.59,
+     "times": 0.4865258133985216,
+     "range": [
+      0.4748551564310545,
+      0.4975066001760046
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 4.18,
+     "new_ms": 8.49,
+     "times": 0.4926639561605091,
+     "range": [
+      0.4765878535002318,
+      0.512470449172577
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "C": {
+     "old_ms": 4.01,
+     "new_ms": 8.26,
+     "times": 0.48631132646880676,
+     "range": [
+      0.47610492274523897,
+      0.5039868525168908
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 4.1,
+     "new_ms": 8.21,
+     "times": 0.49939076398196663,
+     "range": [
+      0.4765545055077349,
+      0.5106304760737699
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 4.14,
+     "new_ms": 4.15,
+     "times": 0.9966273187183811,
+     "range": [
+      0.9471418320975842,
+      1.0372702090153616
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 1.0,
+    "files_by_each_path": [
+     1,
+     1
+    ],
+    "processors": 0.9865299715040377,
+    "processors_by_each_path": [
+     0.9865299715040377,
+     0.9865299715040377
+    ],
+    "program": 0.49939076398196663
+   },
+   "ahead_as_typed": false,
+   "still_ahead": false,
+   "kept_its_lead": false,
+   "itself": 0.9966273187183811,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "self": true
+   },
+   "found": {
+    "A old": 6596,
+    "A new": 6596,
+    "B old": 6596,
+    "B new": 6596,
+    "C old": 6596,
+    "C new": 6596,
+    "D old": 6596,
+    "D new": 6596,
+    "self old": 6596,
+    "self new": 6596
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 1,
+    "B old": 1,
+    "B new": 1,
+    "C old": 1,
+    "C new": 1,
+    "D old": 1,
+    "D new": 1,
+    "self old": 1,
+    "self new": 1
+   }
+  },
+  "dust-small": {
+   "cpus": 8,
+   "for": "du",
+   "size": "small",
+   "apart": false,
+   "old": "du -s .",
+   "new": "dust -d0 -o kib .",
+   "same_files": "dust -d0 -o kib .",
+   "ways": {
+    "D": {
+     "old_ms": 5.79,
+     "new_ms": 7.51,
+     "times": 0.771392421921822,
+     "range": [
+      0.7637837119702405,
+      0.782017075773746
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 5.97,
+     "new_ms": 3.14,
+     "times": 1.897916997932899,
+     "range": [
+      1.8676100628930816,
+      1.966182804275004
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 5.8,
+     "new_ms": 5.87,
+     "times": 0.9880678428364441,
+     "range": [
+      0.9751886001676446,
+      1.0036225633948594
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "C": {
+     "old_ms": 5.79,
+     "new_ms": 7.49,
+     "times": 0.773814295257181,
+     "range": [
+      0.7621429511649336,
+      0.779037017167382
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D-own-switch": {
+     "old_ms": 5.83,
+     "new_ms": 7.47,
+     "times": 0.7804927031731155,
+     "range": [
+      0.7724303426209839,
+      0.788103587806852
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 5.98,
+     "new_ms": 3.09,
+     "times": 1.9397180359747204,
+     "range": [
+      1.878006602735419,
+      2.0198267244251915
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 1.0,
+    "files_by_each_path": [
+     1,
+     1
+    ],
+    "processors": 2.5145671396954743,
+    "processors_by_each_path": [
+     2.5145671396954743,
+     2.5145671396954743
+    ],
+    "program": 0.771392421921822
+   },
+   "ahead_as_typed": true,
+   "still_ahead": false,
+   "kept_its_lead": false,
+   "itself": 0.9880678428364441,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "self": true,
+    "D-own-switch": true
+   },
+   "found": {
+    "A old": 9,
+    "A new": 207,
+    "B old": 9,
+    "B new": 207,
+    "C old": 9,
+    "C new": 207,
+    "D old": 9,
+    "D new": 207,
+    "self old": 9,
+    "self new": 9,
+    "D-own-switch old": 9,
+    "D-own-switch new": 207
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 11,
+    "B old": 1,
+    "B new": 11,
+    "C old": 1,
+    "C new": 4,
+    "D old": 1,
+    "D new": 4,
+    "self old": 1,
+    "self new": 1,
+    "D-own-switch old": 1,
+    "D-own-switch new": 4
+   }
+  },
+  "uutils-du-small": {
+   "cpus": 8,
+   "for": "du",
+   "size": "small",
+   "apart": false,
+   "old": "du -a .",
+   "new": "coreutils du -a .",
+   "same_files": "coreutils du -a .",
+   "ways": {
+    "C": {
+     "old_ms": 8.41,
+     "new_ms": 12.83,
+     "times": 0.6552369077306733,
+     "range": [
+      0.6476382533157528,
+      0.6626987234709062
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 8.67,
+     "new_ms": 9.09,
+     "times": 0.9545454545454545,
+     "range": [
+      0.9366756061518254,
+      0.9679893297765924
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 8.41,
+     "new_ms": 12.92,
+     "times": 0.6506191950464396,
+     "range": [
+      0.6432369942196531,
+      0.6656421429405127
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 8.65,
+     "new_ms": 9.11,
+     "times": 0.9498929806267491,
+     "range": [
+      0.9305214974660783,
+      0.966780332196678
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 8.43,
+     "new_ms": 8.4,
+     "times": 1.0038685870729676,
+     "range": [
+      0.9833098260460743,
+      1.0281076565017604
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 1.0,
+    "files_by_each_path": [
+     1,
+     1
+    ],
+    "processors": 1.4671338654208033,
+    "processors_by_each_path": [
+     1.4671338654208033,
+     1.4671338654208033
+    ],
+    "program": 0.6506191950464396
+   },
+   "ahead_as_typed": false,
+   "still_ahead": false,
+   "kept_its_lead": false,
+   "itself": 1.0038685870729676,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "self": true
+   },
+   "found": {
+    "A old": 6032,
+    "A new": 6032,
+    "B old": 6032,
+    "B new": 6032,
+    "C old": 6032,
+    "C new": 6032,
+    "D old": 6032,
+    "D new": 6032,
+    "self old": 6032,
+    "self new": 6032
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 2,
+    "B old": 1,
+    "B new": 2,
+    "C old": 1,
+    "C new": 2,
+    "D old": 1,
+    "D new": 2,
+    "self old": 1,
+    "self new": 1
+   }
+  },
+  "rg-small": {
+   "cpus": 8,
+   "for": "grep",
+   "size": "small",
+   "apart": false,
+   "old": "grep -rnI React .",
+   "new": "rg -n React .",
+   "same_files": "rg -uu -n React .",
+   "ways": {
+    "self": {
+     "old_ms": 71.28,
+     "new_ms": 71.33,
+     "times": 0.9992920130662142,
+     "range": [
+      0.9958689259207394,
+      1.0057185008254592
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 71.42,
+     "new_ms": 3.92,
+     "times": 18.23464828290566,
+     "range": [
+      17.774940839456967,
+      18.79684210526316
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "C": {
+     "old_ms": 71.37,
+     "new_ms": 2.61,
+     "times": 27.319808612440188,
+     "range": [
+      26.697043413173652,
+      28.35666137985726
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 71.22,
+     "new_ms": 27.72,
+     "times": 2.56976114879492,
+     "range": [
+      2.5495938741188677,
+      2.5932928160710387
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 71.72,
+     "new_ms": 9.37,
+     "times": 7.652670330256628,
+     "range": [
+      7.443665264142123,
+      7.906265471148028
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D-own-switch": {
+     "old_ms": 71.24,
+     "new_ms": 27.72,
+     "times": 2.570235410841526,
+     "range": [
+      2.5427499329938357,
+      2.589221318159578
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 5.033089345742048,
+    "files_by_each_path": [
+     2.3827824139778633,
+     10.63126377533247
+    ],
+    "processors": 1.4098405319044671,
+    "processors_by_each_path": [
+     2.977969502669662,
+     0.6674515382440285
+    ],
+    "program": 2.56976114879492
+   },
+   "ahead_as_typed": true,
+   "still_ahead": true,
+   "kept_its_lead": false,
+   "itself": 0.9992920130662142,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": false,
+    "B": true,
+    "C": false,
+    "D": true,
+    "self": true,
+    "less": false,
+    "less-one": false,
+    "D-own-switch": true
+   },
+   "found": {
+    "A old": 14571,
+    "A new": 73,
+    "B old": 14571,
+    "B new": 14571,
+    "C old": 14571,
+    "C new": 73,
+    "D old": 14571,
+    "D new": 14571,
+    "self old": 14571,
+    "self new": 14571,
+    "less old": 14571,
+    "less new": 73,
+    "less-one old": 14571,
+    "less-one new": 73,
+    "D-own-switch old": 14571,
+    "D-own-switch new": 14571
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 9,
+    "B old": 1,
+    "B new": 9,
+    "C old": 1,
+    "C new": 1,
+    "D old": 1,
+    "D new": 1,
+    "self old": 1,
+    "self new": 1,
+    "less old": 1,
+    "less new": 9,
+    "less-one old": 1,
+    "less-one new": 1,
+    "D-own-switch old": 1,
+    "D-own-switch new": 1
+   }
+  },
+  "ugrep-small": {
+   "cpus": 8,
+   "for": "grep",
+   "size": "small",
+   "apart": false,
+   "old": "grep -rnI React .",
+   "new": "ugrep -rnI React .",
+   "same_files": "ugrep -rnI --hidden React .",
+   "ways": {
+    "D": {
+     "old_ms": 71.34,
+     "new_ms": 34.92,
+     "times": 2.042822781547977,
+     "range": [
+      2.0257352417574594,
+      2.0536582558908996
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D-own-switch": {
+     "old_ms": 71.15,
+     "new_ms": 31.3,
+     "times": 2.2729262175934064,
+     "range": [
+      2.2653334609128315,
+      2.2841164027946927
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 71.49,
+     "new_ms": 9.84,
+     "times": 7.267930666395568,
+     "range": [
+      7.160032086633912,
+      7.421993555763435
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "C": {
+     "old_ms": 71.3,
+     "new_ms": 34.27,
+     "times": 2.0808807435833825,
+     "range": [
+      2.0580772238797325,
+      2.091589878601726
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 71.61,
+     "new_ms": 9.79,
+     "times": 7.31596424010217,
+     "range": [
+      7.179255238956731,
+      7.452553986710964
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 71.56,
+     "new_ms": 71.17,
+     "times": 1.0055501303226804,
+     "range": [
+      1.0003088672993767,
+      1.0082372554674695
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 1.012601691674644,
+    "files_by_each_path": [
+     1.0066089752243639,
+     1.0186300849878747
+    ],
+    "processors": 3.536732660177685,
+    "processors_by_each_path": [
+     3.557788141019356,
+     3.5158017885752106
+    ],
+    "program": 2.042822781547977
+   },
+   "ahead_as_typed": true,
+   "still_ahead": true,
+   "kept_its_lead": false,
+   "itself": 1.0055501303226804,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": false,
+    "B": true,
+    "C": false,
+    "D": true,
+    "self": true,
+    "D-own-switch": true
+   },
+   "found": {
+    "A old": 14571,
+    "A new": 14570,
+    "B old": 14571,
+    "B new": 14571,
+    "C old": 14571,
+    "C new": 14570,
+    "D old": 14571,
+    "D new": 14571,
+    "self old": 14571,
+    "self new": 14571,
+    "D-own-switch old": 14571,
+    "D-own-switch new": 14571
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 13,
+    "B old": 1,
+    "B new": 13,
+    "C old": 1,
+    "C new": 13,
+    "D old": 1,
+    "D new": 13,
+    "self old": 1,
+    "self new": 1,
+    "D-own-switch old": 1,
+    "D-own-switch new": 1
+   }
+  },
+  "ag-small": {
+   "cpus": 8,
+   "for": "grep",
+   "size": "small",
+   "apart": false,
+   "old": "grep -rnI React .",
+   "new": "ag -s React .",
+   "same_files": "ag -sU --hidden React .",
+   "ways": {
+    "self": {
+     "old_ms": 71.95,
+     "new_ms": 71.45,
+     "times": 1.0069490125824014,
+     "range": [
+      1.000493875251285,
+      1.0195943960027432
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "C": {
+     "old_ms": 71.64,
+     "new_ms": 2.87,
+     "times": 24.98639693058947,
+     "range": [
+      24.519767242854694,
+      25.713798059647864
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D-own-switch": {
+     "old_ms": 71.58,
+     "new_ms": 107.04,
+     "times": 0.6687111692437053,
+     "range": [
+      0.6649792612430191,
+      0.6748648951885858
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 71.88,
+     "new_ms": 2.95,
+     "times": 24.353887853633744,
+     "range": [
+      22.993217054263567,
+      24.92847246276412
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 71.75,
+     "new_ms": 107.38,
+     "times": 0.6681908983809307,
+     "range": [
+      0.6636664669629712,
+      0.6759698602654723
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 71.9,
+     "new_ms": 81.46,
+     "times": 0.8826573203368607,
+     "range": [
+      0.8779921784348275,
+      0.8880658789480461
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 32.12104211369618,
+    "files_by_each_path": [
+     27.591554833918142,
+     37.39409948733679
+    ],
+    "processors": 1.1346923302812373,
+    "processors_by_each_path": [
+     1.3209657935712622,
+     0.974685862923222
+    ],
+    "program": 0.6681908983809307
+   },
+   "ahead_as_typed": true,
+   "still_ahead": false,
+   "kept_its_lead": false,
+   "itself": 1.0069490125824014,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": false,
+    "B": true,
+    "C": false,
+    "D": true,
+    "self": true,
+    "D-own-switch": true
+   },
+   "found": {
+    "A old": 14571,
+    "A new": 73,
+    "B old": 14571,
+    "B new": 14571,
+    "C old": 14571,
+    "C new": 73,
+    "D old": 14571,
+    "D new": 14571,
+    "self old": 14571,
+    "self new": 14571,
+    "D-own-switch old": 14571,
+    "D-own-switch new": 14571
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 8,
+    "B old": 1,
+    "B new": 8,
+    "C old": 1,
+    "C new": 8,
+    "D old": 1,
+    "D new": 8,
+    "self old": 1,
+    "self new": 1,
+    "D-own-switch old": 1,
+    "D-own-switch new": 2
+   }
+  },
+  "ack-small": {
+   "cpus": 8,
+   "for": "grep",
+   "size": "small",
+   "apart": false,
+   "old": "grep -rnI React .",
+   "new": "ack React .",
+   "same_files": "ack --ignore-ack-defaults React .",
+   "ways": {
+    "C": {
+     "old_ms": 71.94,
+     "new_ms": 23.38,
+     "times": 3.076947753373682,
+     "range": [
+      3.0551271673838025,
+      3.093001821884042
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 71.85,
+     "new_ms": 72.2,
+     "times": 0.9952491429758649,
+     "range": [
+      0.988785535404684,
+      1.0048462578431032
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 71.84,
+     "new_ms": 269.4,
+     "times": 0.266666171740587,
+     "range": [
+      0.2653452685421995,
+      0.2680015888395161
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 72.33,
+     "new_ms": 265.91,
+     "times": 0.27199959385365197,
+     "range": [
+      0.2703513812984769,
+      0.2737717848274196
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 72.45,
+     "new_ms": 23.41,
+     "times": 3.095466974280099,
+     "range": [
+      3.0597504924491137,
+      3.1203964795351617
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 11.45922000564328,
+    "files_by_each_path": [
+     11.38041028085358,
+     11.538575490433555
+    ],
+    "processors": 1.0129854119222936,
+    "processors_by_each_path": [
+     1.0200003700441365,
+     1.0060186985255475
+    ],
+    "program": 0.266666171740587
+   },
+   "ahead_as_typed": true,
+   "still_ahead": false,
+   "kept_its_lead": false,
+   "itself": 0.9952491429758649,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": false,
+    "B": true,
+    "C": false,
+    "D": true,
+    "self": true
+   },
+   "found": {
+    "A old": 14571,
+    "A new": 74,
+    "B old": 14571,
+    "B new": 14571,
+    "C old": 14571,
+    "C new": 74,
+    "D old": 14571,
+    "D new": 14571,
+    "self old": 14571,
+    "self new": 14571
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 1,
+    "B old": 1,
+    "B new": 1,
+    "C old": 1,
+    "C new": 1,
+    "D old": 1,
+    "D new": 1,
+    "self old": 1,
+    "self new": 1
+   }
+  },
+  "fd-small": {
+   "cpus": 8,
+   "for": "find",
+   "size": "small",
+   "apart": false,
+   "old": "find . -name '*.js'",
+   "new": "fd -g '*.js' .",
+   "same_files": "fd -u -g '*.js' .",
+   "ways": {
+    "A": {
+     "old_ms": 5.66,
+     "new_ms": 3.32,
+     "times": 1.7069017480409887,
+     "range": [
+      1.6450889520107639,
+      1.7534120533660482
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D-own-switch": {
+     "old_ms": 5.52,
+     "new_ms": 4.81,
+     "times": 1.1464782879700812,
+     "range": [
+      1.1325226710634788,
+      1.166297818526715
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 5.52,
+     "new_ms": 5.54,
+     "times": 0.9975620767494358,
+     "range": [
+      0.9822522522522522,
+      1.010462154294032
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 5.7,
+     "new_ms": 4.89,
+     "times": 1.165644798692009,
+     "range": [
+      1.1217425900139248,
+      1.3235778091208275
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 5.55,
+     "new_ms": 4.81,
+     "times": 1.154885654885655,
+     "range": [
+      1.1371043072132847,
+      1.1799957797003586
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "C": {
+     "old_ms": 5.56,
+     "new_ms": 2.03,
+     "times": 2.7344479960658963,
+     "range": [
+      2.6903775883069425,
+      2.8312547722066683
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 1.8620292000566243,
+    "files_by_each_path": [
+     1.464341238391261,
+     2.367721847178571
+    ],
+    "processors": 0.7937487402142358,
+    "processors_by_each_path": [
+     1.0093161983273742,
+     0.6242216895317598
+    ],
+    "program": 1.154885654885655
+   },
+   "ahead_as_typed": true,
+   "still_ahead": true,
+   "kept_its_lead": false,
+   "itself": 0.9975620767494358,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": false,
+    "B": true,
+    "C": false,
+    "D": true,
+    "self": true,
+    "D-own-switch": true
+   },
+   "found": {
+    "A old": 2719,
+    "A new": 1,
+    "B old": 2719,
+    "B new": 2719,
+    "C old": 2719,
+    "C new": 1,
+    "D old": 2719,
+    "D new": 2719,
+    "self old": 2719,
+    "self new": 2719,
+    "D-own-switch old": 2719,
+    "D-own-switch new": 2719
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 10,
+    "B old": 1,
+    "B new": 10,
+    "C old": 1,
+    "C new": 3,
+    "D old": 1,
+    "D new": 3,
+    "self old": 1,
+    "self new": 1,
+    "D-own-switch old": 1,
+    "D-own-switch new": 3
+   }
+  },
+  "sd": {
+   "cpus": 8,
+   "for": "sed",
+   "size": "large",
+   "apart": false,
+   "old": "sed 's/TODO/DONE/g' < one-file",
+   "new": "sd TODO DONE < one-file",
+   "same_files": "sd TODO DONE < one-file",
+   "ways": {
+    "C": {
+     "old_ms": 61.5,
+     "new_ms": 407.15,
+     "times": 0.15105642234789177,
+     "range": [
+      0.14957610012111425,
+      0.15396222260312964
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 61.44,
+     "new_ms": 61.44,
+     "times": 0.9999755855401292,
+     "range": [
+      0.9988132975696984,
+      1.0039554644008202
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 61.56,
+     "new_ms": 407.82,
+     "times": 0.1509422164461827,
+     "range": [
+      0.149434206978964,
+      0.15397747738733691
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 61.72,
+     "new_ms": 404.45,
+     "times": 0.15259936531797766,
+     "range": [
+      0.15030677074758117,
+      0.15347499592625716
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 61.68,
+     "new_ms": 408.31,
+     "times": 0.15105416098777766,
+     "range": [
+      0.14926512646998943,
+      0.15253164556962023
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 1.0,
+    "files_by_each_path": [
+     1,
+     1
+    ],
+    "processors": 1.0109786970856216,
+    "processors_by_each_path": [
+     1.0109786970856216,
+     1.0109786970856216
+    ],
+    "program": 0.1509422164461827
+   },
+   "ahead_as_typed": false,
+   "still_ahead": false,
+   "kept_its_lead": false,
+   "itself": 0.9999755855401292,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "self": true
+   },
+   "found": {
+    "A old": 30000000,
+    "A new": 30000000,
+    "B old": 30000000,
+    "B new": 30000000,
+    "C old": 30000000,
+    "C new": 30000000,
+    "D old": 30000000,
+    "D new": 30000000,
+    "self old": 30000000,
+    "self new": 30000000
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 1,
+    "B old": 1,
+    "B new": 1,
+    "C old": 1,
+    "C new": 1,
+    "D old": 1,
+    "D new": 1,
+    "self old": 1,
+    "self new": 1
+   }
+  },
+  "bat": {
+   "cpus": 8,
+   "for": "cat",
+   "size": "large",
+   "apart": false,
+   "old": "cat one-file",
+   "new": "bat one-file",
+   "same_files": "bat one-file",
+   "ways": {
+    "self": {
+     "old_ms": 5.69,
+     "new_ms": 5.7,
+     "times": 0.999034918406738,
+     "range": [
+      0.9815807679003804,
+      1.011252009287373
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 5.89,
+     "new_ms": 380.65,
+     "times": 0.01546708630305769,
+     "range": [
+      0.015125914146116906,
+      0.01568870160653147
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 5.75,
+     "new_ms": 379.84,
+     "times": 0.015129975094907884,
+     "range": [
+      0.014953202064564415,
+      0.01533491237381539
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "C": {
+     "old_ms": 5.71,
+     "new_ms": 378.23,
+     "times": 0.015089845056439852,
+     "range": [
+      0.014889469154044583,
+      0.015429897832617376
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 5.74,
+     "new_ms": 381.13,
+     "times": 0.01506693866306337,
+     "range": [
+      0.014672772743512294,
+      0.015530470709753578
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 1.0,
+    "files_by_each_path": [
+     1,
+     1
+    ],
+    "processors": 1.0222810154038695,
+    "processors_by_each_path": [
+     1.0222810154038695,
+     1.0222810154038695
+    ],
+    "program": 0.015129975094907884
+   },
+   "ahead_as_typed": false,
+   "still_ahead": false,
+   "kept_its_lead": false,
+   "itself": 0.999034918406738,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "self": true
+   },
+   "found": {
+    "A old": 30000000,
+    "A new": 30000000,
+    "B old": 30000000,
+    "B new": 30000000,
+    "C old": 30000000,
+    "C new": 30000000,
+    "D old": 30000000,
+    "D new": 30000000,
+    "self old": 30000000,
+    "self new": 30000000
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 2,
+    "B old": 1,
+    "B new": 2,
+    "C old": 1,
+    "C new": 1,
+    "D old": 1,
+    "D new": 1,
+    "self old": 1,
+    "self new": 1
+   }
+  },
+  "choose": {
+   "cpus": 8,
+   "for": "cut",
+   "size": "large",
+   "apart": false,
+   "old": "cut -d: -f2 table",
+   "new": "choose -f : 1 -i table",
+   "same_files": "choose -f : 1 -i table",
+   "ways": {
+    "A": {
+     "old_ms": 18.17,
+     "new_ms": 35.59,
+     "times": 0.5105160374840187,
+     "range": [
+      0.5053018285046339,
+      0.5167263528876762
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 17.89,
+     "new_ms": 17.92,
+     "times": 0.9984931774423083,
+     "range": [
+      0.9919137466307276,
+      1.0031117714670181
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 18.15,
+     "new_ms": 35.57,
+     "times": 0.5101487166512046,
+     "range": [
+      0.5004076894373886,
+      0.5148093924207444
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "C": {
+     "old_ms": 17.97,
+     "new_ms": 34.95,
+     "times": 0.5142697738294494,
+     "range": [
+      0.5053293211091737,
+      0.5158977153756794
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 17.97,
+     "new_ms": 35.04,
+     "times": 0.5129368783091437,
+     "range": [
+      0.5063276836158191,
+      0.5154718927282104
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 1.0,
+    "files_by_each_path": [
+     1,
+     1
+    ],
+    "processors": 0.9952804313210915,
+    "processors_by_each_path": [
+     0.9952804313210915,
+     0.9952804313210915
+    ],
+    "program": 0.5129368783091437
+   },
+   "ahead_as_typed": false,
+   "still_ahead": false,
+   "kept_its_lead": false,
+   "itself": 0.9984931774423083,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "self": true
+   },
+   "found": {
+    "A old": 5466808,
+    "A new": 5466808,
+    "B old": 5466808,
+    "B new": 5466808,
+    "C old": 5466808,
+    "C new": 5466808,
+    "D old": 5466808,
+    "D new": 5466808,
+    "self old": 5466808,
+    "self new": 5466808
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 1,
+    "B old": 1,
+    "B new": 1,
+    "C old": 1,
+    "C new": 1,
+    "D old": 1,
+    "D new": 1,
+    "self old": 1,
+    "self new": 1
+   }
+  },
+  "gojq": {
+   "cpus": 8,
+   "for": "jq",
+   "size": "large",
+   "apart": false,
+   "old": "jq -c '.[] | .name' records.json",
+   "new": "gojq -c '.[] | .name' records.json",
+   "same_files": "gojq -c '.[] | .name' records.json",
+   "ways": {
+    "A": {
+     "old_ms": 352.07,
+     "new_ms": 564.64,
+     "times": 0.6235215150170773,
+     "range": [
+      0.6190170151683418,
+      0.6274660033608676
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 353.26,
+     "new_ms": 563.88,
+     "times": 0.626470716025562,
+     "range": [
+      0.6229919056306347,
+      0.6291642200039147
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 354.51,
+     "new_ms": 663.4,
+     "times": 0.5343817762077431,
+     "range": [
+      0.5299525687526863,
+      0.5371463273873961
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "C": {
+     "old_ms": 356.25,
+     "new_ms": 662.6,
+     "times": 0.5376550425180785,
+     "range": [
+      0.5345398689353995,
+      0.5418782119046666
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 355.74,
+     "new_ms": 355.16,
+     "times": 1.0016274171931838,
+     "range": [
+      0.9932250007016361,
+      1.0048566778968226
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 1.0,
+    "files_by_each_path": [
+     1,
+     1
+    ],
+    "processors": 1.1668090918854255,
+    "processors_by_each_path": [
+     1.1668090918854255,
+     1.1668090918854255
+    ],
+    "program": 0.5343817762077431
+   },
+   "ahead_as_typed": false,
+   "still_ahead": false,
+   "kept_its_lead": false,
+   "itself": 1.0016274171931838,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "self": true
+   },
+   "found": {
+    "A old": 2200000,
+    "A new": 2200000,
+    "B old": 2200000,
+    "B new": 2200000,
+    "C old": 2200000,
+    "C new": 2200000,
+    "D old": 2200000,
+    "D new": 2200000,
+    "self old": 2200000,
+    "self new": 2200000
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 9,
+    "B old": 1,
+    "B new": 9,
+    "C old": 1,
+    "C new": 3,
+    "D old": 1,
+    "D new": 3,
+    "self old": 1,
+    "self new": 1
+   }
+  },
+  "ugrep": {
+   "cpus": 8,
+   "for": "grep",
+   "size": "large",
+   "apart": false,
+   "old": "grep -rnI TODO .",
+   "new": "ugrep -rnI TODO .",
+   "same_files": "ugrep -rnI --hidden TODO .",
+   "ways": {
+    "on-4": {
+     "old_ms": 831.23,
+     "new_ms": 151.63,
+     "times": 5.4818820627640035,
+     "range": [
+      5.457771861965353,
+      5.503098852399377
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "on-2": {
+     "old_ms": 829.84,
+     "new_ms": 284.37,
+     "times": 2.918218214874115,
+     "range": [
+      2.8982831516243786,
+      2.9343166237536686
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 828.65,
+     "new_ms": 557.05,
+     "times": 1.4875537089345998,
+     "range": [
+      1.471259446649304,
+      1.513485111274785
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D-own-switch": {
+     "old_ms": 828.88,
+     "new_ms": 495.3,
+     "times": 1.6734796680012034,
+     "range": [
+      1.6690506456820018,
+      1.6818717374038272
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 831.18,
+     "new_ms": 828.76,
+     "times": 1.0029218332678742,
+     "range": [
+      0.9989487337513097,
+      1.0056988555190982
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "C": {
+     "old_ms": 828.47,
+     "new_ms": 554.1,
+     "times": 1.4951669112086872,
+     "range": [
+      1.4787597752190826,
+      1.5130980692306992
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 829.87,
+     "new_ms": 91.85,
+     "times": 9.03495353863071,
+     "range": [
+      9.00795822340686,
+      9.084901381047892
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 831.41,
+     "new_ms": 91.61,
+     "times": 9.075300859598855,
+     "range": [
+      9.04721179668477,
+      9.133965648708399
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 1.0047917603358847,
+    "files_by_each_path": [
+     1.0044656921361723,
+     1.0051179343833845
+    ],
+    "processors": 6.071728047602967,
+    "processors_by_each_path": [
+     6.0736990431771565,
+     6.069757691642879
+    ],
+    "program": 1.4875537089345998
+   },
+   "ahead_as_typed": true,
+   "still_ahead": true,
+   "kept_its_lead": false,
+   "itself": 1.0029218332678742,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": false,
+    "B": true,
+    "C": false,
+    "D": true,
+    "self": true,
+    "D-own-switch": true,
+    "on-2": true,
+    "on-4": true
+   },
+   "found": {
+    "A old": 6410,
+    "A new": 6406,
+    "B old": 6410,
+    "B new": 6410,
+    "C old": 6410,
+    "C new": 6406,
+    "D old": 6410,
+    "D new": 6410,
+    "self old": 6410,
+    "self new": 6410,
+    "D-own-switch old": 6410,
+    "D-own-switch new": 6410,
+    "on-2 old": 6410,
+    "on-2 new": 6410,
+    "on-4 old": 6410,
+    "on-4 new": 6410
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 13,
+    "B old": 1,
+    "B new": 13,
+    "C old": 1,
+    "C new": 13,
+    "D old": 1,
+    "D new": 13,
+    "self old": 1,
+    "self new": 1,
+    "D-own-switch old": 1,
+    "D-own-switch new": 1,
+    "on-2 old": 1,
+    "on-2 new": 13,
+    "on-4 old": 1,
+    "on-4 new": 13
+   }
+  },
+  "uutils-sort": {
+   "cpus": 8,
+   "for": "sort",
+   "size": "large",
+   "apart": false,
+   "old": "sort one-file",
+   "new": "coreutils sort one-file",
+   "same_files": "coreutils sort one-file",
+   "ways": {
+    "B": {
+     "old_ms": 95.23,
+     "new_ms": 91.13,
+     "times": 1.0449749529510526,
+     "range": [
+      1.0388566129340207,
+      1.0582119670117565
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 233.55,
+     "new_ms": 233.67,
+     "times": 0.9994821679616034,
+     "range": [
+      0.995071287263797,
+      1.0047867366524512
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 94.81,
+     "new_ms": 91.29,
+     "times": 1.038458168116196,
+     "range": [
+      1.0318093193419065,
+      1.0497348572181417
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D-own-switch": {
+     "old_ms": 233.67,
+     "new_ms": 214.6,
+     "times": 1.0888644502589744,
+     "range": [
+      1.084343629433474,
+      1.0948929259603577
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 233.76,
+     "new_ms": 215.78,
+     "times": 1.0833032106180256,
+     "range": [
+      1.0785110296244027,
+      1.0896942089854407
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "on-4": {
+     "old_ms": 110.05,
+     "new_ms": 107.37,
+     "times": 1.0250217712228673,
+     "range": [
+      1.0169246722465004,
+      1.0351418634791283
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "C": {
+     "old_ms": 233.62,
+     "new_ms": 214.6,
+     "times": 1.088650507582871,
+     "range": [
+      1.084009616525902,
+      1.0943386539718098
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "on-2": {
+     "old_ms": 149.02,
+     "new_ms": 141.98,
+     "times": 1.0495159682923136,
+     "range": [
+      1.0443042880800535,
+      1.0555477255910644
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 1.0,
+    "files_by_each_path": [
+     1,
+     1
+    ],
+    "processors": 0.958603425096243,
+    "processors_by_each_path": [
+     0.958603425096243,
+     0.958603425096243
+    ],
+    "program": 1.0833032106180256
+   },
+   "ahead_as_typed": true,
+   "still_ahead": true,
+   "kept_its_lead": true,
+   "itself": 0.9994821679616034,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "self": true,
+    "D-own-switch": true,
+    "on-2": true,
+    "on-4": true
+   },
+   "found": {
+    "A old": 30000001,
+    "A new": 30000001,
+    "B old": 30000001,
+    "B new": 30000001,
+    "C old": 30000001,
+    "C new": 30000001,
+    "D old": 30000001,
+    "D new": 30000001,
+    "self old": 30000001,
+    "self new": 30000001,
+    "D-own-switch old": 30000001,
+    "D-own-switch new": 30000001,
+    "on-2 old": 30000001,
+    "on-2 new": 30000001,
+    "on-4 old": 30000001,
+    "on-4 new": 30000001
+   },
+   "threads": {
+    "A old": 8,
+    "A new": 10,
+    "B old": 8,
+    "B new": 10,
+    "C old": 1,
+    "C new": 3,
+    "D old": 1,
+    "D new": 3,
+    "self old": 1,
+    "self new": 1,
+    "D-own-switch old": 1,
+    "D-own-switch new": 3,
+    "on-2 old": 2,
+    "on-2 new": 4,
+    "on-4 old": 4,
+    "on-4 new": 6
+   }
+  },
+  "uutils-wc": {
+   "cpus": 8,
+   "for": "wc",
+   "size": "large",
+   "apart": false,
+   "old": "wc one-file",
+   "new": "coreutils wc one-file",
+   "same_files": "coreutils wc one-file",
+   "ways": {
+    "D": {
+     "old_ms": 59.11,
+     "new_ms": 45.42,
+     "times": 1.3013914268730322,
+     "range": [
+      1.2987430029362925,
+      1.3056130766180554
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "C": {
+     "old_ms": 59.02,
+     "new_ms": 45.4,
+     "times": 1.2999471400568243,
+     "range": [
+      1.2924330005254858,
+      1.3050834388940904
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "A": {
+     "old_ms": 59.12,
+     "new_ms": 45.59,
+     "times": 1.2965347077530431,
+     "range": [
+      1.2807972999627428,
+      1.306883838661751
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 59.16,
+     "new_ms": 59.12,
+     "times": 1.0007527318244867,
+     "range": [
+      0.9979422822883853,
+      1.0031624697705095
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 59.12,
+     "new_ms": 45.75,
+     "times": 1.2921607414126621,
+     "range": [
+      1.281223078852382,
+      1.3006849389890867
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 1.0,
+    "files_by_each_path": [
+     1,
+     1
+    ],
+    "processors": 0.9962680566202448,
+    "processors_by_each_path": [
+     0.9962680566202448,
+     0.9962680566202448
+    ],
+    "program": 1.3013914268730322
+   },
+   "ahead_as_typed": true,
+   "still_ahead": true,
+   "kept_its_lead": true,
+   "itself": 1.0007527318244867,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "self": true
+   },
+   "found": {
+    "A old": 36,
+    "A new": 36,
+    "B old": 36,
+    "B new": 36,
+    "C old": 36,
+    "C new": 36,
+    "D old": 36,
+    "D new": 36,
+    "self old": 36,
+    "self new": 36
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 1,
+    "B old": 1,
+    "B new": 1,
+    "C old": 1,
+    "C new": 1,
+    "D old": 1,
+    "D new": 1,
+    "self old": 1,
+    "self new": 1
+   }
+  },
+  "uutils-sha256sum": {
+   "cpus": 8,
+   "for": "sha256sum",
+   "size": "large",
+   "apart": false,
+   "old": "sha256sum one-file",
+   "new": "coreutils sha256sum one-file",
+   "same_files": "coreutils sha256sum one-file",
+   "ways": {
+    "A": {
+     "old_ms": 14.64,
+     "new_ms": 14.63,
+     "times": 1.000273317389819,
+     "range": [
+      0.991146826477799,
+      1.0156839865467773
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 14.42,
+     "new_ms": 14.56,
+     "times": 0.9898712446351933,
+     "range": [
+      0.9830997526793075,
+      0.9953945559527084
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 14.39,
+     "new_ms": 14.46,
+     "times": 0.995125998133361,
+     "range": [
+      0.989273642822653,
+      1.0036457067462936
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "C": {
+     "old_ms": 14.4,
+     "new_ms": 14.47,
+     "times": 0.995092278979747,
+     "range": [
+      0.987252807827465,
+      1.0051082461688152
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "B": {
+     "old_ms": 14.61,
+     "new_ms": 14.7,
+     "times": 0.9942849367260852,
+     "range": [
+      0.9839691558441559,
+      1.0036881467062801
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "from": {
+    "files": 1.0,
+    "files_by_each_path": [
+     1,
+     1
+    ],
+    "processors": 1.010508510890686,
+    "processors_by_each_path": [
+     1.010508510890686,
+     1.010508510890686
+    ],
+    "program": 0.9898712446351933
+   },
+   "ahead_as_typed": false,
+   "still_ahead": false,
+   "kept_its_lead": false,
+   "itself": 0.995125998133361,
+   "measuring_is_right": true,
+   "left_its_processors": [],
+   "same_answer": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "self": true
+   },
+   "found": {
+    "A old": 75,
+    "A new": 75,
+    "B old": 75,
+    "B new": 75,
+    "C old": 75,
+    "C new": 75,
+    "D old": 75,
+    "D new": 75,
+    "self old": 75,
+    "self new": 75
+   },
+   "threads": {
+    "A old": 1,
+    "A new": 1,
+    "B old": 1,
+    "B new": 1,
+    "C old": 1,
+    "C new": 1,
+    "D old": 1,
+    "D new": 1,
+    "self old": 1,
+    "self new": 1
+   }
+  }
+ },
+ "headline": {
+  "pairs": 21,
+  "ahead_as_typed": 11,
+  "still_ahead": 7,
+  "behind_as_typed": 9,
+  "behind_same_work": 12,
+  "kept_its_lead": 2,
+  "measuring_wrong_in": []
+ },
+ "sure": 1.02,
+ "beside": {
+  "pixz-larger": {
+   "old": "xz -6 -c larger-file",
+   "new": "pixz -6 < larger-file",
+   "for": "xz",
+   "cpus": 8,
+   "old_ms": 17599.56,
+   "new_ms": 3930.98,
+   "times": 4.477141583742074,
+   "range": [
+    4.466382498116671,
+    4.4871604043503055
+   ],
+   "runs": 30,
+   "ended_with_an_error": [
+    0,
+    0
+   ],
+   "same_answer": true
+  },
+  "sd-in-place": {
+   "old": "sed -i 's/TODO/DONE/g' edited",
+   "new": "sd TODO DONE edited",
+   "for": "sed",
+   "cpus": 8,
+   "old_ms": 62.62,
+   "new_ms": 52.52,
+   "times": 1.1922505712109674,
+   "range": [
+    1.1843911861903091,
+    1.1993146226595706
+   ],
+   "runs": 30,
+   "ended_with_an_error": [
+    0,
+    0
+   ],
+   "same_answer": true
+  },
+  "rg-told": {
+   "old": "grep -rnI --exclude-dir=node_modules --exclude-dir='.?*' React .",
+   "new": "rg -n React .",
+   "for": "grep",
+   "cpus": 8,
+   "old_ms": 1.61,
+   "new_ms": 3.06,
+   "times": 0.5262555210207754,
+   "range": [
+    0.4104075877980005,
+    0.5516254000336871
+   ],
+   "runs": 30,
+   "ended_with_an_error": [
+    0,
+    0
+   ],
+   "same_answer": true
+  },
+  "uutils-sort-main": {
+   "old": "sort one-file",
+   "new": "/opt/uutils/ld.so --library-path /opt/uutils /opt/uutils/coreutils sort one-file",
+   "for": "sort",
+   "cpus": 8,
+   "old_ms": 94.6,
+   "new_ms": 73.96,
+   "times": 1.279104669321201,
+   "range": [
+    1.258698288640345,
+    1.2863887343815712
+   ],
+   "runs": 30,
+   "ended_with_an_error": [
+    0,
+    0
+   ],
+   "same_answer": true
+  },
+  "uutils-wc-main": {
+   "old": "wc one-file",
+   "new": "/opt/uutils/ld.so --library-path /opt/uutils /opt/uutils/coreutils wc one-file",
+   "for": "wc",
+   "cpus": 8,
+   "old_ms": 58.75,
+   "new_ms": 42.73,
+   "times": 1.3748946826436996,
+   "range": [
+    1.3634648969612295,
+    1.3912740829882373
+   ],
+   "runs": 30,
+   "ended_with_an_error": [
+    0,
+    0
+   ],
+   "same_answer": true
+  },
+  "uutils-sha256sum-main": {
+   "old": "sha256sum one-file",
+   "new": "/opt/uutils/ld.so --library-path /opt/uutils /opt/uutils/coreutils sha256sum one-file",
+   "for": "sha256sum",
+   "cpus": 8,
+   "old_ms": 14.81,
+   "new_ms": 15.68,
+   "times": 0.9445879164673998,
+   "range": [
+    0.9359460061761805,
+    0.9526440917560882
+   ],
+   "runs": 30,
+   "ended_with_an_error": [
+    0,
+    0
+   ],
+   "same_answer": true
+  },
+  "uutils-ls-main": {
+   "old": "ls -R",
+   "new": "/opt/uutils/ld.so --library-path /opt/uutils /opt/uutils/coreutils ls -R",
+   "for": "ls",
+   "cpus": 8,
+   "old_ms": 54.62,
+   "new_ms": 77.36,
+   "times": 0.7060142843292505,
+   "range": [
+    0.7020186998073118,
+    0.7101174613852163
+   ],
+   "runs": 30,
+   "ended_with_an_error": [
+    0,
+    0
+   ],
+   "same_answer": true
+  },
+  "uutils-du-main": {
+   "old": "du -a .",
+   "new": "/opt/uutils/ld.so --library-path /opt/uutils /opt/uutils/coreutils du -a .",
+   "for": "du",
+   "cpus": 8,
+   "old_ms": 144.35,
+   "new_ms": 134.55,
+   "times": 1.072819430406088,
+   "range": [
+    1.0686110411636622,
+    1.0759711662922353
+   ],
+   "runs": 30,
+   "ended_with_an_error": [
+    0,
+    0
+   ],
+   "same_answer": true
+  },
+  "uutils-sort-plain-c": {
+   "old": "env LC_ALL=C sort one-file",
+   "new": "env LC_ALL=C coreutils sort one-file",
+   "for": "sort",
+   "cpus": 8,
+   "old_ms": 79.38,
+   "new_ms": 90.08,
+   "times": 0.8812115291753851,
+   "range": [
+    0.8724413972940275,
+    0.8902258154446612
+   ],
+   "runs": 30,
+   "ended_with_an_error": [
+    0,
+    0
+   ],
+   "same_answer": true
+  },
+  "rg-plain-c": {
+   "old": "env LC_ALL=C grep -rnI TODO .",
+   "new": "env LC_ALL=C rg -n TODO .",
+   "for": "grep",
+   "cpus": 8,
+   "old_ms": 824.17,
+   "new_ms": 76.7,
+   "times": 10.745907570749644,
+   "range": [
+    10.69797648522873,
+    10.820132987094741
+   ],
+   "runs": 30,
+   "ended_with_an_error": [
+    0,
+    0
+   ],
+   "same_answer": false
+  },
+  "pixz-larger-newest": {
+   "old": "/opt/newest/xz -6 -c larger-file",
+   "new": "pixz -6 < larger-file",
+   "for": "xz",
+   "cpus": 8,
+   "old_ms": 5223.06,
+   "new_ms": 3940.46,
+   "times": 1.32549292741831,
+   "range": [
+    1.3215029590716654,
+    1.3299547403949088
+   ],
+   "runs": 30,
+   "ended_with_an_error": [
+    0,
+    0
+   ],
+   "same_answer": true
+  }
+ },
+ "newest": {
+  "ack": {
+   "old": "/opt/newest/grep -rnI TODO .",
+   "new": "ack TODO .",
+   "for": "grep",
+   "cpus": 8,
+   "ways": {
+    "A": {
+     "old_ms": 828.23,
+     "new_ms": 2575.5,
+     "times": 0.32157937426543415,
+     "range": [
+      0.3207077888194661,
+      0.32268012804229795
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 826.89,
+     "new_ms": 2258.41,
+     "times": 0.3661380269672444,
+     "range": [
+      0.36480846287625773,
+      0.36690217813002274
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 826.61,
+     "new_ms": 826.8,
+     "times": 0.999773221375246,
+     "range": [
+      0.9976746713684477,
+      1.0017682716355907
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "same_answer": {
+    "A": false,
+    "D": true,
+    "self": true
+   }
+  },
+  "ag": {
+   "old": "/opt/newest/grep -rnI TODO .",
+   "new": "ag -s TODO .",
+   "for": "grep",
+   "cpus": 8,
+   "ways": {
+    "A": {
+     "old_ms": 830.83,
+     "new_ms": 342.69,
+     "times": 2.42441671299113,
+     "range": [
+      2.419277827948845,
+      2.4291260745613714
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 828.69,
+     "new_ms": 846.45,
+     "times": 0.9790165177804044,
+     "range": [
+      0.9774584190444493,
+      0.980306260330151
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 828.34,
+     "new_ms": 828.48,
+     "times": 0.9998273944344963,
+     "range": [
+      0.9991519825647134,
+      1.001414987274773
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "same_answer": {
+    "A": false,
+    "D": true,
+    "self": true
+   }
+  },
+  "fd": {
+   "old": "/opt/newest/find . -name '*.h'",
+   "new": "fd -g '*.h' .",
+   "for": "find",
+   "cpus": 8,
+   "ways": {
+    "A": {
+     "old_ms": 63.03,
+     "new_ms": 19.1,
+     "times": 3.3001623206618507,
+     "range": [
+      3.175268708172785,
+      3.376978874358024
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 63.16,
+     "new_ms": 51.67,
+     "times": 1.2223684592530943,
+     "range": [
+      1.2061974393465784,
+      1.2300378194969714
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 62.58,
+     "new_ms": 63.17,
+     "times": 0.99066078876762,
+     "range": [
+      0.9774167368979619,
+      1.0085070386567496
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "same_answer": {
+    "A": true,
+    "D": true,
+    "self": true
+   }
+  },
+  "eza": {
+   "old": "/opt/newest/ls -R",
+   "new": "eza -R .",
+   "for": "ls",
+   "cpus": 8,
+   "ways": {
+    "A": {
+     "old_ms": 54.61,
+     "new_ms": 225.97,
+     "times": 0.24166382709438738,
+     "range": [
+      0.2396823433800926,
+      0.24488567191269892
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 55.15,
+     "new_ms": 225.66,
+     "times": 0.24437103113935382,
+     "range": [
+      0.2387465573276893,
+      0.2460505783458266
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 55.01,
+     "new_ms": 55.23,
+     "times": 0.9959173327781147,
+     "range": [
+      0.9826610941975464,
+      1.0141011225599528
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "same_answer": {
+    "A": true,
+    "D": true,
+    "self": true
+   }
+  },
+  "lsd": {
+   "old": "/opt/newest/ls -R",
+   "new": "lsd -R",
+   "for": "ls",
+   "cpus": 8,
+   "ways": {
+    "A": {
+     "old_ms": 55.42,
+     "new_ms": 433.65,
+     "times": 0.12779921088253401,
+     "range": [
+      0.12675131525347838,
+      0.1295056108259191
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 55.48,
+     "new_ms": 433.63,
+     "times": 0.12794202430643636,
+     "range": [
+      0.12646098439653072,
+      0.13076467279378218
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 56.27,
+     "new_ms": 55.24,
+     "times": 1.0186262885898143,
+     "range": [
+      0.9782485775877301,
+      1.0300459173487722
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "same_answer": {
+    "A": true,
+    "D": true,
+    "self": true
+   }
+  },
+  "uutils-ls": {
+   "old": "/opt/newest/ls -R",
+   "new": "coreutils ls -R",
+   "for": "ls",
+   "cpus": 8,
+   "ways": {
+    "A": {
+     "old_ms": 53.04,
+     "new_ms": 109.18,
+     "times": 0.4858400271109442,
+     "range": [
+      0.4817056521343406,
+      0.4910037705458139
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 53.06,
+     "new_ms": 108.91,
+     "times": 0.48721645035557043,
+     "range": [
+      0.4837108766285696,
+      0.49262321289910016
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 52.96,
+     "new_ms": 53.03,
+     "times": 0.9986610720852389,
+     "range": [
+      0.9904565094871313,
+      1.0087469661638033
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "same_answer": {
+    "A": true,
+    "D": true,
+    "self": true
+   }
+  },
+  "pigz": {
+   "old": "/opt/newest/gzip -6 -c one-file",
+   "new": "pigz -6 -c one-file",
+   "for": "gzip",
+   "cpus": 8,
+   "ways": {
+    "A": {
+     "old_ms": 397.92,
+     "new_ms": 56.38,
+     "times": 7.0575533188489326,
+     "range": [
+      6.982763169466185,
+      7.149977524049268
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 399.24,
+     "new_ms": 391.56,
+     "times": 1.0196140526514725,
+     "range": [
+      1.0186307330488673,
+      1.0217261627246033
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 399.51,
+     "new_ms": 399.64,
+     "times": 0.9996621972442802,
+     "range": [
+      0.9974259121509698,
+      1.0012049490589623
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "same_answer": {
+    "A": true,
+    "D": true,
+    "self": true
+   }
+  },
+  "pixz": {
+   "old": "/opt/newest/xz -6 -c one-file",
+   "new": "pixz -6 < one-file",
+   "for": "xz",
+   "cpus": 8,
+   "ways": {
+    "A": {
+     "old_ms": 4151.21,
+     "new_ms": 3060.14,
+     "times": 1.3565440399040631,
+     "range": [
+      1.3518345418291395,
+      1.3604111766455649
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 4527.93,
+     "new_ms": 4924.69,
+     "times": 0.9194353186566705,
+     "range": [
+      0.9159221212926875,
+      0.9250766769589194
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 4524.67,
+     "new_ms": 4527.32,
+     "times": 0.9994127878397053,
+     "range": [
+      0.9960748531141003,
+      1.0039140084909588
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "same_answer": {
+    "A": true,
+    "D": true,
+    "self": true
+   }
+  },
+  "rg": {
+   "old": "/opt/newest/grep -rnI TODO .",
+   "new": "rg -n TODO .",
+   "for": "grep",
+   "cpus": 8,
+   "ways": {
+    "A": {
+     "old_ms": 837.83,
+     "new_ms": 78.31,
+     "times": 10.698261496913085,
+     "range": [
+      10.6314643405833,
+      10.752314651438835
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 839.51,
+     "new_ms": 412.85,
+     "times": 2.033466271525753,
+     "range": [
+      2.027872328316605,
+      2.0388195028949685
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 837.84,
+     "new_ms": 838.58,
+     "times": 0.9991086153666362,
+     "range": [
+      0.9957240565813381,
+      1.0024896780358383
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "same_answer": {
+    "A": false,
+    "D": true,
+    "self": true
+   }
+  },
+  "dust": {
+   "old": "/opt/newest/du -s .",
+   "new": "dust -d0 -o kib .",
+   "for": "du",
+   "cpus": 8,
+   "ways": {
+    "A": {
+     "old_ms": 100.96,
+     "new_ms": 25.48,
+     "times": 3.963062550293419,
+     "range": [
+      3.9499715747583855,
+      4.007317265591102
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 101.07,
+     "new_ms": 127.43,
+     "times": 0.7931217138821315,
+     "range": [
+      0.7911378504306357,
+      0.7960096806563959
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 100.64,
+     "new_ms": 100.59,
+     "times": 1.0004821624738416,
+     "range": [
+      0.9953476401647133,
+      1.0061531880179473
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "same_answer": {
+    "A": true,
+    "D": true,
+    "self": true
+   }
+  },
+  "uutils-du": {
+   "old": "/opt/newest/du -a .",
+   "new": "coreutils du -a .",
+   "for": "du",
+   "cpus": 8,
+   "ways": {
+    "A": {
+     "old_ms": 141.73,
+     "new_ms": 154.64,
+     "times": 0.9165378720762548,
+     "range": [
+      0.9128858618038009,
+      0.9188728081840769
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 141.68,
+     "new_ms": 241.58,
+     "times": 0.5864535450475715,
+     "range": [
+      0.584101484622886,
+      0.5916037539103233
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 141.89,
+     "new_ms": 141.76,
+     "times": 1.0009276143381667,
+     "range": [
+      0.9982114943176217,
+      1.003646540027137
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "same_answer": {
+    "A": true,
+    "D": true,
+    "self": true
+   }
+  },
+  "sd": {
+   "old": "/opt/newest/sed 's/TODO/DONE/g' < one-file",
+   "new": "sd TODO DONE < one-file",
+   "for": "sed",
+   "cpus": 8,
+   "ways": {
+    "A": {
+     "old_ms": 62.17,
+     "new_ms": 411.41,
+     "times": 0.1511258357022451,
+     "range": [
+      0.15012548620618404,
+      0.15240588668931282
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 62.38,
+     "new_ms": 411.88,
+     "times": 0.15145066524230358,
+     "range": [
+      0.1504565538265626,
+      0.15235017991953953
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 62.24,
+     "new_ms": 62.32,
+     "times": 0.9988365935459025,
+     "range": [
+      0.9975455989219887,
+      1.0017203678693163
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "same_answer": {
+    "A": true,
+    "D": true,
+    "self": true
+   }
+  },
+  "bat": {
+   "old": "/opt/newest/cat one-file",
+   "new": "bat one-file",
+   "for": "cat",
+   "cpus": 8,
+   "ways": {
+    "A": {
+     "old_ms": 5.54,
+     "new_ms": 386.12,
+     "times": 0.014340082953378545,
+     "range": [
+      0.014175606412393928,
+      0.014738662220630264
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 5.52,
+     "new_ms": 380.48,
+     "times": 0.014505476020889566,
+     "range": [
+      0.014040362421955936,
+      0.014727432012564884
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 5.54,
+     "new_ms": 5.56,
+     "times": 0.9967611336032387,
+     "range": [
+      0.9654431512981201,
+      1.017402454662026
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "same_answer": {
+    "A": true,
+    "D": true,
+    "self": true
+   }
+  },
+  "choose": {
+   "old": "/opt/newest/cut -d: -f2 table",
+   "new": "choose -f : 1 -i table",
+   "for": "cut",
+   "cpus": 8,
+   "ways": {
+    "A": {
+     "old_ms": 13.0,
+     "new_ms": 35.72,
+     "times": 0.3639137737961926,
+     "range": [
+      0.3590405492144113,
+      0.3673555343404279
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 12.77,
+     "new_ms": 35.22,
+     "times": 0.3625961784162857,
+     "range": [
+      0.358712516573105,
+      0.3651767788235629
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 12.74,
+     "new_ms": 12.8,
+     "times": 0.9957024535083607,
+     "range": [
+      0.9920467836257311,
+      1.0031320961553518
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "same_answer": {
+    "A": true,
+    "D": true,
+    "self": true
+   }
+  },
+  "gojq": {
+   "old": "/opt/newest/jq -c '.[] | .name' records.json",
+   "new": "gojq -c '.[] | .name' records.json",
+   "for": "jq",
+   "cpus": 8,
+   "ways": {
+    "A": {
+     "old_ms": 445.26,
+     "new_ms": 562.82,
+     "times": 0.791112650969,
+     "range": [
+      0.789683349089316,
+      0.7943180324257487
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 452.12,
+     "new_ms": 662.73,
+     "times": 0.6822183543563661,
+     "range": [
+      0.6799296289981638,
+      0.6858048762820009
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 451.93,
+     "new_ms": 452.55,
+     "times": 0.9986366132323645,
+     "range": [
+      0.9935166729872031,
+      1.002839100301959
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "same_answer": {
+    "A": true,
+    "D": true,
+    "self": true
+   }
+  },
+  "ugrep": {
+   "old": "/opt/newest/grep -rnI TODO .",
+   "new": "ugrep -rnI TODO .",
+   "for": "grep",
+   "cpus": 8,
+   "ways": {
+    "A": {
+     "old_ms": 825.05,
+     "new_ms": 91.54,
+     "times": 9.013284245714846,
+     "range": [
+      8.953140773063271,
+      9.059440732220216
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 826.19,
+     "new_ms": 552.27,
+     "times": 1.4959730061038652,
+     "range": [
+      1.4820030667419903,
+      1.522706757498609
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 824.9,
+     "new_ms": 826.05,
+     "times": 0.9986102494105968,
+     "range": [
+      0.9957139803463838,
+      1.0011332715185233
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "same_answer": {
+    "A": false,
+    "D": true,
+    "self": true
+   }
+  },
+  "uutils-sort": {
+   "old": "/opt/newest/sort one-file",
+   "new": "coreutils sort one-file",
+   "for": "sort",
+   "cpus": 8,
+   "ways": {
+    "A": {
+     "old_ms": 92.8,
+     "new_ms": 91.49,
+     "times": 1.01430710546162,
+     "range": [
+      1.0026417273083794,
+      1.021805399170626
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 269.5,
+     "new_ms": 213.91,
+     "times": 1.2598851832113172,
+     "range": [
+      1.2533440717137054,
+      1.2660997152734457
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 268.55,
+     "new_ms": 268.53,
+     "times": 1.0000763428426724,
+     "range": [
+      0.9974223740900313,
+      1.0059297495120973
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "same_answer": {
+    "A": true,
+    "D": true,
+    "self": true
+   }
+  },
+  "uutils-wc": {
+   "old": "/opt/newest/wc one-file",
+   "new": "coreutils wc one-file",
+   "for": "wc",
+   "cpus": 8,
+   "ways": {
+    "A": {
+     "old_ms": 52.1,
+     "new_ms": 45.49,
+     "times": 1.1452860879695774,
+     "range": [
+      1.1328106231026274,
+      1.1530653943430191
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 51.75,
+     "new_ms": 45.07,
+     "times": 1.1482216946595372,
+     "range": [
+      1.1433630669116184,
+      1.1603821911401144
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 51.76,
+     "new_ms": 51.76,
+     "times": 0.9999517024873219,
+     "range": [
+      0.9959273062588849,
+      1.0053652217624995
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "same_answer": {
+    "A": true,
+    "D": true,
+    "self": true
+   }
+  },
+  "uutils-sha256sum": {
+   "old": "/opt/newest/sha256sum one-file",
+   "new": "coreutils sha256sum one-file",
+   "for": "sha256sum",
+   "cpus": 8,
+   "ways": {
+    "A": {
+     "old_ms": 14.57,
+     "new_ms": 14.7,
+     "times": 0.9906491210173757,
+     "range": [
+      0.9788448393711551,
+      0.9993489583333333
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "D": {
+     "old_ms": 14.39,
+     "new_ms": 14.46,
+     "times": 0.9953317887893772,
+     "range": [
+      0.9848563070039581,
+      0.999341512441949
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    },
+    "self": {
+     "old_ms": 14.33,
+     "new_ms": 14.37,
+     "times": 0.9971124408572224,
+     "range": [
+      0.9897405782583164,
+      1.0067088162978575
+     ],
+     "runs": 30,
+     "ended_with_an_error": [
+      0,
+      0
+     ]
+    }
+   },
+   "same_answer": {
+    "A": true,
+    "D": true,
+    "self": true
+   }
+  }
+ },
+ "headline_newest": {
+  "pairs": 21,
+  "measured_anew": 19,
+  "ahead_as_typed": 10,
+  "behind_as_typed": 9,
+  "still_ahead": 6,
+  "behind_same_work": 13,
+  "kept_its_lead": 1,
+  "measuring_wrong_in": []
+ },
+ "headline_other_ways": {
+  "changed": [
+   "sd",
+   "uutils-du",
+   "uutils-ls",
+   "uutils-sha256sum",
+   "uutils-sort",
+   "uutils-wc"
+  ],
+  "ahead_as_typed": 13,
+  "behind_as_typed": 8
+ }
+}

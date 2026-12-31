@@ -1,0 +1,1335 @@
+[
+ {
+  "name": "cyntler/hamburger-react",
+  "stars": 1035,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "70e43e5187fd30562561ddbf527f1c0e5cea901d",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "SMNETSTUDIO/WeChat-AI",
+  "stars": 2041,
+  "language": "TypeScript",
+  "why": "asks for no package",
+  "commit": "858cf60042c6f6de6d7c9684866e3825b3ccfa7c"
+ },
+ {
+  "name": "shahen94/react-native-video-processing",
+  "stars": 1293,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "032c9fd63ecc10977b1c26ddfae7eab1b4e79861",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "openai/mcp-extensions",
+  "stars": 1253,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "8ffe0f651cf6118f666f6c3e76904b1d98a86ae9",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "pinterest/querybook",
+  "stars": 2309,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "15c242016d3659ff20516c2bb68e805ac6ec3cbe",
+  "lockfile_of": [
+   "Yarn"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "davidmerfield/Typeset",
+  "stars": 2678,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "d374be9fa2fecec7ab129301412d17898cf435ec",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "wangziqi06/724-office",
+  "stars": 1020,
+  "language": "JavaScript",
+  "why": "no package.json in the top folder",
+  "commit": "3a28d954bb22f1f933ba3e5da01cfb809a05f940"
+ },
+ {
+  "name": "openseadragon/openseadragon",
+  "stars": 3556,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "07f5034a6d6846bf6d1847e9850c9410aafee98d",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "yuaotian/antigravity-proxy",
+  "stars": 6986,
+  "language": "JavaScript",
+  "why": "no package.json in the top folder",
+  "commit": "693235b1248bbbb9367daffe7775d35a19d05696"
+ },
+ {
+  "name": "colbyfayock/next-wordpress-starter",
+  "stars": 1276,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "e8926cfafea0b72864f26a5ce6ec260745c316b8",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "josdejong/jsoneditor",
+  "stars": 12267,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "85dfeee8129f2a47ca67d8475327f9e3716797d5",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "dotansimha/graphql-code-generator",
+  "stars": 11272,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "9c88b5fea6a5582aadabf87dbc059a709cbf80a3",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "souvikinator/notion-to-md",
+  "stars": 1742,
+  "language": "TypeScript",
+  "why": "no lockfile in the top folder",
+  "commit": "a0a2d248156513f1a7ce259c4769f89c36036741"
+ },
+ {
+  "name": "megahertz/electron-log",
+  "stars": 1480,
+  "language": "JavaScript",
+  "why": "no lockfile in the top folder",
+  "commit": "7bedade9f7e255e8f8f8d7fdf87cbb52e9e074d0"
+ },
+ {
+  "name": "47ng/nuqs",
+  "stars": 10937,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "c7a2eb3fef4d721994aedd420606dcecfb2f6273",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "Natively-AI-assistant/natively-cluely-ai-assistant",
+  "stars": 3617,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "075620291cc668d303bb3c5d1bd405e93cc75468",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "microsoft/monaco-editor",
+  "stars": 47100,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "0418f2436ebd5e7af507e42d78d060091d3d8b80",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "gpbl/react-day-picker",
+  "stars": 6996,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "02f601e4aa13f76000761d24f6c677ed0577470f",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "JSONPath-Plus/JSONPath",
+  "stars": 1159,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "fcc0fd758707ae988428d9803e727d1ae55b1c8b",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "Chuloo/mural",
+  "stars": 1849,
+  "language": "TypeScript",
+  "why": "no package.json in the top folder",
+  "commit": "607c3bbc28f22cfbc3b109fff28cb4d2f62ace9a"
+ },
+ {
+  "name": "omni-media/omniclip",
+  "stars": 1477,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "cbe581a4a788d9982ffd4a10025c678f9e8707d6",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "WiseLibs/better-sqlite3",
+  "stars": 7576,
+  "language": "JavaScript",
+  "why": "no lockfile in the top folder",
+  "commit": "e6f92bfec30f843d9b48f6e68dba9ab170361e7f"
+ },
+ {
+  "name": "alan345/AI-Fullstack-SaaS-Boilerplate",
+  "stars": 1436,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "1cd3b3ac226592595ac0e626a676ac81efcb8919",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "graphile/worker",
+  "stars": 2474,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "14b31469629e40d0071f1fa125a887cdb000af8c",
+  "lockfile_of": [
+   "Yarn"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "mihomo-party-org/clash-party",
+  "stars": 27764,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "7926ddd8bc26e4a13f8657d607f83909bbf142f0",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "puemos/hls-downloader",
+  "stars": 2794,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "1f05a855b22cc840dd558dbf1ea64a9c51bd3fa2",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "knownsec/KCon",
+  "stars": 4656,
+  "language": "JavaScript",
+  "why": "no package.json in the top folder",
+  "commit": "fe5e98749b16472a56a7dc51c51e9890e98d7754"
+ },
+ {
+  "name": "google-gemma/gemma-translator",
+  "stars": 1704,
+  "language": "JavaScript",
+  "why": "no package.json in the top folder",
+  "commit": "b6d892a1bb2a96725e9e4e97e98577a5f2287ef8"
+ },
+ {
+  "name": "drl990114/MarkFlowy",
+  "stars": 2494,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "0b2932ec6c16dcc2a4ab4b8ca940ae8f6ed00d9c",
+  "lockfile_of": [
+   "Yarn"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "mcollina/autocannon",
+  "stars": 8562,
+  "language": "JavaScript",
+  "why": "no lockfile in the top folder",
+  "commit": "aa55bd5cf026fe7b46b13c44e08b53453c1726a7"
+ },
+ {
+  "name": "raycast/extensions",
+  "stars": 7918,
+  "language": "TypeScript",
+  "why": "could not be downloaded in 4 minutes"
+ },
+ {
+  "name": "remirror/remirror",
+  "stars": 3031,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "61d27d389e90333adab7a42a3b6d282342793655",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "yetone/cumora",
+  "stars": 4429,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "27f3d1250ea2965754954c0cbbe9a7598121c0ad",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "tt-a1i/archify",
+  "stars": 115029,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "4bf3d33a43a7f95e8c0af6c6194eafda4fcc8c87",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "legeling/awesome-codex-pet",
+  "stars": 1379,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "c7f8585c3037bb418fa2009c56119e24b8157043",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "CarrotRub/Fit-Launcher",
+  "stars": 1476,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "e9378c8075247cebd2ab861c180867158d06f7d7",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "mantou132/Spotify-Lyrics",
+  "stars": 1063,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "c2f3c80a26f60cd3fdd42e593c21d35d2f5da838",
+  "lockfile_of": [
+   "Yarn"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "stimulus-components/stimulus-components",
+  "stars": 1461,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "56a6800d362d9b5b89e61515cbf8234c1334ca1d",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "hoovercj/vscode-power-mode",
+  "stars": 1241,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "32f69fb898f86adf4bf67fe7da62da3e96891aa1",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "browserless/browserless",
+  "stars": 14076,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "7f676c00b66c3d9da6bcd8a4e0e7fb75dfdd330b",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "nucliweb/webperf-snippets",
+  "stars": 1463,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "782f8fc378ee9b1a368349030a99aba1b51bdac1",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "gibbok/typescript-book",
+  "stars": 10373,
+  "language": "TypeScript",
+  "why": "no package.json in the top folder",
+  "commit": "4007a2b52a52d7e832bee7d7d91d97f4d91e6398"
+ },
+ {
+  "name": "cloudflare/kumo",
+  "stars": 4430,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "e300bc4ed6b9be3e0012326c1c3496310c7b9b45",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "injaneity/pi-computer-use",
+  "stars": 2198,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "67e9e2f77643f84605b738a3198048a88e92190e",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "archiverjs/node-archiver",
+  "stars": 2984,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "52d1d349dfa2bf17956ecab56f477736688a9c5e",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "LouisBarranqueiro/reapop",
+  "stars": 1561,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "bdcdfb5912fe5a40c1631041ac386c1d42f91508",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "mockoon/mockoon",
+  "stars": 8526,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "08717029aa0c5588304e5a61e276d1e96c29f270",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "parallax/jsPDF",
+  "stars": 31313,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "20d32998267745aa5336e299baa65d4f45916fb5",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "LiteLoaderCC/LiteloaderCC",
+  "stars": 2496,
+  "language": "JavaScript",
+  "why": "no package.json in the top folder",
+  "commit": "e061939d32bc430bb42e2f58f275c8cb26212811"
+ },
+ {
+  "name": "mbrevda/react-image",
+  "stars": 1230,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "c3cde6272ff617351ac77850da8218412e4f6ea5",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "software-mansion/TypeGPU",
+  "stars": 3408,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "64d3f97ae1f149eca7a039a1a3e68e0422d023a8",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "OpenNebula/one",
+  "stars": 1787,
+  "language": "JavaScript",
+  "why": "no package.json in the top folder",
+  "commit": "3a41b5eeff46b435b1aafa9c46e51d6754ea11cc"
+ },
+ {
+  "name": "MagicMirrorOrg/MagicMirror",
+  "stars": 24338,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "f138f5b690ceab6450f55c852ac81d268363f563",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "nthnclrk/CleanFrame",
+  "stars": 1328,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "8ebf35680027446aa69bbe2e4e19098b8f157105",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "leon-ai/leon",
+  "stars": 17803,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "1f31bb224857bdc63b2836fb3579a3c7f9fb0b47",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "quarto-dev/quarto-cli",
+  "stars": 6315,
+  "language": "JavaScript",
+  "why": "no package.json in the top folder",
+  "commit": "aef946894558c82f83992fd814426b7b83e94b8b"
+ },
+ {
+  "name": "auth0/angular2-jwt",
+  "stars": 2618,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "64c09ef2845a4bf223114145200b508a35ebbbd6",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "sindresorhus/pretty-ms",
+  "stars": 1219,
+  "language": "JavaScript",
+  "why": "no lockfile in the top folder",
+  "commit": "a0410bb189906b25000fc118ce06ba84c07971c6"
+ },
+ {
+  "name": "excalidraw/excalidraw-libraries",
+  "stars": 1285,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "297a349eaff859e678f78d4dbc8e68df5fce42e5",
+  "lockfile_of": [
+   "Yarn"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "pubkey/rxdb",
+  "stars": 23473,
+  "language": "TypeScript",
+  "why": "no lockfile in the top folder",
+  "commit": "6f329d88dcdc7c6d1217d4faaa15a1479f140705"
+ },
+ {
+  "name": "nasa/openmct",
+  "stars": 13261,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "1deac4633fa14ed0fbe69ec3962aecea847da36c",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "KartikTalwar/gmail.js",
+  "stars": 3843,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "95f05fc4e8a75b8acca826732dd5adf5f1bc0e2d",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "Mentra-Community/MentraOS",
+  "stars": 2517,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "892ac3c45e36407e33641a15211e0fd7e0993166",
+  "lockfile_of": [
+   "Bun",
+   "npm",
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "omdsh-dev/dsh-mnemon",
+  "stars": 1372,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "e24f0e5bcbc2b4975019cd3185afda9f8e32e8b2",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "margelo/react-native-vision-camera",
+  "stars": 9698,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "d54fc486c3a9dd6837f1b1429a381499ad400d89",
+  "lockfile_of": [
+   "Bun"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "WordPress/gutenberg",
+  "stars": 11809,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "6eac5f6eca971010620bfb1c40077b9d9e8739d3",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "karanb192/awesome-claude-code-mods",
+  "stars": 1179,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "0daa5411398ff43856b068fa578764fa3daddee6",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "cloudflare/mcp",
+  "stars": 1327,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "616f5db42c1cb2eecf39d5d3abcbd20541346ca6",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "lakshaybhushan/vecto3d",
+  "stars": 1500,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "d8078ffb7df9e03c32bad0c58f6dad743b0bafd7",
+  "lockfile_of": [
+   "Bun"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "spite/ccapture.js",
+  "stars": 3785,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "f4e25a7fca6216740f57c58907d8eda8c882a0ba",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "brianpetro/obsidian-smart-connections",
+  "stars": 5639,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "fdc23706b5b9b190d451cefd1899e786291f840f",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "remorses/playwriter",
+  "stars": 4223,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "977b20ecc1b86d8ac22226d1b3c52baf8e40d116",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "u14app/neo-chat",
+  "stars": 1892,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "08a269bb61a6058925c30828735515b853223f28",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "NarHakobyan/awesome-nest-boilerplate",
+  "stars": 2823,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "8686be8d34aadc46c3d953233b7be7faddbead92",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "ng-alain/ng-alain",
+  "stars": 4530,
+  "language": "TypeScript",
+  "why": "no lockfile in the top folder",
+  "commit": "9f84a4ea8bd0291683d4be3c66697f0346bc0dca"
+ },
+ {
+  "name": "is-a-dev/register",
+  "stars": 12263,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "e768bf5fcfcdf63356ab01f88a902255ed687a4a",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "expo/eas-cli",
+  "stars": 1412,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "0a4d1fd769c6b7ec9cbbc5b5f0823efc97f43e99",
+  "lockfile_of": [
+   "Yarn"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "heyman/heynote",
+  "stars": 5409,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "578a4bcbc1f179539aa4efd5872cae2c7208d816",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "laravel/go",
+  "stars": 2659,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "a02091c1b7b35b71f1a888fc0e03556b067fd8ce",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "geotiffjs/geotiff.js",
+  "stars": 1066,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "ff1a19cf22946b75d8936ce81d9c9a5f22dc8d23",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "vercel-labs/skills",
+  "stars": 45538,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "cf40f6eb937e8ec9212250622e95d59b276f6802",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "21st-dev/magic-mcp",
+  "stars": 7305,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "d88f4c188518eecc006bec65bcc1d511bdff01b9",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "ubuntu/Tiling-Assistant",
+  "stars": 1316,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "62b43228a8780bd435ec7a94892434e4950dcd41",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "openclaw/clawsweeper",
+  "stars": 2022,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "c56c1964d8329380448b0998af5ffa65c1fa1ee4",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "thelounge/thelounge",
+  "stars": 6392,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "70db8bcb6faf98e9c2a09018e26c28ae3eaa0b09",
+  "lockfile_of": [
+   "Yarn"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "louislam/dockge",
+  "stars": 25065,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "0329dabb5003f206d4fd9f7403a6af26d7138497",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "codepawl/crucible",
+  "stars": 1250,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "a0ee88508b8066e1378a277de7c5a900168646bb",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "msojocs/fiddler-everywhere-enhance",
+  "stars": 2505,
+  "language": "JavaScript",
+  "why": "no package.json in the top folder",
+  "commit": "fde77897f0c24485c38c98d0789dcba59f79d604"
+ },
+ {
+  "name": "mcasimir/mobile-angular-ui",
+  "stars": 2833,
+  "language": "JavaScript",
+  "why": "no lockfile in the top folder",
+  "commit": "1c6c4773a15201b4660ebc4219b2b96568d2daa5"
+ },
+ {
+  "name": "TGrpg/awesome-telegram",
+  "stars": 2597,
+  "language": "JavaScript",
+  "why": "no package.json in the top folder",
+  "commit": "be27c118239f62e76747af51173e60d13c022c9b"
+ },
+ {
+  "name": "Read-Aloud/read-aloud",
+  "stars": 1815,
+  "language": "JavaScript",
+  "why": "asks for no package",
+  "commit": "181bba963b2e5695a8c70d562934b56e75f18434"
+ },
+ {
+  "name": "fastify/fastify-vite",
+  "stars": 1128,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "2898fb0ed233f8cfc93f85a108918bf0c320fb9a",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "loks666/get_jobs",
+  "stars": 10376,
+  "language": "JavaScript",
+  "why": "no package.json in the top folder",
+  "commit": "624d34e3a706f0566f3d106db27488f18cd1d64c"
+ },
+ {
+  "name": "Budibase/budibase",
+  "stars": 28502,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "dc31f566daf81057a0afd24c6a51e687d63b937e",
+  "lockfile_of": [
+   "Yarn"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "dwgx/WindsurfAPI",
+  "stars": 3161,
+  "language": "JavaScript",
+  "why": "asks for no package",
+  "commit": "f261a2dad2f1e5a274bdec7e486fbb520362e507"
+ },
+ {
+  "name": "SonarSource/SonarJS",
+  "stars": 1316,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "c9284e1bdbcc1a76727217e6a3d6b03e9192998d",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "conwnet/github1s",
+  "stars": 23321,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "42f0a326bae75ba31d67bce9b9a3f2e9bddf375e",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "apptension/saas-boilerplate",
+  "stars": 3038,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "a0151a03c2e4b5c71550fc81ddfd0ff6968f1fa2",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "unjs/defu",
+  "stars": 1451,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "82632b66f5914e9946edce300e10633a3d5c0cb7",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "ChromeDevTools/devtools-protocol",
+  "stars": 1619,
+  "language": "JavaScript",
+  "why": "asks for no package",
+  "commit": "d9f7068cd1e7989d0fee0811fcc89561d01269eb"
+ },
+ {
+  "name": "connorgallopo/Tracearr",
+  "stars": 2811,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "8293a70062b2a077326aa9298a70f445de725c91",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "SBoudrias/Inquirer.js",
+  "stars": 21652,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "b0a79d06d39ddf3ce69458132468d2c3bc93026c",
+  "lockfile_of": [
+   "Yarn"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "cfour-hi/gitstars",
+  "stars": 1799,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "9a526da9bb78df2bbe06f6e922d9adfd01ecc268",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "johnste/finicky",
+  "stars": 5405,
+  "language": "TypeScript",
+  "why": "no package.json in the top folder",
+  "commit": "678bb135599c063f7fc8f0ce9d6f1e22bcb7df6b"
+ },
+ {
+  "name": "KunAgent/Kun",
+  "stars": 6395,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "0e7a5b7251b006d08be3af1cebf57c4afb35442c",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "LaoFeng-mouse/flyingmouse-format",
+  "stars": 7635,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "f7d9eab18e91848f9740261d348717bae3f40c21",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "markedjs/marked",
+  "stars": 37387,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "ae646e4233a8560150460e463cbc243e8f4faac6",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "mlightcad/mlightcad",
+  "stars": 1391,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "ce32cdfe7ce8272c07853337ea037f75cc03e86b",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "lacymorrow/crossover",
+  "stars": 1300,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "d9db2a04d18c51dd4394b2c115e77b9a0b3ed76e",
+  "lockfile_of": [
+   "Bun",
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "taroify/taroify",
+  "stars": 1106,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "85360c168783aeadc31f61ea9831a7f6ba91fae0",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "TabularisDB/tabularis",
+  "stars": 5861,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "3088b4626fa3ef0b8ed949236ab77ba3e3d959fc",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "Nutlope/inspo",
+  "stars": 1196,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "022f80977c1e84d86284b17c928ab4b29f37f3ed",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "cnpm/cnpm",
+  "stars": 2092,
+  "language": "JavaScript",
+  "why": "no lockfile in the top folder",
+  "commit": "b27a21e674841ca5c11e049a25b7eb5c891019d7"
+ },
+ {
+  "name": "levy-street/world-of-claudecraft",
+  "stars": 2387,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "39fc13e39d1c7c80b600890769d1c9adb95be76e",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "imba/imba",
+  "stars": 6517,
+  "language": "JavaScript",
+  "why": "kept",
+  "commit": "2ce10adfd3fe0ad4ddfcadbec505822c064ae57c",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "javranking/javranking-extension",
+  "stars": 1290,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "d1ec5a2c01c96b560198e5ca1e4fd81dad32ed63",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "vercel-labs/json-render",
+  "stars": 20238,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "6907fa9944d22878bb3b62eb36b4dc1963d45f0b",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "appium/appium-inspector",
+  "stars": 1934,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "d974c8baf41831df46c1f34d87869d659d89fd48",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "leag1234/elixiroffice",
+  "stars": 1052,
+  "language": "JavaScript",
+  "why": "no package.json in the top folder",
+  "commit": "5544ad484ebebfba40802e8f9dfc3cd5fb18f6ee"
+ },
+ {
+  "name": "nestjs/nest",
+  "stars": 77520,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "cc01faea7adbe6a549707b5d77a9016e97b8fc64",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "wyb10a10/cocos_creator_framework",
+  "stars": 1049,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "55abc703277f7a47592c1a4896c1f9a3ed131cdc",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "tutti-os/tutti",
+  "stars": 4010,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "8d117dc617baeee3d8bacff160667d321059cade",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "Piebald-AI/claude-code-system-prompts",
+  "stars": 13403,
+  "language": "JavaScript",
+  "why": "no package.json in the top folder",
+  "commit": "0fada032bde0fc7526c26d6f1633949b2132e706"
+ },
+ {
+  "name": "apollographql/graphql-subscriptions",
+  "stars": 1613,
+  "language": "TypeScript",
+  "why": "no lockfile in the top folder",
+  "commit": "1b146c89a28c39d8ee6c4abee548982e9873cdde"
+ },
+ {
+  "name": "alchaincyf/huashu-motion",
+  "stars": 3928,
+  "language": "JavaScript",
+  "why": "asks for no package",
+  "commit": "eae3d7ff7195b03eba2c386e9c5f163696abc28e"
+ },
+ {
+  "name": "prosekit/prosekit",
+  "stars": 1248,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "6f479b160150e86d842b637372444b8679bd36ff",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "taiga-family/taiga-ui",
+  "stars": 4110,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "aa24bc0a14273129ca814cce6ed660f3b6ff2d9e",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "franciscop/server",
+  "stars": 3547,
+  "language": "JavaScript",
+  "why": "no lockfile in the top folder",
+  "commit": "ca75d497197ffa3a154453cd5c3b5bd6d8305a83"
+ },
+ {
+  "name": "wmariuss/awesome-devops",
+  "stars": 4503,
+  "language": "JavaScript",
+  "why": "no package.json in the top folder",
+  "commit": "252dbb9335bb2fe6f7717d663fd11532cd6d10da"
+ },
+ {
+  "name": "OpenAgentPlatform/Dive",
+  "stars": 1825,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "100967e63f419d03c0038e095a40f62e82f3c65f",
+  "lockfile_of": [
+   "npm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "posva/vue-promised",
+  "stars": 1925,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "59d51039b7e1f17a38e9ba50636bbea9592bb458",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": false
+ },
+ {
+  "name": "1111mp/nvm-desktop",
+  "stars": 1429,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "732bc053bfb9fa2758ba645cfefe5ca620b8ee12",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ },
+ {
+  "name": "civitai/civitai",
+  "stars": 7346,
+  "language": "TypeScript",
+  "why": "kept",
+  "commit": "be8cd6c7be64390b773e3a4387230fe57d3d45e0",
+  "lockfile_of": [
+   "pnpm"
+  ],
+  "workspace": true
+ }
+]
